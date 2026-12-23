@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0b1020">
+<meta name="referrer" content="no-referrer">
+<title>Telegram akkauntni ulash · Reklama Manager</title>
+<style>
+:root{color-scheme:dark;--bg:#0b1020;--panel:#121a2c;--panel2:#172239;--line:#293650;--text:#f4f7ff;--muted:#9aa9c2;--blue:#5a9bff;--cyan:#53d6e8;--green:#6cddb4;--red:#ff7e91;--shadow:0 28px 90px #020611a8}
+*{box-sizing:border-box} [hidden]{display:none!important} html{min-height:100%;background:var(--bg)}body{margin:0;min-height:100vh;min-height:100svh;background:radial-gradient(900px 460px at 50% -180px,#2a4c83 0%,transparent 68%),radial-gradient(600px 440px at 100% 75%,#153d5740,transparent 70%),var(--bg);color:var(--text);font:15px/1.55 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;display:flex;align-items:center;justify-content:center;padding:24px 16px calc(24px + env(safe-area-inset-bottom))}
+.shell{width:min(100%,520px)}.topline{display:flex;align-items:center;justify-content:space-between;margin:0 4px 15px;color:#b5c2d8;font-size:12px;letter-spacing:.09em;text-transform:uppercase}.brand{display:flex;align-items:center;gap:10px;font-weight:750;letter-spacing:.07em}.brandmark{display:grid;place-items:center;width:34px;height:34px;border-radius:11px;background:linear-gradient(145deg,#b9d8ff,#4d84dc);color:#08152a;font-size:14px;font-weight:950;box-shadow:0 7px 25px #5c9aff38}.secure{display:inline-flex;align-items:center;gap:7px;border:1px solid #2a795e66;background:#113b3144;color:#a4f1d2;padding:7px 10px;border-radius:999px;letter-spacing:.02em;text-transform:none}.secure:before{content:"";width:6px;height:6px;border-radius:50%;background:var(--green);box-shadow:0 0 12px var(--green)}
+.card{position:relative;overflow:hidden;border:1px solid #35435e;background:linear-gradient(155deg,#17233a 0%,#111a2b 52%,#111827 100%);border-radius:28px;padding:clamp(22px,5vw,34px);box-shadow:var(--shadow)}.card:before{content:"";position:absolute;inset:-1px -1px auto;height:3px;background:linear-gradient(90deg,transparent,var(--blue),var(--cyan),transparent);opacity:.9}.eyebrow{font-size:11px;font-weight:800;letter-spacing:.16em;color:#90a9ca;text-transform:uppercase;margin:5px 0 7px}.heading{font-size:clamp(25px,6vw,32px);line-height:1.13;letter-spacing:-.04em;margin:0}.intro{color:var(--muted);font-size:14px;margin:11px 0 22px;max-width:430px}.stepbar{display:flex;align-items:center;gap:8px;margin:0 0 22px}.stepitem{display:flex;align-items:center;gap:7px;color:#7f91ad;font-size:11px;font-weight:700;white-space:nowrap}.stepnum{display:grid;place-items:center;width:23px;height:23px;border:1px solid #35445e;border-radius:50%;font-size:11px}.stepitem.active{color:#dceaff}.stepitem.active .stepnum{background:#3978d9;border-color:#5b9fff;color:#fff;box-shadow:0 0 0 4px #3b82f61c}.stepitem.done .stepnum{background:#164e41;border-color:#2b9875;color:#baf7df}.stepdivider{height:1px;flex:1;background:linear-gradient(90deg,#3c506d,#29364b)}
+.method-tabs{display:grid;grid-template-columns:1fr 1fr;gap:5px;padding:5px;background:#0d1525;border:1px solid #2d3b55;border-radius:15px;margin-bottom:17px}.method-tab{border:0!important;border-radius:11px!important;padding:11px 10px!important;margin:0!important;background:transparent!important;color:#98a8c0!important;font:700 13px inherit!important;display:flex;align-items:center;justify-content:center;gap:8px;cursor:pointer}.method-tab.active{background:linear-gradient(135deg,#2d65b9,#347bd3)!important;color:white!important;box-shadow:0 5px 18px #1d5dbb55}.method-tab svg{width:16px;height:16px}.flow{display:none;animation:rise .22s ease both}.flow.active{display:block}@keyframes rise{from{opacity:0;transform:translateY(7px)}to{opacity:1;transform:none}}
+.qr-layout{display:grid;grid-template-columns:190px 1fr;gap:19px;align-items:center}.qr-plate{background:#fff;border-radius:20px;padding:13px;aspect-ratio:1;display:grid;place-items:center;box-shadow:0 12px 36px #0004;position:relative}.qr-plate img{display:block;width:100%;height:100%;object-fit:contain}.qr-empty{width:100%;height:100%;display:grid;place-items:center;color:#52627a;text-align:center;font-size:12px}.spinner{width:29px;height:29px;border:3px solid #dce4ef;border-top-color:#397fdb;border-radius:50%;animation:spin .8s linear infinite;margin:0 auto 9px}@keyframes spin{to{transform:rotate(360deg)}}.qr-help h3{margin:0 0 7px;font-size:16px;letter-spacing:-.02em}.qr-help p{margin:0;color:var(--muted);font-size:12px}.qr-help ol{padding-left:18px;margin:12px 0;color:#c3cee0;font-size:12px}.qr-help li{padding:2px 0 3px}.timerline{display:flex;align-items:center;gap:7px;margin-top:13px;color:#9bb1ce;font-size:12px}.timerdot{width:7px;height:7px;border-radius:50%;background:var(--cyan);box-shadow:0 0 10px #53d6e8}.qr-note{font-size:11px!important;color:#7f91ab!important;margin-top:8px!important}.buttonrow{display:flex;gap:9px;margin-top:17px}.buttonrow button{flex:1}.button{width:100%;border:1px solid transparent;border-radius:13px;padding:13px 16px;background:linear-gradient(135deg,#66aaff,#4787ec);color:#06152b;font:800 14px/1.2 inherit;cursor:pointer;min-height:47px;box-shadow:0 7px 18px #367ee044;transition:filter .15s,transform .15s}.button:hover{filter:brightness(1.08)}.button:active{transform:translateY(1px)}.button:disabled{opacity:.55;cursor:wait;box-shadow:none}.button.secondary{background:#1b2a43;border-color:#344865;color:#deebff;box-shadow:none}.button.ghost{background:transparent;border-color:#34445e;color:#c2d0e6;box-shadow:none}.button.danger{background:#402330;border-color:#75404e;color:#ffd3da;box-shadow:none}
+.label{display:block;color:#bdc9dc;font-size:12px;font-weight:700;margin:13px 0 6px}input{width:100%;background:#0c1423;border:1px solid #33425e;border-radius:13px;padding:14px 14px;color:var(--text);font:500 15px inherit;outline:none;transition:border .15s,box-shadow .15s}input:focus{border-color:#65a6ff;box-shadow:0 0 0 3px #4b91f526}input::placeholder{color:#697991}.help{color:#8597b3;font-size:11px;margin:7px 0 0}.code-info{padding:11px 13px;border:1px solid #2d4160;background:#0d1a2d;border-radius:12px;color:#a9bedb;font-size:12px;margin:10px 0}.message{display:none;padding:12px 13px;border:1px solid #35445d;background:#0d1626;border-radius:13px;margin-top:15px;color:#c1cee1;font-size:12px;overflow-wrap:anywhere}.message.show{display:block}.message.err{border-color:#844354;color:#ffc2cc;background:#2c1722}.message.ok{border-color:#2e7d65;color:#b1f2d7;background:#102c27}.foot{margin-top:20px;padding-top:15px;border-top:1px solid #2b3952;color:#8091ac;font-size:11px}.cancel{display:block;width:100%;border:0;background:none;color:#9caec8;padding:10px 0 0;margin-top:8px;box-shadow:none;font-size:12px;font-weight:700}.cancel:hover{color:#fff}.success-mark{width:56px;height:56px;border-radius:18px;display:grid;place-items:center;background:#174c3f;color:#a9f3d6;margin-bottom:13px;font-size:28px}.done-title{margin:0;font-size:24px}.iti{width:100%;display:block;color:#0d1724}.iti input{padding-top:14px;padding-bottom:14px;padding-left:92px!important}.iti__dropdown-content{background:#172239!important;color:#edf4fc!important;border:1px solid var(--line)!important;border-radius:14px!important;box-shadow:0 18px 55px #0009!important}.iti__search-input{background:#0c1423!important;color:var(--text)!important}.iti__country{color:var(--text)!important}.iti__country:hover,.iti__country.iti__highlight{background:#2a3851!important}.iti__dial-code{color:#a9bfd9!important}.iti__selected-country{background:#202d43!important}
+@media(max-width:440px){body{padding:12px 10px calc(16px + env(safe-area-inset-bottom))}.topline{margin-bottom:10px}.card{border-radius:22px;padding:22px 18px}.qr-layout{grid-template-columns:145px 1fr;gap:13px}.qr-plate{padding:9px;border-radius:16px}.qr-help h3{font-size:14px}.qr-help p,.qr-help ol{font-size:11px}.stepitem{font-size:10px;gap:5px}.stepnum{width:21px;height:21px}}
+@media(max-width:360px){.qr-layout{grid-template-columns:1fr}.qr-plate{width:174px;margin:0 auto}.qr-help{text-align:center}.qr-help ol{text-align:left;display:inline-block}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
+
+/* v23: umumiy dizayn tili */
+:root{--bg:#0c0d0f;--panel:#141518;--panel2:#1a1c20;--line:rgba(255,255,255,.1);--text:#ececef;--muted:#9195a0;--blue:#6c8cff;--shadow:none}
+html,body{background:#0c0d0f!important}body{background-image:none!important}
+.card{background:#141518!important;border:1px solid rgba(255,255,255,.08)!important;border-radius:16px!important;box-shadow:none!important}
+.card:before,.card:after{display:none!important}
+input{background:#0f1013!important;border:1px solid rgba(255,255,255,.1)!important;border-radius:10px!important}
+input:focus{border-color:#6c8cff!important;box-shadow:0 0 0 3px rgba(108,140,255,.15)!important}
+button{box-shadow:none!important}button:not(.method-tab):not(.ghost):not(.secondary){background:#6c8cff!important;border-radius:10px!important}
+.brandmark{background:#6c8cff!important;box-shadow:none!important;border-radius:9px!important}
+.method-tabs{background:#0f1013!important;border-color:rgba(255,255,255,.08)!important}
+.eyebrow{display:none}
+
+/* v26.1: login flow feedback */
+.flow.active{animation:loginFlowEnter 220ms cubic-bezier(.2,.7,.2,1) both}.stepitem.active .stepnum{animation:loginStepPulse 260ms ease-out both}
+@keyframes loginFlowEnter{from{opacity:.55;transform:translateY(5px)}to{opacity:1;transform:none}}@keyframes loginStepPulse{from{transform:scale(.9)}to{transform:scale(1)}}
+.button.is-loading{position:relative;pointer-events:none;cursor:progress;padding-right:38px!important}.button.is-loading:after{content:"";position:absolute;right:13px;top:50%;width:15px;height:15px;margin-top:-8px;border:2px solid currentColor;border-right-color:transparent;border-radius:50%;animation:loginBusySpin .72s linear infinite;pointer-events:none}@keyframes loginBusySpin{to{transform:rotate(360deg)}}
+@media(prefers-reduced-motion:reduce){.flow.active,.stepitem.active .stepnum{animation:none!important}.button,.button.is-loading:after{transition:none!important;animation:none!important}.button:active{transform:none!important}}
+</style>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/intl-tel-input@29.5.11/dist/css/intlTelInput.min.css">
+<script src="https://cdn.jsdelivr.net/npm/intl-tel-input@29.5.11/dist/js/intlTelInput.min.js"></script>
+</head>
+<body>
+<main class="shell">
+  <div class="topline"><div class="brand"><span class="brandmark">RM</span><span>REKLAMA MANAGER</span></div><span class="secure">Xavfsiz ulanish</span></div>
+  <section class="card">
+    <div class="eyebrow">TELEGRAM · MTProto ACCOUNT</div>
+    <h1 class="heading">Akkauntingizni ulang</h1>
+    <p class="intro">Telegram shaxsiy akkauntingizni xavfsiz ulang. QR kod yoki telefon raqami orqali kirishingiz mumkin.</p>
+    <div class="stepbar" aria-label="Ulash bosqichlari">
+      <div class="stepitem active" id="stepLogin"><span class="stepnum">1</span><span>Kirish</span></div><div class="stepdivider"></div>
+      <div class="stepitem" id="stepSecure"><span class="stepnum">2</span><span>Tasdiqlash</span></div><div class="stepdivider"></div>
+      <div class="stepitem" id="stepDone"><span class="stepnum">3</span><span>Tayyor</span></div>
+    </div>
+
+    <div class="method-tabs" id="methodTabs" role="tablist" aria-label="Kirish usuli">
+      <button class="method-tab active" id="tabQr" type="button" role="tab" aria-selected="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><path d="M14 14h3v3h-3zM20 14v2m-3 5h4m-1-5v5"/></svg>QR kod orqali</button>
+      <button class="method-tab" id="tabPhone" type="button" role="tab" aria-selected="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="6" y="2" width="12" height="20" rx="2"/><path d="M10 18h4"/></svg>Telefon raqami</button>
+    </div>
+
+    <section class="flow active" id="qrFlow" role="tabpanel">
+      <div class="qr-layout">
+        <div class="qr-plate"><div class="qr-empty" id="qrLoading"><div><div class="spinner"></div>QR kod tayyorlanmoqda</div></div><img id="qrImage" alt="Telegram akkauntni ulash QR kodi" hidden></div>
+        <div class="qr-help">
+          <h3>Telegram bilan skaner qiling</h3>
+          <p>Telefoningizdagi Telegram akkaunti orqali tasdiqlang.</p>
+          <ol><li>Telegram → Sozlamalar</li><li>Qurilmalar bo‘limini oching</li><li>Qurilmani ulash ni tanlang</li><li>QR kodni skaner qiling</li></ol>
+          <div class="timerline"><span class="timerdot"></span><span id="qrTimer">QR kod kutilmoqda…</span></div>
+          <p class="qr-note">QR kod qisqa muddat amal qiladi va faqat shu login sessiyasiga tegishli.</p>
+        </div>
+      </div>
+      <div class="buttonrow"><button class="button secondary" id="refreshQr" type="button" hidden>Yangi QR kod</button><button class="button ghost" id="qrToPhone" type="button">Telefon bilan kirish</button></div>
+    </section>
+
+    <section class="flow" id="phoneFlow" role="tabpanel">
+      <div id="phoneEntry">
+        <label class="label" for="phone">Davlat kodi va telefon raqami</label>
+        <input id="phone" type="tel" placeholder="Telefon raqamini kiriting" autocomplete="tel" inputmode="tel">
+        <p class="help">Masalan: +998 90 123 45 67. Raqam sizning Telegram akkauntingizga tegishli bo‘lishi kerak.</p><label style="display:flex;align-items:center;gap:9px;margin:12px 0 14px;color:#c7d4e8;font-size:12px;cursor:pointer"><input id="telegramOnly" type="checkbox" checked style="width:17px;height:17px;padding:0;accent-color:#5a9bff;margin:0;flex:0 0 auto"><span>Faqat Telegram ilovasiga kod yuborish (SMS/qo‘ng‘iroqni rad etish)</span></label>
+        <button class="button" id="sendCode" type="button">Tasdiqlash kodini yuborish</button>
+      </div>
+      <div id="codeEntry" hidden>
+        <label class="label" for="code">Telegram tasdiqlash kodi</label>
+        <input id="code" inputmode="numeric" autocomplete="one-time-code" placeholder="Kodni kiriting">
+        <div class="code-info" id="codeMethod">Telegram tanlagan usulda yuborilgan kodni kiriting.</div>
+        <button class="button" id="verifyCode" type="button">Kodni tasdiqlash</button>
+        <button class="button secondary" id="resend" type="button" disabled>Kodni qayta yuborish</button>
+      </div>
+    </section>
+
+    <section class="flow" id="passwordFlow">
+      <label class="label" for="password">Ikki bosqichli himoya paroli</label>
+      <input id="password" type="password" autocomplete="current-password" placeholder="Telegram 2FA paroli">
+      <p class="help">Bu parol faqat Telegram loginini yakunlash uchun ishlatiladi. Hech qayerda ochiq saqlanmaydi.</p>
+      <button class="button" id="verifyPassword" type="button">Parolni tasdiqlash</button>
+    </section>
+
+    <section class="flow" id="pinFlow">
+      <h2 style="font-size:18px;margin:0 0 4px">Sessiyangizni himoyalang</h2>
+      <p class="help" style="margin-bottom:12px">Telegram akkauntingiz tasdiqlandi. Endi sessiya uchun shaxsiy PIN yarating.</p>
+      <label class="label" for="pin">Yangi PIN</label><input id="pin" type="password" minlength="8" autocomplete="new-password" placeholder="Kamida 8 belgi">
+      <label class="label" for="pin2">PINni takrorlang</label><input id="pin2" type="password" minlength="8" autocomplete="new-password" placeholder="PINni qayta kiriting">
+      <p class="help">PIN sessiyani qo‘shimcha shifrlash bilan himoyalaydi. Uni unutmang.</p>
+      <button class="button" id="finish" type="button">Akkauntni ulashni yakunlash</button>
+    </section>
+
+    <section class="flow" id="doneFlow">
+      <div class="success-mark">✓</div><h2 class="done-title">Akkaunt muvaffaqiyatli ulandi</h2>
+      <p class="intro" id="doneText" style="margin-bottom:12px">Telegram akkauntingiz xavfsiz saqlandi.</p>
+      <button class="button" id="closeDone" type="button">Botga qaytish</button>
+    </section>
+
+    <div class="message" id="msg" role="status" aria-live="polite"></div>
+    <div class="foot">Tasdiqlash kodi va 2FA parolini bot chatiga yubormang. QR token faqat Telegram bilan to‘g‘ridan-to‘g‘ri login uchun ishlatiladi.<button class="cancel" id="cancel" type="button">Loginni bekor qilish</button></div>
+  </section>
+</main>
+<script>
+const qs=new URLSearchParams(location.search),ticket=qs.get('ticket')||location.hash.slice(1),$=id=>document.getElementById(id);
+let pendingLoginControl=null,loginControlTimer=0;const loginBusyState=new WeakMap();
+function rememberLoginControl(control){if(!control||!control.isConnected||control.disabled)return;if(control instanceof HTMLButtonElement&&control.matches('.method-tab,.cancel')){pendingLoginControl=null;return;}pendingLoginControl=control;clearTimeout(loginControlTimer);loginControlTimer=setTimeout(()=>{pendingLoginControl=null;},0);}
+document.addEventListener('click',event=>rememberLoginControl(event.target?.closest?.('button')),true);
+document.addEventListener('submit',event=>rememberLoginControl(event.submitter),true);
+function beginLoginBusy(){const button=pendingLoginControl;pendingLoginControl=null;if(!(button instanceof HTMLButtonElement)||!button.isConnected)return()=>{};let state=loginBusyState.get(button);if(!state){state={count:0,hadClass:button.classList.contains('is-loading'),aria:button.getAttribute('aria-busy')};loginBusyState.set(button,state);}state.count++;button.classList.add('is-loading');button.setAttribute('aria-busy','true');let released=false;return()=>{if(released)return;released=true;const current=loginBusyState.get(button);if(!current||--current.count>0)return;if(!current.hadClass)button.classList.remove('is-loading');if(current.aria===null)button.removeAttribute('aria-busy');else button.setAttribute('aria-busy',current.aria);loginBusyState.delete(button);};}
+let returnUrl='',activeMethod='qr',qrPollTimer=null,qrExpiryTimer=null,resendTicker=null,qrExpiresAt=0,qrState='idle';
+let phonePicker=null;
+try{if(window.intlTelInput){phonePicker=window.intlTelInput($('phone'),{initialCountry:'uz',separateDialCode:true,nationalMode:true,allowDropdown:true,showFlags:true,formatOnDisplay:true,preferredCountries:['uz','us','gb','ru','kz','tr','ae','de','ca','in'],countrySearch:true,loadUtils:()=>import('https://cdn.jsdelivr.net/npm/intl-tel-input@29.5.11/dist/js/utils.js')});}}catch(e){console.warn('Phone country selector fallback:',e)}
+function msg(text,type=''){const node=$('msg');node.textContent=text;node.className='message show '+type;}
+function clearMsg(){const node=$('msg');node.textContent='';node.className='message';}
+const LOGIN_API_TIMEOUT_MS=45000;
+async function api(path,body={},method='POST'){const endBusy=beginLoginBusy();try{return await apiRequest(path,body,method)}finally{endBusy()}}
+async function apiRequest(path,body={},method='POST'){
+ const apiOrigin=window.location.origin,target=new URL(path,apiOrigin);
+ if(target.origin!==apiOrigin)throw new Error('Login API xavfsiz domen bilan mos emas.');
+ const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),LOGIN_API_TIMEOUT_MS);let response;
+ try{response=await fetch(target.href,{method,mode:'same-origin',credentials:'same-origin',cache:'no-store',redirect:'error',headers:{'Accept':'application/json',...(method==='GET'?{}:{'Content-Type':'application/json'})},...(method==='GET'?{}:{body:JSON.stringify(body)}),signal:controller.signal});}
+ catch(e){console.error('RM login transport',{path,host:target.host,error:String(e)});if(e.name==='AbortError')throw new Error('Login serveri 45 soniyada javob bermadi.');throw new Error(`Login serveriga (${target.host}) ulanish uzildi. Sahifani yangilang yoki boshqa kirish usulini tanlang.`);}
+ finally{clearTimeout(timer)}
+ let data={};try{data=await response.json()}catch{}
+ if(!response.ok){const detail=data.detail||data.message||`Server xatosi (${response.status})`;throw new Error(typeof detail==='string'?detail:JSON.stringify(detail));}
+ return data;
+}
+function showFlow(name){document.querySelectorAll('.flow').forEach(el=>el.classList.toggle('active',el.id===name+'Flow'));const secure=name==='password'||name==='pin';$('stepLogin').classList.toggle('active',name==='qr'||name==='phone');$('stepLogin').classList.toggle('done',secure||name==='done');$('stepSecure').classList.toggle('active',secure);$('stepSecure').classList.toggle('done',name==='done');$('stepDone').classList.toggle('active',name==='done');$('methodTabs').hidden=secure||name==='done'||(name==='phone'&&$('phoneEntry').hidden);}
+function setMethod(name){activeMethod=name;$('tabQr').classList.toggle('active',name==='qr');$('tabPhone').classList.toggle('active',name==='phone');$('tabQr').setAttribute('aria-selected',String(name==='qr'));$('tabPhone').setAttribute('aria-selected',String(name==='phone'));showFlow(name);clearMsg();}
+function stopQrTimers(){if(qrPollTimer){clearInterval(qrPollTimer);qrPollTimer=null;}if(qrExpiryTimer){clearInterval(qrExpiryTimer);qrExpiryTimer=null;}}
+function showQrImage(data){$('qrImage').src=data;$('qrImage').hidden=false;$('qrLoading').hidden=true;$('refreshQr').hidden=true;}
+function setQrTimer(){if(qrExpiryTimer)clearInterval(qrExpiryTimer);const render=()=>{const left=Math.max(0,qrExpiresAt-Math.floor(Date.now()/1000));$('qrTimer').textContent=left?`Kod ${left} soniya amal qiladi`:'QR kod muddati tugadi';if(left===0){qrState='expired';$('refreshQr').hidden=false;$('qrTimer').style.color='var(--red)';}};render();qrExpiryTimer=setInterval(render,1000);}
+async function startQr(refresh=false){if(!ticket){msg('Login havolasi topilmadi. Botdan yangi ulash havolasini oling.','err');return;}
+ try{$('qrLoading').hidden=false;$('qrImage').hidden=true;$('qrLoading').innerHTML='<div><div class="spinner"></div>QR kod tayyorlanmoqda</div>';$('refreshQr').hidden=true;$('qrTimer').textContent='Telegram bilan xavfsiz bog‘lanmoqda…';clearMsg();
+ const data=refresh?await api('/api/login/qr/refresh',{ticket}):await api('/api/login/qr/start',{ticket});
+ qrState='waiting';qrExpiresAt=Number(data.expires_at)||Math.floor(Date.now()/1000)+30;showQrImage(data.qr_image);setQrTimer();msg(data.message||'QR kod tayyor. Telegram ilovasidan skaner qiling.','ok');
+ if(qrPollTimer)clearInterval(qrPollTimer);qrPollTimer=setInterval(checkQrStatus,1600);
+ }catch(e){qrState='failed';$('qrLoading').hidden=false;$('qrLoading').innerHTML='<div>QR kodni yuklab bo‘lmadi</div>';$('refreshQr').hidden=false;msg(e.message,'err');}}
+async function checkQrStatus(){if(activeMethod!=='qr'||qrState!=='waiting')return;try{const data=await api('/api/login/qr/status',{ticket});const status=data.status;if(status==='waiting')return;stopQrTimers();qrState=status;
+ if(status==='password_required'){msg('QR orqali kirish tasdiqlandi. Telegram 2FA parolini kiriting.','ok');showFlow('password');}
+ else if(status==='pin_required'){msg('Telegram akkaunt tasdiqlandi. Endi shaxsiy PIN yarating.','ok');showFlow('pin');}
+ else if(status==='expired'){msg('QR kod muddati tugadi. Yangi QR kod yarating.','err');$('refreshQr').hidden=false;$('qrTimer').textContent='QR kod muddati tugadi';}
+ else if(status==='failed'){msg(data.message||'QR login bajarilmadi. Telefon orqali kirishni sinab ko‘ring.','err');$('refreshQr').hidden=false;}
+ }catch(e){console.warn('QR status check:',e.message);}}
+function getInternationalPhone(){const raw=$('phone').value.trim(),digits=raw.replace(/\D/g,'');if(raw.startsWith('+'))return '+'+digits;if(phonePicker){try{const v=phonePicker.getNumber();if(/^\+[1-9]\d{6,14}$/.test(v))return v;}catch{}const c=phonePicker.getSelectedCountryData()||{},dial=String(c.dialCode||'');if(dial){if(digits.startsWith(dial)&&digits.length>dial.length+5)return '+'+digits;return '+'+dial+digits;}}throw new Error('Davlat kodini tanlang yoki raqamni +998... kabi to‘liq formatda kiriting.');}
+function startResendCountdown(seconds){if(resendTicker)clearInterval(resendTicker);let left=Math.max(0,Number(seconds)||0);const draw=()=>{$('resend').disabled=left>0;$('resend').textContent=left>0?`Kodni qayta yuborish (${left}s)`:'Kodni qayta yuborish';};draw();if(left){resendTicker=setInterval(()=>{left=Math.max(0,left-1);draw();if(!left){clearInterval(resendTicker);resendTicker=null;}},1000);}}
+$('tabQr').onclick=()=>{setMethod('qr');if(qrState==='idle'||qrState==='failed'||qrState==='expired')startQr(qrState==='expired');else if(qrState==='waiting'&&!qrPollTimer){setQrTimer();qrPollTimer=setInterval(checkQrStatus,1600);}};
+$('tabPhone').onclick=async()=>{stopQrTimers();const wasQr=['waiting','expired','failed'].includes(qrState);qrState='idle';setMethod('phone');if(wasQr&&ticket){try{await api('/api/login/qr/cancel',{ticket});}catch(e){console.warn('QR session cleanup:',e.message);}}};$('qrToPhone').onclick=()=>{$('tabPhone').click();};$('refreshQr').onclick=()=>startQr(qrState==='expired');
+$('sendCode').onclick=async()=>{try{$('sendCode').disabled=true;stopQrTimers();qrState='idle';const phone=getInternationalPhone();if(!/^\+[1-9]\d{6,14}$/.test(phone))throw new Error('Telefon xalqaro E.164 formatida emas.');const telegram_only=$('telegramOnly')?$('telegramOnly').checked:true;const data=await api('/api/login/start',{ticket,phone,telegram_only});$('phoneEntry').hidden=true;$('codeEntry').hidden=false;$('codeMethod').textContent='Kod yuborish usuli: '+(data.delivery_label||'Telegram tanlagan usul')+(data.next_type?' · keyingi usul: '+data.next_type:'');startResendCountdown(data.resend_after_seconds||data.timeout||0);showFlow('phone');msg(data.message||'Telegram login kodi yuborildi.','ok');}catch(e){msg(e.message,'err')}finally{$('sendCode').disabled=false;}};
+$('verifyCode').onclick=async()=>{try{$('verifyCode').disabled=true;const data=await api('/api/login/verify-code',{ticket,code:$('code').value});if(data.two_factor_required)showFlow('password');else showFlow('pin');msg(data.message||'Kod tasdiqlandi.','ok');}catch(e){msg(e.message,'err')}finally{$('verifyCode').disabled=false;}};
+$('resend').onclick=async()=>{try{$('resend').disabled=true;const data=await api('/api/login/resend',{ticket});$('codeMethod').textContent='Kod yuborish usuli: '+(data.delivery_label||'Telegram tanlagan usul')+(data.next_type?' · keyingi usul: '+data.next_type:'');startResendCountdown(data.resend_after_seconds||data.timeout||0);msg(data.message||'Keyingi tasdiqlash usuli ishga tushdi.','ok');}catch(e){msg(e.message,'err');if(!resendTicker)$('resend').disabled=false;}};
+$('verifyPassword').onclick=async()=>{try{$('verifyPassword').disabled=true;await api('/api/login/verify-password',{ticket,password:$('password').value});$('password').value='';showFlow('pin');msg('Telegram 2FA paroli tasdiqlandi.','ok');}catch(e){msg(e.message,'err')}finally{$('verifyPassword').disabled=false;}};
+$('finish').onclick=async()=>{try{const pin=$('pin').value;if(pin.length<8)throw new Error('PIN kamida 8 belgidan iborat bo‘lsin.');if(pin!==$('pin2').value)throw new Error('PINlar mos kelmadi.');$('finish').disabled=true;const data=await api('/api/login/finish',{ticket,pin});returnUrl=data.return_url||'';$('doneText').textContent=`Telegram ID: ${data.telegram_user_id}${data.username?' · @'+data.username:''}. ${data.phone_last4?'Telefon: ••••'+data.phone_last4+'. ':''}Akkaunt serverda shifrlangan holda saqlandi.`;showFlow('done');msg('Akkaunt xavfsiz saqlandi.','ok');$('cancel').hidden=true;}catch(e){msg(e.message,'err')}finally{$('finish').disabled=false;}};
+$('cancel').onclick=async()=>{try{stopQrTimers();await api('/api/login/cancel',{ticket});msg('Login bekor qilindi.','ok');setTimeout(()=>{history.back();},350);}catch(e){msg(e.message,'err')}};
+$('closeDone').onclick=()=>{if(returnUrl){location.href=returnUrl;return;}history.back();};
+if(!ticket){msg('Login havolasi topilmadi. Botdan yangi havola oling.','err');$('tabQr').disabled=true;$('sendCode').disabled=true;}else{startQr(false);}
+</script>
+</body>
+</html>

@@ -1,0 +1,1001 @@
+﻿CaseID,HolatToifasi,VaziyatIzohi,AutoObuna,AkkauntUlangan,KampaniyaHolati,BoshJoy,SaqlanishOchiq,TelegramAzolik,QaytaQoshilish,TelegramXatosi,Tarif,Premium,Admin,KutilganQaror
+V19-0001,already_member,Telegram a’zoligi tasdiqlangan: hisobni ikkilamasdan ruxsat,False,True,retaining,True,True,member,False,network,FREE,False,False,already_member
+V19-0002,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,True,True,completed,True,False,unknown,False,,PREMIUM,True,False,bypass
+V19-0003,already_member,Telegram a’zoligi tasdiqlangan: hisobni ikkilamasdan ruxsat,False,True,retaining,True,True,member,False,ChannelInvalidError,FREE,False,False,already_member
+V19-0004,already_member,Telegram a’zoligi tasdiqlangan: hisobni ikkilamasdan ruxsat,True,True,active,True,True,member,True,FloodWaitError,FREE,False,False,already_member
+V19-0005,already_member,Telegram a’zoligi tasdiqlangan: hisobni ikkilamasdan ruxsat,True,False,retaining,True,True,member,True,private,FREE,False,False,already_member
+V19-0006,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",False,True,completed,True,False,not_member,True,ChannelInvalidError,FREE,False,False,no_gate
+V19-0007,manual_rejoin,Auto OFF yoki akkaunt ulanmagan: qayta obuna qo‘lda bajariladi,False,False,active,True,True,not_member,True,network,FREE,False,False,manual_rejoin
+V19-0008,manual_gate,Auto OFF yoki akkaunt ulanmagan: yangi a’zo qo‘lda obuna bo‘ladi,False,True,retaining,True,True,not_member,False,private,FREE,False,False,manual_gate
+V19-0009,verify_membership,A’zolik noaniq: Bot API tekshiruvisiz ruxsat berilmaydi,True,True,active,True,True,unknown,False,account_revoked,FREE,False,False,verify_membership
+V19-0010,verify_membership,A’zolik noaniq: Bot API tekshiruvisiz ruxsat berilmaydi,True,True,active,True,True,unknown,True,ChannelInvalidError,FREE,False,False,verify_membership
+V19-0011,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",False,False,completed,False,False,unknown,False,ChatWriteForbiddenError,FREE,False,False,no_gate
+V19-0012,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,False,False,completed,False,False,member,False,banned,PREMIUM,True,False,bypass
+V19-0013,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,True,False,active,False,False,unknown,True,banned,FREE,False,True,bypass
+V19-0014,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,False,True,retaining,True,True,unknown,False,ChannelPrivateError,PREMIUM,True,False,bypass
+V19-0015,verify_membership,A’zolik noaniq: Bot API tekshiruvisiz ruxsat berilmaydi,True,True,active,True,True,unknown,False,ChannelInvalidError,FREE,False,False,verify_membership
+V19-0016,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,False,True,active,True,False,member,True,ChannelInvalidError,FREE,False,True,bypass
+V19-0017,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,False,False,retaining,True,False,member,False,account_revoked,PREMIUM,True,True,bypass
+V19-0018,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",False,True,completed,False,False,unknown,True,banned,FREE,False,False,no_gate
+V19-0019,already_member,Telegram a’zoligi tasdiqlangan: hisobni ikkilamasdan ruxsat,True,True,retaining,True,True,member,True,ChannelInvalidError,FREE,False,False,already_member
+V19-0020,manual_gate,Auto OFF yoki akkaunt ulanmagan: yangi a’zo qo‘lda obuna bo‘ladi,False,True,retaining,True,True,not_member,False,account_revoked,FREE,False,False,manual_gate
+V19-0021,verify_membership,A’zolik noaniq: Bot API tekshiruvisiz ruxsat berilmaydi,False,False,retaining,True,True,unknown,False,invalid_target,FREE,False,False,verify_membership
+V19-0022,manual_gate,Auto OFF yoki akkaunt ulanmagan: yangi a’zo qo‘lda obuna bo‘ladi,False,False,active,True,True,not_member,False,,FREE,False,False,manual_gate
+V19-0023,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,False,True,paused,False,True,not_member,True,private,PREMIUM,True,False,bypass
+V19-0024,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",True,False,completed,True,False,unknown,False,ChannelPrivateError,FREE,False,False,no_gate
+V19-0025,manual_gate,Auto OFF yoki akkaunt ulanmagan: yangi a’zo qo‘lda obuna bo‘ladi,False,False,retaining,True,True,not_member,False,ChatWriteForbiddenError,FREE,False,False,manual_gate
+V19-0026,already_member,Telegram a’zoligi tasdiqlangan: hisobni ikkilamasdan ruxsat,False,False,active,True,True,member,False,network,FREE,False,False,already_member
+V19-0027,already_member,Telegram a’zoligi tasdiqlangan: hisobni ikkilamasdan ruxsat,True,True,active,True,True,member,False,banned,FREE,False,False,already_member
+V19-0028,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",True,True,active,False,True,member,False,account_revoked,FREE,False,False,no_gate
+V19-0029,already_member,Telegram a’zoligi tasdiqlangan: hisobni ikkilamasdan ruxsat,False,False,retaining,True,True,member,True,banned,FREE,False,False,already_member
+V19-0030,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,True,True,completed,True,True,not_member,False,network,PREMIUM,True,False,bypass
+V19-0031,manual_gate,Auto OFF yoki akkaunt ulanmagan: yangi a’zo qo‘lda obuna bo‘ladi,True,False,active,True,True,not_member,False,network,FREE,False,False,manual_gate
+V19-0032,verify_membership,A’zolik noaniq: Bot API tekshiruvisiz ruxsat berilmaydi,True,True,active,True,True,unknown,True,banned,FREE,False,False,verify_membership
+V19-0033,already_member,Telegram a’zoligi tasdiqlangan: hisobni ikkilamasdan ruxsat,True,True,active,True,True,member,False,invalid_target,FREE,False,False,already_member
+V19-0034,manual_gate,Auto OFF yoki akkaunt ulanmagan: yangi a’zo qo‘lda obuna bo‘ladi,False,True,active,True,True,not_member,False,ChannelInvalidError,FREE,False,False,manual_gate
+V19-0035,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",True,True,paused,False,True,unknown,True,,FREE,False,False,no_gate
+V19-0036,verify_membership,A’zolik noaniq: Bot API tekshiruvisiz ruxsat berilmaydi,True,False,active,True,True,unknown,False,network,FREE,False,False,verify_membership
+V19-0037,verify_membership,A’zolik noaniq: Bot API tekshiruvisiz ruxsat berilmaydi,False,True,retaining,True,True,unknown,True,,FREE,False,False,verify_membership
+V19-0038,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",False,False,completed,True,False,unknown,True,ChannelInvalidError,FREE,False,False,no_gate
+V19-0039,manual_gate,Auto OFF yoki akkaunt ulanmagan: yangi a’zo qo‘lda obuna bo‘ladi,True,False,active,True,True,not_member,False,ChannelPrivateError,FREE,False,False,manual_gate
+V19-0040,already_member,Telegram a’zoligi tasdiqlangan: hisobni ikkilamasdan ruxsat,True,True,active,True,True,member,True,network,FREE,False,False,already_member
+V19-0041,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,False,True,paused,True,True,member,False,network,PREMIUM,True,False,bypass
+V19-0042,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",False,False,paused,True,True,not_member,True,private,FREE,False,False,no_gate
+V19-0043,verify_membership,A’zolik noaniq: Bot API tekshiruvisiz ruxsat berilmaydi,True,True,retaining,True,True,unknown,False,invalid_target,FREE,False,False,verify_membership
+V19-0044,manual_rejoin,Auto OFF yoki akkaunt ulanmagan: qayta obuna qo‘lda bajariladi,False,False,retaining,True,True,not_member,True,network,FREE,False,False,manual_rejoin
+V19-0045,already_member,Telegram a’zoligi tasdiqlangan: hisobni ikkilamasdan ruxsat,True,False,active,True,True,member,True,invalid_target,FREE,False,False,already_member
+V19-0046,already_member,Telegram a’zoligi tasdiqlangan: hisobni ikkilamasdan ruxsat,True,False,retaining,True,True,member,False,FloodWaitError,FREE,False,False,already_member
+V19-0047,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",True,True,active,False,True,not_member,False,ChatWriteForbiddenError,FREE,False,False,no_gate
+V19-0048,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,False,True,retaining,False,True,unknown,False,banned,PREMIUM,True,True,bypass
+V19-0049,already_member,Telegram a’zoligi tasdiqlangan: hisobni ikkilamasdan ruxsat,True,True,active,True,True,member,False,,FREE,False,False,already_member
+V19-0050,already_member,Telegram a’zoligi tasdiqlangan: hisobni ikkilamasdan ruxsat,True,False,active,True,True,member,True,FloodWaitError,FREE,False,False,already_member
+V19-0051,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",True,False,paused,False,True,member,True,network,FREE,False,False,no_gate
+V19-0052,already_member,Telegram a’zoligi tasdiqlangan: hisobni ikkilamasdan ruxsat,True,False,active,True,True,member,False,network,FREE,False,False,already_member
+V19-0053,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",True,False,paused,True,True,member,False,FloodWaitError,FREE,False,False,no_gate
+V19-0054,manual_rejoin,Auto OFF yoki akkaunt ulanmagan: qayta obuna qo‘lda bajariladi,False,False,active,True,True,not_member,True,FloodWaitError,FREE,False,False,manual_rejoin
+V19-0055,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,False,True,paused,False,False,unknown,False,,PREMIUM,True,True,bypass
+V19-0056,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",False,False,completed,False,True,not_member,False,banned,FREE,False,False,no_gate
+V19-0057,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",True,True,completed,False,False,member,False,ChannelInvalidError,FREE,False,False,no_gate
+V19-0058,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,True,False,active,True,True,member,True,network,PREMIUM,True,False,bypass
+V19-0059,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",False,False,paused,False,False,unknown,False,account_revoked,FREE,False,False,no_gate
+V19-0060,verify_membership,A’zolik noaniq: Bot API tekshiruvisiz ruxsat berilmaydi,False,True,active,True,True,unknown,True,account_revoked,FREE,False,False,verify_membership
+V19-0061,verify_membership,A’zolik noaniq: Bot API tekshiruvisiz ruxsat berilmaydi,False,False,retaining,True,True,unknown,False,,FREE,False,False,verify_membership
+V19-0062,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,True,False,completed,False,False,member,False,FloodWaitError,FREE,False,True,bypass
+V19-0063,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,True,True,active,False,True,not_member,True,FloodWaitError,PREMIUM,True,False,bypass
+V19-0064,manual_rejoin,Auto OFF yoki akkaunt ulanmagan: qayta obuna qo‘lda bajariladi,False,True,active,True,True,not_member,True,ChannelInvalidError,FREE,False,False,manual_rejoin
+V19-0065,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,False,True,completed,False,True,member,True,,PREMIUM,True,True,bypass
+V19-0066,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",False,False,paused,True,True,member,False,ChatWriteForbiddenError,FREE,False,False,no_gate
+V19-0067,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,False,True,retaining,False,True,not_member,True,network,PREMIUM,True,False,bypass
+V19-0068,manual_rejoin,Auto OFF yoki akkaunt ulanmagan: qayta obuna qo‘lda bajariladi,False,True,active,True,True,not_member,True,UserBannedInChannelError,FREE,False,False,manual_rejoin
+V19-0069,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",True,False,retaining,False,False,unknown,False,account_revoked,FREE,False,False,no_gate
+V19-0070,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,True,False,retaining,True,True,not_member,False,FloodWaitError,FREE,False,True,bypass
+V19-0071,manual_rejoin_blocked,Qayta qo‘shilish Telegram tomonidan taqiqlangan: qo‘lda yechim,True,True,retaining,True,True,not_member,True,ChannelPrivateError,FREE,False,False,manual_rejoin_blocked
+V19-0072,manual_gate,Auto OFF yoki akkaunt ulanmagan: yangi a’zo qo‘lda obuna bo‘ladi,False,False,retaining,True,True,not_member,False,banned,FREE,False,False,manual_gate
+V19-0073,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,False,True,paused,True,True,unknown,True,private,PREMIUM,True,True,bypass
+V19-0074,verify_membership,A’zolik noaniq: Bot API tekshiruvisiz ruxsat berilmaydi,True,False,active,True,True,unknown,False,UserBannedInChannelError,FREE,False,False,verify_membership
+V19-0075,verify_membership,A’zolik noaniq: Bot API tekshiruvisiz ruxsat berilmaydi,True,False,retaining,True,True,unknown,True,FloodWaitError,FREE,False,False,verify_membership
+V19-0076,manual_rejoin,Auto OFF yoki akkaunt ulanmagan: qayta obuna qo‘lda bajariladi,True,False,active,True,True,not_member,True,UserBannedInChannelError,FREE,False,False,manual_rejoin
+V19-0077,manual_gate,Auto OFF yoki akkaunt ulanmagan: yangi a’zo qo‘lda obuna bo‘ladi,False,True,retaining,True,True,not_member,False,ChannelInvalidError,FREE,False,False,manual_gate
+V19-0078,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,True,False,paused,False,True,unknown,True,,FREE,False,True,bypass
+V19-0079,verify_membership,A’zolik noaniq: Bot API tekshiruvisiz ruxsat berilmaydi,False,True,active,True,True,unknown,False,ChatWriteForbiddenError,FREE,False,False,verify_membership
+V19-0080,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,False,True,paused,False,True,member,False,FloodWaitError,PREMIUM,True,True,bypass
+V19-0081,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,False,True,active,True,False,unknown,False,banned,PREMIUM,True,True,bypass
+V19-0082,manual_rejoin_blocked,Qayta qo‘shilish Telegram tomonidan taqiqlangan: qo‘lda yechim,True,True,retaining,True,True,not_member,True,ChannelInvalidError,FREE,False,False,manual_rejoin_blocked
+V19-0083,manual_rejoin,Auto OFF yoki akkaunt ulanmagan: qayta obuna qo‘lda bajariladi,False,True,active,True,True,not_member,True,banned,FREE,False,False,manual_rejoin
+V19-0084,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,True,True,paused,False,False,member,True,FloodWaitError,PREMIUM,True,False,bypass
+V19-0085,verify_membership,A’zolik noaniq: Bot API tekshiruvisiz ruxsat berilmaydi,True,True,retaining,True,True,unknown,True,FloodWaitError,FREE,False,False,verify_membership
+V19-0086,manual_rejoin,Auto OFF yoki akkaunt ulanmagan: qayta obuna qo‘lda bajariladi,False,False,retaining,True,True,not_member,True,private,FREE,False,False,manual_rejoin
+V19-0087,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,True,True,completed,True,True,member,True,ChannelPrivateError,PREMIUM,True,True,bypass
+V19-0088,already_member,Telegram a’zoligi tasdiqlangan: hisobni ikkilamasdan ruxsat,False,True,retaining,True,True,member,True,UserBannedInChannelError,FREE,False,False,already_member
+V19-0089,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,True,False,paused,True,False,not_member,False,private,PREMIUM,True,False,bypass
+V19-0090,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",False,False,retaining,False,False,not_member,False,network,FREE,False,False,no_gate
+V19-0091,manual_rejoin,Auto OFF yoki akkaunt ulanmagan: qayta obuna qo‘lda bajariladi,False,False,active,True,True,not_member,True,ChannelPrivateError,FREE,False,False,manual_rejoin
+V19-0092,verify_membership,A’zolik noaniq: Bot API tekshiruvisiz ruxsat berilmaydi,False,False,active,True,True,unknown,False,,FREE,False,False,verify_membership
+V19-0093,verify_membership,A’zolik noaniq: Bot API tekshiruvisiz ruxsat berilmaydi,True,False,retaining,True,True,unknown,True,ChannelInvalidError,FREE,False,False,verify_membership
+V19-0094,verify_membership,A’zolik noaniq: Bot API tekshiruvisiz ruxsat berilmaydi,True,False,active,True,True,unknown,False,FloodWaitError,FREE,False,False,verify_membership
+V19-0095,verify_membership,A’zolik noaniq: Bot API tekshiruvisiz ruxsat berilmaydi,True,False,retaining,True,True,unknown,False,ChannelInvalidError,FREE,False,False,verify_membership
+V19-0096,already_member,Telegram a’zoligi tasdiqlangan: hisobni ikkilamasdan ruxsat,False,True,active,True,True,member,False,ChannelPrivateError,FREE,False,False,already_member
+V19-0097,verify_membership,A’zolik noaniq: Bot API tekshiruvisiz ruxsat berilmaydi,False,True,active,True,True,unknown,True,ChatWriteForbiddenError,FREE,False,False,verify_membership
+V19-0098,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",False,True,active,False,True,member,True,ChannelPrivateError,FREE,False,False,no_gate
+V19-0099,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",True,True,completed,True,False,member,True,private,FREE,False,False,no_gate
+V19-0100,verify_membership,A’zolik noaniq: Bot API tekshiruvisiz ruxsat berilmaydi,True,False,active,True,True,unknown,False,account_revoked,FREE,False,False,verify_membership
+V19-0101,already_member,Telegram a’zoligi tasdiqlangan: hisobni ikkilamasdan ruxsat,True,True,retaining,True,True,member,False,FloodWaitError,FREE,False,False,already_member
+V19-0102,verify_membership,A’zolik noaniq: Bot API tekshiruvisiz ruxsat berilmaydi,False,True,active,True,True,unknown,False,account_revoked,FREE,False,False,verify_membership
+V19-0103,manual_gate,Auto OFF yoki akkaunt ulanmagan: yangi a’zo qo‘lda obuna bo‘ladi,True,False,retaining,True,True,not_member,False,UserBannedInChannelError,FREE,False,False,manual_gate
+V19-0104,verify_membership,A’zolik noaniq: Bot API tekshiruvisiz ruxsat berilmaydi,True,True,active,True,True,unknown,False,banned,FREE,False,False,verify_membership
+V19-0105,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,False,True,retaining,False,False,unknown,False,ChatWriteForbiddenError,PREMIUM,True,True,bypass
+V19-0106,already_member,Telegram a’zoligi tasdiqlangan: hisobni ikkilamasdan ruxsat,False,True,retaining,True,True,member,True,account_revoked,FREE,False,False,already_member
+V19-0107,manual_gate,Auto OFF yoki akkaunt ulanmagan: yangi a’zo qo‘lda obuna bo‘ladi,True,False,active,True,True,not_member,False,private,FREE,False,False,manual_gate
+V19-0108,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,True,False,retaining,True,True,unknown,False,FloodWaitError,PREMIUM,True,False,bypass
+V19-0109,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,True,False,completed,True,True,not_member,True,banned,PREMIUM,True,False,bypass
+V19-0110,auto_join,"Auto ON, akkaunt ulangan, faol kampaniyada bo‘sh joy bor: yangi a’zo qo‘shiladi",True,True,retaining,True,True,not_member,False,,FREE,False,False,auto_join
+V19-0111,verify_membership,A’zolik noaniq: Bot API tekshiruvisiz ruxsat berilmaydi,False,False,retaining,True,True,unknown,False,account_revoked,FREE,False,False,verify_membership
+V19-0112,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,True,False,retaining,False,True,member,True,invalid_target,PREMIUM,True,False,bypass
+V19-0113,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",True,True,paused,False,True,member,False,account_revoked,FREE,False,False,no_gate
+V19-0114,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",False,True,retaining,False,False,not_member,False,FloodWaitError,FREE,False,False,no_gate
+V19-0115,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",True,True,completed,True,True,member,False,FloodWaitError,FREE,False,False,no_gate
+V19-0116,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,False,True,active,True,True,unknown,True,FloodWaitError,PREMIUM,True,False,bypass
+V19-0117,already_member,Telegram a’zoligi tasdiqlangan: hisobni ikkilamasdan ruxsat,True,False,active,True,True,member,True,ChannelPrivateError,FREE,False,False,already_member
+V19-0118,verify_membership,A’zolik noaniq: Bot API tekshiruvisiz ruxsat berilmaydi,False,False,retaining,True,True,unknown,False,UserBannedInChannelError,FREE,False,False,verify_membership
+V19-0119,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,False,False,paused,True,False,unknown,True,account_revoked,PREMIUM,True,True,bypass
+V19-0120,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,False,False,retaining,True,False,unknown,True,ChannelInvalidError,FREE,False,True,bypass
+V19-0121,verify_membership,A’zolik noaniq: Bot API tekshiruvisiz ruxsat berilmaydi,True,False,retaining,True,True,unknown,True,account_revoked,FREE,False,False,verify_membership
+V19-0122,already_member,Telegram a’zoligi tasdiqlangan: hisobni ikkilamasdan ruxsat,True,True,active,True,True,member,True,account_revoked,FREE,False,False,already_member
+V19-0123,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",True,True,paused,False,True,unknown,False,UserBannedInChannelError,FREE,False,False,no_gate
+V19-0124,manual_rejoin,Auto OFF yoki akkaunt ulanmagan: qayta obuna qo‘lda bajariladi,False,True,active,True,True,not_member,True,invalid_target,FREE,False,False,manual_rejoin
+V19-0125,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,False,True,retaining,True,True,member,False,banned,PREMIUM,True,True,bypass
+V19-0126,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",True,True,retaining,False,True,not_member,True,account_revoked,FREE,False,False,no_gate
+V19-0127,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,False,True,retaining,False,False,member,True,,PREMIUM,True,True,bypass
+V19-0128,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,True,True,completed,False,False,not_member,False,UserBannedInChannelError,PREMIUM,True,True,bypass
+V19-0129,manual_gate,Auto OFF yoki akkaunt ulanmagan: yangi a’zo qo‘lda obuna bo‘ladi,True,False,retaining,True,True,not_member,False,invalid_target,FREE,False,False,manual_gate
+V19-0130,verify_membership,A’zolik noaniq: Bot API tekshiruvisiz ruxsat berilmaydi,True,True,retaining,True,True,unknown,True,invalid_target,FREE,False,False,verify_membership
+V19-0131,verify_membership,A’zolik noaniq: Bot API tekshiruvisiz ruxsat berilmaydi,True,False,retaining,True,True,unknown,True,network,FREE,False,False,verify_membership
+V19-0132,manual_gate,Auto OFF yoki akkaunt ulanmagan: yangi a’zo qo‘lda obuna bo‘ladi,True,False,retaining,True,True,not_member,False,,FREE,False,False,manual_gate
+V19-0133,verify_membership,A’zolik noaniq: Bot API tekshiruvisiz ruxsat berilmaydi,False,True,retaining,True,True,unknown,False,,FREE,False,False,verify_membership
+V19-0134,manual_gate,Auto OFF yoki akkaunt ulanmagan: yangi a’zo qo‘lda obuna bo‘ladi,False,True,active,True,True,not_member,False,,FREE,False,False,manual_gate
+V19-0135,already_member,Telegram a’zoligi tasdiqlangan: hisobni ikkilamasdan ruxsat,True,True,active,True,True,member,False,ChannelInvalidError,FREE,False,False,already_member
+V19-0136,verify_membership,A’zolik noaniq: Bot API tekshiruvisiz ruxsat berilmaydi,True,False,retaining,True,True,unknown,True,invalid_target,FREE,False,False,verify_membership
+V19-0137,verify_membership,A’zolik noaniq: Bot API tekshiruvisiz ruxsat berilmaydi,False,True,active,True,True,unknown,True,ChannelPrivateError,FREE,False,False,verify_membership
+V19-0138,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,False,True,paused,True,True,not_member,False,ChannelPrivateError,PREMIUM,True,False,bypass
+V19-0139,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",True,True,retaining,True,False,member,False,ChatWriteForbiddenError,FREE,False,False,no_gate
+V19-0140,verify_membership,A’zolik noaniq: Bot API tekshiruvisiz ruxsat berilmaydi,False,True,active,True,True,unknown,False,UserBannedInChannelError,FREE,False,False,verify_membership
+V19-0141,manual_gate_blocked,"Guruhga qo‘shilish cheklangan: Auto o‘chmaydi, qo‘lda yechim talab qilinadi",True,True,retaining,True,True,not_member,False,banned,FREE,False,False,manual_gate_blocked
+V19-0142,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",False,False,completed,False,False,member,False,ChatWriteForbiddenError,FREE,False,False,no_gate
+V19-0143,already_member,Telegram a’zoligi tasdiqlangan: hisobni ikkilamasdan ruxsat,False,False,active,True,True,member,False,invalid_target,FREE,False,False,already_member
+V19-0144,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,False,False,paused,False,True,not_member,True,ChannelPrivateError,PREMIUM,True,False,bypass
+V19-0145,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,False,True,retaining,True,False,not_member,True,account_revoked,PREMIUM,True,False,bypass
+V19-0146,verify_membership,A’zolik noaniq: Bot API tekshiruvisiz ruxsat berilmaydi,False,True,active,True,True,unknown,False,banned,FREE,False,False,verify_membership
+V19-0147,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,False,False,active,True,False,not_member,False,UserBannedInChannelError,PREMIUM,True,False,bypass
+V19-0148,manual_rejoin_blocked,Qayta qo‘shilish Telegram tomonidan taqiqlangan: qo‘lda yechim,True,True,retaining,True,True,not_member,True,UserBannedInChannelError,FREE,False,False,manual_rejoin_blocked
+V19-0149,already_member,Telegram a’zoligi tasdiqlangan: hisobni ikkilamasdan ruxsat,False,False,active,True,True,member,False,ChannelInvalidError,FREE,False,False,already_member
+V19-0150,manual_gate,Auto OFF yoki akkaunt ulanmagan: yangi a’zo qo‘lda obuna bo‘ladi,False,True,active,True,True,not_member,False,banned,FREE,False,False,manual_gate
+V19-0151,verify_membership,A’zolik noaniq: Bot API tekshiruvisiz ruxsat berilmaydi,True,False,active,True,True,unknown,True,network,FREE,False,False,verify_membership
+V19-0152,manual_gate,Auto OFF yoki akkaunt ulanmagan: yangi a’zo qo‘lda obuna bo‘ladi,False,True,retaining,True,True,not_member,False,,FREE,False,False,manual_gate
+V19-0153,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,False,True,retaining,True,False,unknown,True,UserBannedInChannelError,FREE,False,True,bypass
+V19-0154,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,False,True,active,False,False,not_member,False,account_revoked,FREE,False,True,bypass
+V19-0155,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,False,False,paused,True,False,not_member,True,invalid_target,PREMIUM,True,True,bypass
+V19-0156,already_member,Telegram a’zoligi tasdiqlangan: hisobni ikkilamasdan ruxsat,False,True,active,True,True,member,False,ChannelInvalidError,FREE,False,False,already_member
+V19-0157,retry_auto,Vaqtinchalik Telegram xatosi: Auto ON qoladi va qayta urinish rejalashtiriladi,True,True,retaining,True,True,not_member,False,FloodWaitError,FREE,False,False,retry_auto
+V19-0158,already_member,Telegram a’zoligi tasdiqlangan: hisobni ikkilamasdan ruxsat,True,False,active,True,True,member,False,,FREE,False,False,already_member
+V19-0159,manual_rejoin,Auto OFF yoki akkaunt ulanmagan: qayta obuna qo‘lda bajariladi,False,False,active,True,True,not_member,True,banned,FREE,False,False,manual_rejoin
+V19-0160,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,False,True,completed,False,False,not_member,False,UserBannedInChannelError,PREMIUM,True,True,bypass
+V19-0161,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,False,True,paused,True,True,member,False,network,PREMIUM,True,True,bypass
+V19-0162,manual_gate,Auto OFF yoki akkaunt ulanmagan: yangi a’zo qo‘lda obuna bo‘ladi,False,True,retaining,True,True,not_member,False,FloodWaitError,FREE,False,False,manual_gate
+V19-0163,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,True,True,active,True,True,unknown,True,invalid_target,PREMIUM,True,True,bypass
+V19-0164,already_member,Telegram a’zoligi tasdiqlangan: hisobni ikkilamasdan ruxsat,True,False,active,True,True,member,True,network,FREE,False,False,already_member
+V19-0165,already_member,Telegram a’zoligi tasdiqlangan: hisobni ikkilamasdan ruxsat,False,False,retaining,True,True,member,False,banned,FREE,False,False,already_member
+V19-0166,verify_membership,A’zolik noaniq: Bot API tekshiruvisiz ruxsat berilmaydi,True,False,retaining,True,True,unknown,False,,FREE,False,False,verify_membership
+V19-0167,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,False,True,active,False,True,unknown,False,network,PREMIUM,True,False,bypass
+V19-0168,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,True,False,retaining,False,True,member,True,private,FREE,False,True,bypass
+V19-0169,verify_membership,A’zolik noaniq: Bot API tekshiruvisiz ruxsat berilmaydi,False,False,active,True,True,unknown,False,UserBannedInChannelError,FREE,False,False,verify_membership
+V19-0170,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",True,False,completed,False,True,not_member,True,banned,FREE,False,False,no_gate
+V19-0171,already_member,Telegram a’zoligi tasdiqlangan: hisobni ikkilamasdan ruxsat,False,False,retaining,True,True,member,True,network,FREE,False,False,already_member
+V19-0172,manual_gate,Auto OFF yoki akkaunt ulanmagan: yangi a’zo qo‘lda obuna bo‘ladi,True,False,active,True,True,not_member,False,FloodWaitError,FREE,False,False,manual_gate
+V19-0173,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",True,False,paused,False,True,unknown,True,UserBannedInChannelError,FREE,False,False,no_gate
+V19-0174,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,True,False,active,True,True,not_member,False,account_revoked,PREMIUM,True,True,bypass
+V19-0175,already_member,Telegram a’zoligi tasdiqlangan: hisobni ikkilamasdan ruxsat,True,False,active,True,True,member,False,FloodWaitError,FREE,False,False,already_member
+V19-0176,manual_rejoin,Auto OFF yoki akkaunt ulanmagan: qayta obuna qo‘lda bajariladi,True,False,active,True,True,not_member,True,FloodWaitError,FREE,False,False,manual_rejoin
+V19-0177,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",True,True,completed,True,True,not_member,True,ChatWriteForbiddenError,FREE,False,False,no_gate
+V19-0178,already_member,Telegram a’zoligi tasdiqlangan: hisobni ikkilamasdan ruxsat,True,False,active,True,True,member,True,banned,FREE,False,False,already_member
+V19-0179,manual_gate,Auto OFF yoki akkaunt ulanmagan: yangi a’zo qo‘lda obuna bo‘ladi,True,False,retaining,True,True,not_member,False,network,FREE,False,False,manual_gate
+V19-0180,verify_membership,A’zolik noaniq: Bot API tekshiruvisiz ruxsat berilmaydi,False,True,retaining,True,True,unknown,True,ChannelInvalidError,FREE,False,False,verify_membership
+V19-0181,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",False,False,retaining,False,False,member,True,ChatWriteForbiddenError,FREE,False,False,no_gate
+V19-0182,manual_rejoin,Auto OFF yoki akkaunt ulanmagan: qayta obuna qo‘lda bajariladi,True,False,retaining,True,True,not_member,True,UserBannedInChannelError,FREE,False,False,manual_rejoin
+V19-0183,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",False,False,completed,True,True,member,False,banned,FREE,False,False,no_gate
+V19-0184,already_member,Telegram a’zoligi tasdiqlangan: hisobni ikkilamasdan ruxsat,False,False,retaining,True,True,member,False,UserBannedInChannelError,FREE,False,False,already_member
+V19-0185,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,True,True,completed,True,True,member,True,UserBannedInChannelError,FREE,False,True,bypass
+V19-0186,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",True,True,active,True,False,not_member,True,invalid_target,FREE,False,False,no_gate
+V19-0187,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,False,True,retaining,False,False,unknown,False,UserBannedInChannelError,PREMIUM,True,True,bypass
+V19-0188,verify_membership,A’zolik noaniq: Bot API tekshiruvisiz ruxsat berilmaydi,False,False,active,True,True,unknown,True,ChannelInvalidError,FREE,False,False,verify_membership
+V19-0189,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",False,False,paused,False,True,member,True,ChatWriteForbiddenError,FREE,False,False,no_gate
+V19-0190,already_member,Telegram a’zoligi tasdiqlangan: hisobni ikkilamasdan ruxsat,True,False,active,True,True,member,False,UserBannedInChannelError,FREE,False,False,already_member
+V19-0191,verify_membership,A’zolik noaniq: Bot API tekshiruvisiz ruxsat berilmaydi,True,False,retaining,True,True,unknown,False,invalid_target,FREE,False,False,verify_membership
+V19-0192,manual_rejoin,Auto OFF yoki akkaunt ulanmagan: qayta obuna qo‘lda bajariladi,True,False,retaining,True,True,not_member,True,,FREE,False,False,manual_rejoin
+V19-0193,verify_membership,A’zolik noaniq: Bot API tekshiruvisiz ruxsat berilmaydi,True,False,retaining,True,True,unknown,False,ChannelPrivateError,FREE,False,False,verify_membership
+V19-0194,verify_membership,A’zolik noaniq: Bot API tekshiruvisiz ruxsat berilmaydi,True,False,active,True,True,unknown,True,ChatWriteForbiddenError,FREE,False,False,verify_membership
+V19-0195,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",False,False,completed,False,True,not_member,True,account_revoked,FREE,False,False,no_gate
+V19-0196,manual_gate_blocked,"Guruhga qo‘shilish cheklangan: Auto o‘chmaydi, qo‘lda yechim talab qilinadi",True,True,active,True,True,not_member,False,ChannelInvalidError,FREE,False,False,manual_gate_blocked
+V19-0197,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",True,False,retaining,False,True,member,False,network,FREE,False,False,no_gate
+V19-0198,manual_rejoin,Auto OFF yoki akkaunt ulanmagan: qayta obuna qo‘lda bajariladi,False,False,active,True,True,not_member,True,ChatWriteForbiddenError,FREE,False,False,manual_rejoin
+V19-0199,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",False,True,active,False,True,member,True,FloodWaitError,FREE,False,False,no_gate
+V19-0200,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",False,False,paused,False,False,member,False,FloodWaitError,FREE,False,False,no_gate
+V19-0201,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",False,True,completed,False,False,unknown,False,private,FREE,False,False,no_gate
+V19-0202,manual_rejoin_blocked,Qayta qo‘shilish Telegram tomonidan taqiqlangan: qo‘lda yechim,True,True,active,True,True,not_member,True,ChatWriteForbiddenError,FREE,False,False,manual_rejoin_blocked
+V19-0203,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",False,False,completed,True,False,not_member,True,private,FREE,False,False,no_gate
+V19-0204,verify_membership,A’zolik noaniq: Bot API tekshiruvisiz ruxsat berilmaydi,False,False,active,True,True,unknown,True,ChannelPrivateError,FREE,False,False,verify_membership
+V19-0205,verify_membership,A’zolik noaniq: Bot API tekshiruvisiz ruxsat berilmaydi,True,True,active,True,True,unknown,False,,FREE,False,False,verify_membership
+V19-0206,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",True,True,paused,False,True,not_member,False,network,FREE,False,False,no_gate
+V19-0207,verify_membership,A’zolik noaniq: Bot API tekshiruvisiz ruxsat berilmaydi,True,True,retaining,True,True,unknown,True,network,FREE,False,False,verify_membership
+V19-0208,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",False,True,paused,False,False,member,False,private,FREE,False,False,no_gate
+V19-0209,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,True,True,retaining,True,False,not_member,False,account_revoked,FREE,False,True,bypass
+V19-0210,already_member,Telegram a’zoligi tasdiqlangan: hisobni ikkilamasdan ruxsat,False,False,retaining,True,True,member,False,,FREE,False,False,already_member
+V19-0211,verify_membership,A’zolik noaniq: Bot API tekshiruvisiz ruxsat berilmaydi,True,False,retaining,True,True,unknown,True,banned,FREE,False,False,verify_membership
+V19-0212,verify_membership,A’zolik noaniq: Bot API tekshiruvisiz ruxsat berilmaydi,True,True,active,True,True,unknown,True,FloodWaitError,FREE,False,False,verify_membership
+V19-0213,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,True,False,retaining,False,False,not_member,True,FloodWaitError,FREE,False,True,bypass
+V19-0214,already_member,Telegram a’zoligi tasdiqlangan: hisobni ikkilamasdan ruxsat,True,False,retaining,True,True,member,True,network,FREE,False,False,already_member
+V19-0215,already_member,Telegram a’zoligi tasdiqlangan: hisobni ikkilamasdan ruxsat,False,True,active,True,True,member,True,ChatWriteForbiddenError,FREE,False,False,already_member
+V19-0216,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,True,True,active,True,False,unknown,False,ChannelInvalidError,PREMIUM,True,True,bypass
+V19-0217,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,True,True,retaining,False,True,member,True,private,PREMIUM,True,True,bypass
+V19-0218,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,False,True,completed,False,False,member,True,ChannelInvalidError,FREE,False,True,bypass
+V19-0219,verify_membership,A’zolik noaniq: Bot API tekshiruvisiz ruxsat berilmaydi,True,True,retaining,True,True,unknown,False,,FREE,False,False,verify_membership
+V19-0220,already_member,Telegram a’zoligi tasdiqlangan: hisobni ikkilamasdan ruxsat,True,False,retaining,True,True,member,False,banned,FREE,False,False,already_member
+V19-0221,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,True,True,paused,False,False,not_member,False,invalid_target,FREE,False,True,bypass
+V19-0222,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,False,True,active,False,True,member,True,ChannelPrivateError,PREMIUM,True,True,bypass
+V19-0223,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,True,False,completed,True,False,not_member,True,ChannelInvalidError,PREMIUM,True,False,bypass
+V19-0224,already_member,Telegram a’zoligi tasdiqlangan: hisobni ikkilamasdan ruxsat,True,True,retaining,True,True,member,True,ChannelPrivateError,FREE,False,False,already_member
+V19-0225,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,True,True,active,True,False,unknown,True,banned,PREMIUM,True,True,bypass
+V19-0226,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,False,False,completed,True,True,member,True,,PREMIUM,True,True,bypass
+V19-0227,verify_membership,A’zolik noaniq: Bot API tekshiruvisiz ruxsat berilmaydi,False,True,retaining,True,True,unknown,False,ChannelInvalidError,FREE,False,False,verify_membership
+V19-0228,already_member,Telegram a’zoligi tasdiqlangan: hisobni ikkilamasdan ruxsat,False,True,retaining,True,True,member,False,banned,FREE,False,False,already_member
+V19-0229,verify_membership,A’zolik noaniq: Bot API tekshiruvisiz ruxsat berilmaydi,False,True,active,True,True,unknown,False,invalid_target,FREE,False,False,verify_membership
+V19-0230,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,False,True,completed,True,False,member,True,ChannelInvalidError,PREMIUM,True,False,bypass
+V19-0231,already_member,Telegram a’zoligi tasdiqlangan: hisobni ikkilamasdan ruxsat,True,True,active,True,True,member,False,account_revoked,FREE,False,False,already_member
+V19-0232,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",True,True,active,True,False,not_member,True,banned,FREE,False,False,no_gate
+V19-0233,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,True,True,completed,False,True,unknown,True,ChannelInvalidError,PREMIUM,True,True,bypass
+V19-0234,manual_gate,Auto OFF yoki akkaunt ulanmagan: yangi a’zo qo‘lda obuna bo‘ladi,True,False,retaining,True,True,not_member,False,FloodWaitError,FREE,False,False,manual_gate
+V19-0235,already_member,Telegram a’zoligi tasdiqlangan: hisobni ikkilamasdan ruxsat,True,True,active,True,True,member,True,,FREE,False,False,already_member
+V19-0236,manual_gate,Auto OFF yoki akkaunt ulanmagan: yangi a’zo qo‘lda obuna bo‘ladi,True,False,retaining,True,True,not_member,False,private,FREE,False,False,manual_gate
+V19-0237,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,False,True,active,False,True,not_member,True,invalid_target,FREE,False,True,bypass
+V19-0238,manual_rejoin,Auto OFF yoki akkaunt ulanmagan: qayta obuna qo‘lda bajariladi,False,True,retaining,True,True,not_member,True,network,FREE,False,False,manual_rejoin
+V19-0239,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,False,False,paused,False,False,not_member,False,invalid_target,FREE,False,True,bypass
+V19-0240,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",False,False,completed,True,False,unknown,True,FloodWaitError,FREE,False,False,no_gate
+V19-0241,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,True,True,active,True,True,member,False,ChatWriteForbiddenError,PREMIUM,True,False,bypass
+V19-0242,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,True,True,active,True,False,member,True,,PREMIUM,True,False,bypass
+V19-0243,already_member,Telegram a’zoligi tasdiqlangan: hisobni ikkilamasdan ruxsat,False,False,retaining,True,True,member,True,ChannelPrivateError,FREE,False,False,already_member
+V19-0244,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",False,True,retaining,False,False,unknown,True,private,FREE,False,False,no_gate
+V19-0245,manual_gate,Auto OFF yoki akkaunt ulanmagan: yangi a’zo qo‘lda obuna bo‘ladi,True,False,active,True,True,not_member,False,,FREE,False,False,manual_gate
+V19-0246,verify_membership,A’zolik noaniq: Bot API tekshiruvisiz ruxsat berilmaydi,False,True,active,True,True,unknown,True,UserBannedInChannelError,FREE,False,False,verify_membership
+V19-0247,manual_rejoin,Auto OFF yoki akkaunt ulanmagan: qayta obuna qo‘lda bajariladi,True,False,retaining,True,True,not_member,True,ChannelPrivateError,FREE,False,False,manual_rejoin
+V19-0248,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,False,True,retaining,False,True,unknown,False,ChannelInvalidError,PREMIUM,True,True,bypass
+V19-0249,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,True,True,retaining,True,False,not_member,False,ChannelPrivateError,PREMIUM,True,False,bypass
+V19-0250,verify_membership,A’zolik noaniq: Bot API tekshiruvisiz ruxsat berilmaydi,False,True,active,True,True,unknown,False,,FREE,False,False,verify_membership
+V19-0251,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",False,True,retaining,False,False,member,True,banned,FREE,False,False,no_gate
+V19-0252,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",False,False,completed,True,False,not_member,False,ChatWriteForbiddenError,FREE,False,False,no_gate
+V19-0253,already_member,Telegram a’zoligi tasdiqlangan: hisobni ikkilamasdan ruxsat,True,True,retaining,True,True,member,False,banned,FREE,False,False,already_member
+V19-0254,manual_gate,Auto OFF yoki akkaunt ulanmagan: yangi a’zo qo‘lda obuna bo‘ladi,False,True,retaining,True,True,not_member,False,banned,FREE,False,False,manual_gate
+V19-0255,verify_membership,A’zolik noaniq: Bot API tekshiruvisiz ruxsat berilmaydi,True,False,active,True,True,unknown,False,private,FREE,False,False,verify_membership
+V19-0256,manual_gate_blocked,"Guruhga qo‘shilish cheklangan: Auto o‘chmaydi, qo‘lda yechim talab qilinadi",True,True,retaining,True,True,not_member,False,ChannelInvalidError,FREE,False,False,manual_gate_blocked
+V19-0257,manual_rejoin,Auto OFF yoki akkaunt ulanmagan: qayta obuna qo‘lda bajariladi,True,False,active,True,True,not_member,True,private,FREE,False,False,manual_rejoin
+V19-0258,verify_membership,A’zolik noaniq: Bot API tekshiruvisiz ruxsat berilmaydi,True,True,retaining,True,True,unknown,True,,FREE,False,False,verify_membership
+V19-0259,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",False,False,active,True,False,not_member,False,ChannelPrivateError,FREE,False,False,no_gate
+V19-0260,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,True,False,paused,False,False,not_member,True,banned,PREMIUM,True,False,bypass
+V19-0261,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,False,True,paused,False,True,unknown,True,banned,PREMIUM,True,False,bypass
+V19-0262,already_member,Telegram a’zoligi tasdiqlangan: hisobni ikkilamasdan ruxsat,False,True,active,True,True,member,True,private,FREE,False,False,already_member
+V19-0263,already_member,Telegram a’zoligi tasdiqlangan: hisobni ikkilamasdan ruxsat,False,False,retaining,True,True,member,True,invalid_target,FREE,False,False,already_member
+V19-0264,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,False,False,paused,False,False,unknown,True,FloodWaitError,FREE,False,True,bypass
+V19-0265,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,False,True,completed,True,True,not_member,True,network,FREE,False,True,bypass
+V19-0266,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",False,True,active,True,False,member,True,UserBannedInChannelError,FREE,False,False,no_gate
+V19-0267,already_member,Telegram a’zoligi tasdiqlangan: hisobni ikkilamasdan ruxsat,False,False,active,True,True,member,True,ChatWriteForbiddenError,FREE,False,False,already_member
+V19-0268,verify_membership,A’zolik noaniq: Bot API tekshiruvisiz ruxsat berilmaydi,False,False,active,True,True,unknown,True,network,FREE,False,False,verify_membership
+V19-0269,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",False,False,completed,False,True,member,True,invalid_target,FREE,False,False,no_gate
+V19-0270,manual_gate,Auto OFF yoki akkaunt ulanmagan: yangi a’zo qo‘lda obuna bo‘ladi,False,False,active,True,True,not_member,False,ChannelInvalidError,FREE,False,False,manual_gate
+V19-0271,manual_rejoin,Auto OFF yoki akkaunt ulanmagan: qayta obuna qo‘lda bajariladi,False,True,active,True,True,not_member,True,ChatWriteForbiddenError,FREE,False,False,manual_rejoin
+V19-0272,already_member,Telegram a’zoligi tasdiqlangan: hisobni ikkilamasdan ruxsat,False,True,retaining,True,True,member,False,ChannelPrivateError,FREE,False,False,already_member
+V19-0273,already_member,Telegram a’zoligi tasdiqlangan: hisobni ikkilamasdan ruxsat,False,False,active,True,True,member,True,FloodWaitError,FREE,False,False,already_member
+V19-0274,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",True,True,retaining,True,False,unknown,True,banned,FREE,False,False,no_gate
+V19-0275,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",False,True,completed,True,False,unknown,False,invalid_target,FREE,False,False,no_gate
+V19-0276,manual_gate,Auto OFF yoki akkaunt ulanmagan: yangi a’zo qo‘lda obuna bo‘ladi,False,True,retaining,True,True,not_member,False,UserBannedInChannelError,FREE,False,False,manual_gate
+V19-0277,manual_rejoin,Auto OFF yoki akkaunt ulanmagan: qayta obuna qo‘lda bajariladi,False,True,retaining,True,True,not_member,True,FloodWaitError,FREE,False,False,manual_rejoin
+V19-0278,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",False,False,paused,False,True,unknown,True,account_revoked,FREE,False,False,no_gate
+V19-0279,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,True,False,retaining,False,False,not_member,True,banned,PREMIUM,True,True,bypass
+V19-0280,already_member,Telegram a’zoligi tasdiqlangan: hisobni ikkilamasdan ruxsat,True,True,active,True,True,member,True,ChannelPrivateError,FREE,False,False,already_member
+V19-0281,manual_gate,Auto OFF yoki akkaunt ulanmagan: yangi a’zo qo‘lda obuna bo‘ladi,False,True,retaining,True,True,not_member,False,network,FREE,False,False,manual_gate
+V19-0282,already_member,Telegram a’zoligi tasdiqlangan: hisobni ikkilamasdan ruxsat,True,False,active,True,True,member,True,,FREE,False,False,already_member
+V19-0283,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",True,True,retaining,False,False,not_member,True,,FREE,False,False,no_gate
+V19-0284,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",True,False,active,False,False,member,True,FloodWaitError,FREE,False,False,no_gate
+V19-0285,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",False,False,completed,False,False,not_member,False,account_revoked,FREE,False,False,no_gate
+V19-0286,manual_rejoin,Auto OFF yoki akkaunt ulanmagan: qayta obuna qo‘lda bajariladi,True,False,active,True,True,not_member,True,invalid_target,FREE,False,False,manual_rejoin
+V19-0287,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,False,False,active,True,False,member,False,,PREMIUM,True,False,bypass
+V19-0288,already_member,Telegram a’zoligi tasdiqlangan: hisobni ikkilamasdan ruxsat,True,False,active,True,True,member,True,account_revoked,FREE,False,False,already_member
+V19-0289,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",True,False,active,False,True,not_member,True,FloodWaitError,FREE,False,False,no_gate
+V19-0290,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",True,True,completed,False,True,not_member,True,private,FREE,False,False,no_gate
+V19-0291,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",False,True,completed,False,True,unknown,False,ChannelPrivateError,FREE,False,False,no_gate
+V19-0292,already_member,Telegram a’zoligi tasdiqlangan: hisobni ikkilamasdan ruxsat,True,False,retaining,True,True,member,False,ChannelInvalidError,FREE,False,False,already_member
+V19-0293,verify_membership,A’zolik noaniq: Bot API tekshiruvisiz ruxsat berilmaydi,False,False,active,True,True,unknown,True,invalid_target,FREE,False,False,verify_membership
+V19-0294,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,True,True,active,False,True,member,True,private,PREMIUM,True,False,bypass
+V19-0295,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",True,False,retaining,False,False,unknown,False,network,FREE,False,False,no_gate
+V19-0296,manual_gate_blocked,"Guruhga qo‘shilish cheklangan: Auto o‘chmaydi, qo‘lda yechim talab qilinadi",True,True,retaining,True,True,not_member,False,invalid_target,FREE,False,False,manual_gate_blocked
+V19-0297,already_member,Telegram a’zoligi tasdiqlangan: hisobni ikkilamasdan ruxsat,True,True,active,True,True,member,True,invalid_target,FREE,False,False,already_member
+V19-0298,manual_rejoin,Auto OFF yoki akkaunt ulanmagan: qayta obuna qo‘lda bajariladi,False,False,retaining,True,True,not_member,True,banned,FREE,False,False,manual_rejoin
+V19-0299,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",True,False,paused,True,False,unknown,False,banned,FREE,False,False,no_gate
+V19-0300,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",True,True,completed,False,False,unknown,False,account_revoked,FREE,False,False,no_gate
+V19-0301,verify_membership,A’zolik noaniq: Bot API tekshiruvisiz ruxsat berilmaydi,True,False,active,True,True,unknown,False,ChannelInvalidError,FREE,False,False,verify_membership
+V19-0302,already_member,Telegram a’zoligi tasdiqlangan: hisobni ikkilamasdan ruxsat,True,False,active,True,True,member,False,banned,FREE,False,False,already_member
+V19-0303,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",True,True,paused,False,True,not_member,False,ChannelInvalidError,FREE,False,False,no_gate
+V19-0304,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,False,False,paused,True,True,member,False,FloodWaitError,PREMIUM,True,False,bypass
+V19-0305,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",True,False,retaining,True,False,unknown,False,FloodWaitError,FREE,False,False,no_gate
+V19-0306,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,False,False,active,False,False,unknown,True,ChatWriteForbiddenError,PREMIUM,True,True,bypass
+V19-0307,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",False,False,completed,True,False,unknown,True,account_revoked,FREE,False,False,no_gate
+V19-0308,already_member,Telegram a’zoligi tasdiqlangan: hisobni ikkilamasdan ruxsat,False,False,retaining,True,True,member,False,ChatWriteForbiddenError,FREE,False,False,already_member
+V19-0309,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,True,True,paused,True,False,unknown,False,banned,FREE,False,True,bypass
+V19-0310,verify_membership,A’zolik noaniq: Bot API tekshiruvisiz ruxsat berilmaydi,False,True,active,True,True,unknown,True,private,FREE,False,False,verify_membership
+V19-0311,verify_membership,A’zolik noaniq: Bot API tekshiruvisiz ruxsat berilmaydi,False,False,active,True,True,unknown,True,account_revoked,FREE,False,False,verify_membership
+V19-0312,retry_auto,Vaqtinchalik Telegram xatosi: Auto ON qoladi va qayta urinish rejalashtiriladi,True,True,active,True,True,not_member,True,FloodWaitError,FREE,False,False,retry_auto
+V19-0313,manual_gate,Auto OFF yoki akkaunt ulanmagan: yangi a’zo qo‘lda obuna bo‘ladi,False,False,active,True,True,not_member,False,ChannelPrivateError,FREE,False,False,manual_gate
+V19-0314,verify_membership,A’zolik noaniq: Bot API tekshiruvisiz ruxsat berilmaydi,True,False,retaining,True,True,unknown,True,UserBannedInChannelError,FREE,False,False,verify_membership
+V19-0315,verify_membership,A’zolik noaniq: Bot API tekshiruvisiz ruxsat berilmaydi,True,True,active,True,True,unknown,True,ChannelPrivateError,FREE,False,False,verify_membership
+V19-0316,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,False,True,active,False,False,unknown,True,private,PREMIUM,True,False,bypass
+V19-0317,already_member,Telegram a’zoligi tasdiqlangan: hisobni ikkilamasdan ruxsat,False,False,retaining,True,True,member,True,ChannelInvalidError,FREE,False,False,already_member
+V19-0318,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,False,True,retaining,False,False,member,False,network,FREE,False,True,bypass
+V19-0319,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",False,False,paused,False,False,unknown,True,banned,FREE,False,False,no_gate
+V19-0320,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",True,False,paused,False,False,member,False,FloodWaitError,FREE,False,False,no_gate
+V19-0321,verify_membership,A’zolik noaniq: Bot API tekshiruvisiz ruxsat berilmaydi,False,False,active,True,True,unknown,False,ChatWriteForbiddenError,FREE,False,False,verify_membership
+V19-0322,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",True,True,active,False,True,member,True,ChannelPrivateError,FREE,False,False,no_gate
+V19-0323,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,True,False,paused,True,False,member,False,UserBannedInChannelError,PREMIUM,True,True,bypass
+V19-0324,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",True,False,completed,False,True,unknown,False,FloodWaitError,FREE,False,False,no_gate
+V19-0325,manual_gate_blocked,"Guruhga qo‘shilish cheklangan: Auto o‘chmaydi, qo‘lda yechim talab qilinadi",True,True,retaining,True,True,not_member,False,ChannelPrivateError,FREE,False,False,manual_gate_blocked
+V19-0326,verify_membership,A’zolik noaniq: Bot API tekshiruvisiz ruxsat berilmaydi,False,True,retaining,True,True,unknown,False,invalid_target,FREE,False,False,verify_membership
+V19-0327,verify_membership,A’zolik noaniq: Bot API tekshiruvisiz ruxsat berilmaydi,False,True,active,True,True,unknown,False,network,FREE,False,False,verify_membership
+V19-0328,verify_membership,A’zolik noaniq: Bot API tekshiruvisiz ruxsat berilmaydi,False,False,retaining,True,True,unknown,False,private,FREE,False,False,verify_membership
+V19-0329,verify_membership,A’zolik noaniq: Bot API tekshiruvisiz ruxsat berilmaydi,False,True,retaining,True,True,unknown,False,account_revoked,FREE,False,False,verify_membership
+V19-0330,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",False,True,retaining,False,True,member,True,network,FREE,False,False,no_gate
+V19-0331,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,False,True,retaining,False,True,not_member,False,ChannelInvalidError,FREE,False,True,bypass
+V19-0332,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,True,False,completed,False,True,member,False,ChatWriteForbiddenError,PREMIUM,True,True,bypass
+V19-0333,verify_membership,A’zolik noaniq: Bot API tekshiruvisiz ruxsat berilmaydi,False,False,active,True,True,unknown,True,UserBannedInChannelError,FREE,False,False,verify_membership
+V19-0334,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",False,False,paused,True,True,unknown,False,invalid_target,FREE,False,False,no_gate
+V19-0335,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",False,False,paused,False,False,not_member,True,account_revoked,FREE,False,False,no_gate
+V19-0336,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",True,False,completed,False,True,not_member,False,banned,FREE,False,False,no_gate
+V19-0337,manual_gate,Auto OFF yoki akkaunt ulanmagan: yangi a’zo qo‘lda obuna bo‘ladi,False,False,retaining,True,True,not_member,False,account_revoked,FREE,False,False,manual_gate
+V19-0338,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",True,False,retaining,True,False,not_member,True,invalid_target,FREE,False,False,no_gate
+V19-0339,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,True,True,active,False,True,unknown,False,FloodWaitError,PREMIUM,True,False,bypass
+V19-0340,manual_gate,Auto OFF yoki akkaunt ulanmagan: yangi a’zo qo‘lda obuna bo‘ladi,True,False,active,True,True,not_member,False,banned,FREE,False,False,manual_gate
+V19-0341,already_member,Telegram a’zoligi tasdiqlangan: hisobni ikkilamasdan ruxsat,True,True,active,True,True,member,False,private,FREE,False,False,already_member
+V19-0342,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",False,False,retaining,False,False,unknown,True,UserBannedInChannelError,FREE,False,False,no_gate
+V19-0343,already_member,Telegram a’zoligi tasdiqlangan: hisobni ikkilamasdan ruxsat,True,False,retaining,True,True,member,False,account_revoked,FREE,False,False,already_member
+V19-0344,manual_gate,Auto OFF yoki akkaunt ulanmagan: yangi a’zo qo‘lda obuna bo‘ladi,False,False,retaining,True,True,not_member,False,private,FREE,False,False,manual_gate
+V19-0345,already_member,Telegram a’zoligi tasdiqlangan: hisobni ikkilamasdan ruxsat,False,False,active,True,True,member,False,UserBannedInChannelError,FREE,False,False,already_member
+V19-0346,verify_membership,A’zolik noaniq: Bot API tekshiruvisiz ruxsat berilmaydi,True,False,active,True,True,unknown,True,,FREE,False,False,verify_membership
+V19-0347,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",True,True,retaining,True,False,not_member,True,invalid_target,FREE,False,False,no_gate
+V19-0348,verify_membership,A’zolik noaniq: Bot API tekshiruvisiz ruxsat berilmaydi,True,False,active,True,True,unknown,False,ChannelPrivateError,FREE,False,False,verify_membership
+V19-0349,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,False,False,retaining,True,True,unknown,True,ChatWriteForbiddenError,PREMIUM,True,True,bypass
+V19-0350,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",True,True,completed,False,True,not_member,False,invalid_target,FREE,False,False,no_gate
+V19-0351,retry_auto,Vaqtinchalik Telegram xatosi: Auto ON qoladi va qayta urinish rejalashtiriladi,True,True,active,True,True,not_member,False,network,FREE,False,False,retry_auto
+V19-0352,manual_rejoin_blocked,Qayta qo‘shilish Telegram tomonidan taqiqlangan: qo‘lda yechim,True,True,retaining,True,True,not_member,True,invalid_target,FREE,False,False,manual_rejoin_blocked
+V19-0353,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,True,True,paused,True,True,member,False,FloodWaitError,PREMIUM,True,True,bypass
+V19-0354,verify_membership,A’zolik noaniq: Bot API tekshiruvisiz ruxsat berilmaydi,True,True,active,True,True,unknown,True,UserBannedInChannelError,FREE,False,False,verify_membership
+V19-0355,auto_rejoin,"Auto ON, chiqib ketgan a’zo va ochiq saqlanish davri: qayta qo‘shish",True,True,active,True,True,not_member,True,,FREE,False,False,auto_rejoin
+V19-0356,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,False,True,completed,True,False,not_member,False,banned,PREMIUM,True,False,bypass
+V19-0357,already_member,Telegram a’zoligi tasdiqlangan: hisobni ikkilamasdan ruxsat,False,False,active,True,True,member,False,ChatWriteForbiddenError,FREE,False,False,already_member
+V19-0358,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,False,False,paused,False,True,not_member,False,banned,FREE,False,True,bypass
+V19-0359,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,False,True,paused,False,False,unknown,False,account_revoked,PREMIUM,True,True,bypass
+V19-0360,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,False,False,retaining,False,True,unknown,False,ChannelPrivateError,FREE,False,True,bypass
+V19-0361,verify_membership,A’zolik noaniq: Bot API tekshiruvisiz ruxsat berilmaydi,False,True,retaining,True,True,unknown,False,ChannelPrivateError,FREE,False,False,verify_membership
+V19-0362,already_member,Telegram a’zoligi tasdiqlangan: hisobni ikkilamasdan ruxsat,False,True,active,True,True,member,True,account_revoked,FREE,False,False,already_member
+V19-0363,manual_rejoin,Auto OFF yoki akkaunt ulanmagan: qayta obuna qo‘lda bajariladi,True,False,retaining,True,True,not_member,True,account_revoked,FREE,False,False,manual_rejoin
+V19-0364,manual_gate,Auto OFF yoki akkaunt ulanmagan: yangi a’zo qo‘lda obuna bo‘ladi,True,False,active,True,True,not_member,False,invalid_target,FREE,False,False,manual_gate
+V19-0365,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,True,True,paused,True,True,unknown,False,banned,FREE,False,True,bypass
+V19-0366,already_member,Telegram a’zoligi tasdiqlangan: hisobni ikkilamasdan ruxsat,False,True,retaining,True,True,member,False,ChatWriteForbiddenError,FREE,False,False,already_member
+V19-0367,already_member,Telegram a’zoligi tasdiqlangan: hisobni ikkilamasdan ruxsat,False,False,retaining,True,True,member,True,account_revoked,FREE,False,False,already_member
+V19-0368,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",True,False,paused,False,False,member,True,account_revoked,FREE,False,False,no_gate
+V19-0369,verify_membership,A’zolik noaniq: Bot API tekshiruvisiz ruxsat berilmaydi,False,False,active,True,True,unknown,False,FloodWaitError,FREE,False,False,verify_membership
+V19-0370,manual_rejoin_blocked,Qayta qo‘shilish Telegram tomonidan taqiqlangan: qo‘lda yechim,True,True,active,True,True,not_member,True,private,FREE,False,False,manual_rejoin_blocked
+V19-0371,already_member,Telegram a’zoligi tasdiqlangan: hisobni ikkilamasdan ruxsat,False,True,retaining,True,True,member,True,banned,FREE,False,False,already_member
+V19-0372,verify_membership,A’zolik noaniq: Bot API tekshiruvisiz ruxsat berilmaydi,False,False,retaining,True,True,unknown,False,FloodWaitError,FREE,False,False,verify_membership
+V19-0373,verify_membership,A’zolik noaniq: Bot API tekshiruvisiz ruxsat berilmaydi,False,True,retaining,True,True,unknown,True,FloodWaitError,FREE,False,False,verify_membership
+V19-0374,manual_rejoin,Auto OFF yoki akkaunt ulanmagan: qayta obuna qo‘lda bajariladi,True,False,retaining,True,True,not_member,True,invalid_target,FREE,False,False,manual_rejoin
+V19-0375,manual_gate,Auto OFF yoki akkaunt ulanmagan: yangi a’zo qo‘lda obuna bo‘ladi,True,False,retaining,True,True,not_member,False,ChannelInvalidError,FREE,False,False,manual_gate
+V19-0376,verify_membership,A’zolik noaniq: Bot API tekshiruvisiz ruxsat berilmaydi,True,True,active,True,True,unknown,True,ChatWriteForbiddenError,FREE,False,False,verify_membership
+V19-0377,already_member,Telegram a’zoligi tasdiqlangan: hisobni ikkilamasdan ruxsat,False,True,active,True,True,member,False,ChatWriteForbiddenError,FREE,False,False,already_member
+V19-0378,verify_membership,A’zolik noaniq: Bot API tekshiruvisiz ruxsat berilmaydi,False,False,active,True,True,unknown,True,private,FREE,False,False,verify_membership
+V19-0379,manual_rejoin_blocked,Qayta qo‘shilish Telegram tomonidan taqiqlangan: qo‘lda yechim,True,True,active,True,True,not_member,True,account_revoked,FREE,False,False,manual_rejoin_blocked
+V19-0380,already_member,Telegram a’zoligi tasdiqlangan: hisobni ikkilamasdan ruxsat,True,False,retaining,True,True,member,True,UserBannedInChannelError,FREE,False,False,already_member
+V19-0381,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",False,False,paused,False,True,member,True,private,FREE,False,False,no_gate
+V19-0382,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,False,False,retaining,True,True,member,False,ChannelPrivateError,PREMIUM,True,False,bypass
+V19-0383,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,True,False,retaining,False,False,unknown,False,banned,FREE,False,True,bypass
+V19-0384,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",True,True,completed,False,False,unknown,True,private,FREE,False,False,no_gate
+V19-0385,verify_membership,A’zolik noaniq: Bot API tekshiruvisiz ruxsat berilmaydi,False,False,retaining,True,True,unknown,True,private,FREE,False,False,verify_membership
+V19-0386,verify_membership,A’zolik noaniq: Bot API tekshiruvisiz ruxsat berilmaydi,True,True,retaining,True,True,unknown,False,UserBannedInChannelError,FREE,False,False,verify_membership
+V19-0387,already_member,Telegram a’zoligi tasdiqlangan: hisobni ikkilamasdan ruxsat,True,False,retaining,True,True,member,True,account_revoked,FREE,False,False,already_member
+V19-0388,manual_gate,Auto OFF yoki akkaunt ulanmagan: yangi a’zo qo‘lda obuna bo‘ladi,False,False,retaining,True,True,not_member,False,ChannelInvalidError,FREE,False,False,manual_gate
+V19-0389,verify_membership,A’zolik noaniq: Bot API tekshiruvisiz ruxsat berilmaydi,True,True,retaining,True,True,unknown,True,UserBannedInChannelError,FREE,False,False,verify_membership
+V19-0390,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,True,False,paused,False,False,unknown,True,banned,PREMIUM,True,False,bypass
+V19-0391,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",False,True,completed,False,True,unknown,True,private,FREE,False,False,no_gate
+V19-0392,manual_rejoin,Auto OFF yoki akkaunt ulanmagan: qayta obuna qo‘lda bajariladi,False,True,retaining,True,True,not_member,True,private,FREE,False,False,manual_rejoin
+V19-0393,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",True,False,retaining,False,False,unknown,False,private,FREE,False,False,no_gate
+V19-0394,verify_membership,A’zolik noaniq: Bot API tekshiruvisiz ruxsat berilmaydi,False,True,retaining,True,True,unknown,True,account_revoked,FREE,False,False,verify_membership
+V19-0395,already_member,Telegram a’zoligi tasdiqlangan: hisobni ikkilamasdan ruxsat,True,True,retaining,True,True,member,False,ChannelInvalidError,FREE,False,False,already_member
+V19-0396,already_member,Telegram a’zoligi tasdiqlangan: hisobni ikkilamasdan ruxsat,True,False,retaining,True,True,member,False,ChannelPrivateError,FREE,False,False,already_member
+V19-0397,verify_membership,A’zolik noaniq: Bot API tekshiruvisiz ruxsat berilmaydi,False,False,retaining,True,True,unknown,False,ChannelPrivateError,FREE,False,False,verify_membership
+V19-0398,manual_rejoin,Auto OFF yoki akkaunt ulanmagan: qayta obuna qo‘lda bajariladi,True,False,active,True,True,not_member,True,account_revoked,FREE,False,False,manual_rejoin
+V19-0399,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",False,True,completed,False,True,unknown,False,UserBannedInChannelError,FREE,False,False,no_gate
+V19-0400,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,False,True,paused,False,False,unknown,False,network,PREMIUM,True,True,bypass
+V19-0401,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,False,True,paused,True,True,not_member,True,ChannelPrivateError,PREMIUM,True,True,bypass
+V19-0402,already_member,Telegram a’zoligi tasdiqlangan: hisobni ikkilamasdan ruxsat,True,True,active,True,True,member,True,UserBannedInChannelError,FREE,False,False,already_member
+V19-0403,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",False,True,active,False,False,unknown,False,ChatWriteForbiddenError,FREE,False,False,no_gate
+V19-0404,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",False,True,completed,False,True,not_member,False,FloodWaitError,FREE,False,False,no_gate
+V19-0405,verify_membership,A’zolik noaniq: Bot API tekshiruvisiz ruxsat berilmaydi,True,True,active,True,True,unknown,False,network,FREE,False,False,verify_membership
+V19-0406,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",True,True,paused,True,False,member,False,private,FREE,False,False,no_gate
+V19-0407,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,False,False,retaining,False,True,not_member,False,FloodWaitError,PREMIUM,True,True,bypass
+V19-0408,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,True,False,completed,False,False,member,True,private,FREE,False,True,bypass
+V19-0409,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",False,False,paused,True,True,member,False,FloodWaitError,FREE,False,False,no_gate
+V19-0410,manual_gate_blocked,"Guruhga qo‘shilish cheklangan: Auto o‘chmaydi, qo‘lda yechim talab qilinadi",True,True,active,True,True,not_member,False,private,FREE,False,False,manual_gate_blocked
+V19-0411,verify_membership,A’zolik noaniq: Bot API tekshiruvisiz ruxsat berilmaydi,False,False,retaining,True,True,unknown,False,ChannelInvalidError,FREE,False,False,verify_membership
+V19-0412,retry_auto,Vaqtinchalik Telegram xatosi: Auto ON qoladi va qayta urinish rejalashtiriladi,True,True,active,True,True,not_member,False,FloodWaitError,FREE,False,False,retry_auto
+V19-0413,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",False,True,retaining,False,True,member,True,private,FREE,False,False,no_gate
+V19-0414,manual_rejoin,Auto OFF yoki akkaunt ulanmagan: qayta obuna qo‘lda bajariladi,False,False,active,True,True,not_member,True,invalid_target,FREE,False,False,manual_rejoin
+V19-0415,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,True,True,completed,True,False,not_member,False,FloodWaitError,FREE,False,True,bypass
+V19-0416,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,True,False,retaining,True,True,not_member,False,private,FREE,False,True,bypass
+V19-0417,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,True,True,paused,False,True,unknown,False,account_revoked,PREMIUM,True,True,bypass
+V19-0418,verify_membership,A’zolik noaniq: Bot API tekshiruvisiz ruxsat berilmaydi,True,False,active,True,True,unknown,True,ChannelInvalidError,FREE,False,False,verify_membership
+V19-0419,verify_membership,A’zolik noaniq: Bot API tekshiruvisiz ruxsat berilmaydi,False,True,retaining,True,True,unknown,False,network,FREE,False,False,verify_membership
+V19-0420,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,False,False,completed,True,True,unknown,True,network,PREMIUM,True,False,bypass
+V19-0421,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",False,True,active,True,False,member,False,ChatWriteForbiddenError,FREE,False,False,no_gate
+V19-0422,manual_gate,Auto OFF yoki akkaunt ulanmagan: yangi a’zo qo‘lda obuna bo‘ladi,False,True,active,True,True,not_member,False,invalid_target,FREE,False,False,manual_gate
+V19-0423,already_member,Telegram a’zoligi tasdiqlangan: hisobni ikkilamasdan ruxsat,False,True,active,True,True,member,True,,FREE,False,False,already_member
+V19-0424,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",False,False,paused,False,False,not_member,True,UserBannedInChannelError,FREE,False,False,no_gate
+V19-0425,verify_membership,A’zolik noaniq: Bot API tekshiruvisiz ruxsat berilmaydi,True,True,retaining,True,True,unknown,False,account_revoked,FREE,False,False,verify_membership
+V19-0426,manual_gate_blocked,"Guruhga qo‘shilish cheklangan: Auto o‘chmaydi, qo‘lda yechim talab qilinadi",True,True,active,True,True,not_member,False,UserBannedInChannelError,FREE,False,False,manual_gate_blocked
+V19-0427,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,False,True,completed,True,False,member,True,banned,PREMIUM,True,True,bypass
+V19-0428,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",False,True,active,False,False,not_member,True,banned,FREE,False,False,no_gate
+V19-0429,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,False,False,retaining,False,False,member,True,account_revoked,PREMIUM,True,True,bypass
+V19-0430,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",True,True,active,True,False,unknown,True,banned,FREE,False,False,no_gate
+V19-0431,manual_gate,Auto OFF yoki akkaunt ulanmagan: yangi a’zo qo‘lda obuna bo‘ladi,False,False,retaining,True,True,not_member,False,,FREE,False,False,manual_gate
+V19-0432,already_member,Telegram a’zoligi tasdiqlangan: hisobni ikkilamasdan ruxsat,True,True,retaining,True,True,member,True,account_revoked,FREE,False,False,already_member
+V19-0433,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,False,False,active,True,False,unknown,False,FloodWaitError,FREE,False,True,bypass
+V19-0434,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",True,True,paused,True,False,member,False,account_revoked,FREE,False,False,no_gate
+V19-0435,verify_membership,A’zolik noaniq: Bot API tekshiruvisiz ruxsat berilmaydi,True,True,active,True,True,unknown,True,,FREE,False,False,verify_membership
+V19-0436,already_member,Telegram a’zoligi tasdiqlangan: hisobni ikkilamasdan ruxsat,True,False,active,True,True,member,True,private,FREE,False,False,already_member
+V19-0437,manual_gate,Auto OFF yoki akkaunt ulanmagan: yangi a’zo qo‘lda obuna bo‘ladi,False,False,active,True,True,not_member,False,private,FREE,False,False,manual_gate
+V19-0438,already_member,Telegram a’zoligi tasdiqlangan: hisobni ikkilamasdan ruxsat,False,True,active,True,True,member,False,account_revoked,FREE,False,False,already_member
+V19-0439,verify_membership,A’zolik noaniq: Bot API tekshiruvisiz ruxsat berilmaydi,True,True,retaining,True,True,unknown,True,banned,FREE,False,False,verify_membership
+V19-0440,manual_gate,Auto OFF yoki akkaunt ulanmagan: yangi a’zo qo‘lda obuna bo‘ladi,False,False,active,True,True,not_member,False,invalid_target,FREE,False,False,manual_gate
+V19-0441,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",False,True,retaining,True,False,member,False,ChannelInvalidError,FREE,False,False,no_gate
+V19-0442,already_member,Telegram a’zoligi tasdiqlangan: hisobni ikkilamasdan ruxsat,False,True,active,True,True,member,False,invalid_target,FREE,False,False,already_member
+V19-0443,manual_rejoin,Auto OFF yoki akkaunt ulanmagan: qayta obuna qo‘lda bajariladi,True,False,retaining,True,True,not_member,True,ChannelInvalidError,FREE,False,False,manual_rejoin
+V19-0444,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,True,False,retaining,True,True,member,False,private,PREMIUM,True,False,bypass
+V19-0445,manual_rejoin,Auto OFF yoki akkaunt ulanmagan: qayta obuna qo‘lda bajariladi,True,False,retaining,True,True,not_member,True,ChatWriteForbiddenError,FREE,False,False,manual_rejoin
+V19-0446,already_member,Telegram a’zoligi tasdiqlangan: hisobni ikkilamasdan ruxsat,False,False,retaining,True,True,member,False,account_revoked,FREE,False,False,already_member
+V19-0447,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",True,True,paused,True,False,unknown,True,UserBannedInChannelError,FREE,False,False,no_gate
+V19-0448,verify_membership,A’zolik noaniq: Bot API tekshiruvisiz ruxsat berilmaydi,False,True,retaining,True,True,unknown,True,invalid_target,FREE,False,False,verify_membership
+V19-0449,already_member,Telegram a’zoligi tasdiqlangan: hisobni ikkilamasdan ruxsat,True,False,active,True,True,member,False,ChannelPrivateError,FREE,False,False,already_member
+V19-0450,verify_membership,A’zolik noaniq: Bot API tekshiruvisiz ruxsat berilmaydi,False,False,active,True,True,unknown,True,FloodWaitError,FREE,False,False,verify_membership
+V19-0451,verify_membership,A’zolik noaniq: Bot API tekshiruvisiz ruxsat berilmaydi,False,False,active,True,True,unknown,True,banned,FREE,False,False,verify_membership
+V19-0452,verify_membership,A’zolik noaniq: Bot API tekshiruvisiz ruxsat berilmaydi,False,False,active,True,True,unknown,False,account_revoked,FREE,False,False,verify_membership
+V19-0453,already_member,Telegram a’zoligi tasdiqlangan: hisobni ikkilamasdan ruxsat,True,True,active,True,True,member,False,FloodWaitError,FREE,False,False,already_member
+V19-0454,verify_membership,A’zolik noaniq: Bot API tekshiruvisiz ruxsat berilmaydi,False,True,retaining,True,True,unknown,False,FloodWaitError,FREE,False,False,verify_membership
+V19-0455,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,True,True,completed,False,True,not_member,False,FloodWaitError,PREMIUM,True,True,bypass
+V19-0456,already_member,Telegram a’zoligi tasdiqlangan: hisobni ikkilamasdan ruxsat,False,True,retaining,True,True,member,False,FloodWaitError,FREE,False,False,already_member
+V19-0457,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",True,True,retaining,True,False,member,False,FloodWaitError,FREE,False,False,no_gate
+V19-0458,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,True,False,active,False,True,member,False,ChatWriteForbiddenError,PREMIUM,True,False,bypass
+V19-0459,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,True,True,paused,True,False,unknown,True,ChatWriteForbiddenError,FREE,False,True,bypass
+V19-0460,already_member,Telegram a’zoligi tasdiqlangan: hisobni ikkilamasdan ruxsat,False,True,active,True,True,member,False,private,FREE,False,False,already_member
+V19-0461,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",False,False,paused,True,False,unknown,False,ChannelPrivateError,FREE,False,False,no_gate
+V19-0462,already_member,Telegram a’zoligi tasdiqlangan: hisobni ikkilamasdan ruxsat,False,True,retaining,True,True,member,True,ChannelInvalidError,FREE,False,False,already_member
+V19-0463,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",True,False,paused,False,False,unknown,True,invalid_target,FREE,False,False,no_gate
+V19-0464,already_member,Telegram a’zoligi tasdiqlangan: hisobni ikkilamasdan ruxsat,True,True,retaining,True,True,member,True,,FREE,False,False,already_member
+V19-0465,verify_membership,A’zolik noaniq: Bot API tekshiruvisiz ruxsat berilmaydi,True,True,retaining,True,True,unknown,False,FloodWaitError,FREE,False,False,verify_membership
+V19-0466,verify_membership,A’zolik noaniq: Bot API tekshiruvisiz ruxsat berilmaydi,True,False,retaining,True,True,unknown,False,ChatWriteForbiddenError,FREE,False,False,verify_membership
+V19-0467,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,True,True,active,False,True,unknown,False,ChannelInvalidError,PREMIUM,True,False,bypass
+V19-0468,manual_rejoin,Auto OFF yoki akkaunt ulanmagan: qayta obuna qo‘lda bajariladi,False,False,retaining,True,True,not_member,True,ChatWriteForbiddenError,FREE,False,False,manual_rejoin
+V19-0469,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,False,False,completed,False,True,member,True,account_revoked,FREE,False,True,bypass
+V19-0470,already_member,Telegram a’zoligi tasdiqlangan: hisobni ikkilamasdan ruxsat,False,False,retaining,True,True,member,True,,FREE,False,False,already_member
+V19-0471,manual_rejoin_blocked,Qayta qo‘shilish Telegram tomonidan taqiqlangan: qo‘lda yechim,True,True,active,True,True,not_member,True,banned,FREE,False,False,manual_rejoin_blocked
+V19-0472,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",False,False,completed,False,False,not_member,False,invalid_target,FREE,False,False,no_gate
+V19-0473,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",False,False,retaining,False,True,not_member,True,FloodWaitError,FREE,False,False,no_gate
+V19-0474,manual_rejoin,Auto OFF yoki akkaunt ulanmagan: qayta obuna qo‘lda bajariladi,True,False,retaining,True,True,not_member,True,FloodWaitError,FREE,False,False,manual_rejoin
+V19-0475,manual_rejoin,Auto OFF yoki akkaunt ulanmagan: qayta obuna qo‘lda bajariladi,False,False,active,True,True,not_member,True,,FREE,False,False,manual_rejoin
+V19-0476,already_member,Telegram a’zoligi tasdiqlangan: hisobni ikkilamasdan ruxsat,False,True,retaining,True,True,member,True,private,FREE,False,False,already_member
+V19-0477,verify_membership,A’zolik noaniq: Bot API tekshiruvisiz ruxsat berilmaydi,True,True,retaining,True,True,unknown,False,banned,FREE,False,False,verify_membership
+V19-0478,already_member,Telegram a’zoligi tasdiqlangan: hisobni ikkilamasdan ruxsat,False,True,active,True,True,member,False,network,FREE,False,False,already_member
+V19-0479,verify_membership,A’zolik noaniq: Bot API tekshiruvisiz ruxsat berilmaydi,False,False,active,True,True,unknown,False,private,FREE,False,False,verify_membership
+V19-0480,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,True,True,retaining,False,False,unknown,False,invalid_target,FREE,False,True,bypass
+V19-0481,manual_gate_blocked,"Guruhga qo‘shilish cheklangan: Auto o‘chmaydi, qo‘lda yechim talab qilinadi",True,True,active,True,True,not_member,False,banned,FREE,False,False,manual_gate_blocked
+V19-0482,verify_membership,A’zolik noaniq: Bot API tekshiruvisiz ruxsat berilmaydi,False,False,retaining,True,True,unknown,True,FloodWaitError,FREE,False,False,verify_membership
+V19-0483,verify_membership,A’zolik noaniq: Bot API tekshiruvisiz ruxsat berilmaydi,False,True,retaining,True,True,unknown,True,banned,FREE,False,False,verify_membership
+V19-0484,verify_membership,A’zolik noaniq: Bot API tekshiruvisiz ruxsat berilmaydi,False,True,active,True,True,unknown,True,ChannelInvalidError,FREE,False,False,verify_membership
+V19-0485,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",False,True,completed,True,False,not_member,False,account_revoked,FREE,False,False,no_gate
+V19-0486,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",True,True,active,True,False,member,True,network,FREE,False,False,no_gate
+V19-0487,already_member,Telegram a’zoligi tasdiqlangan: hisobni ikkilamasdan ruxsat,False,False,active,True,True,member,True,ChannelPrivateError,FREE,False,False,already_member
+V19-0488,verify_membership,A’zolik noaniq: Bot API tekshiruvisiz ruxsat berilmaydi,True,True,retaining,True,True,unknown,False,ChannelPrivateError,FREE,False,False,verify_membership
+V19-0489,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",True,False,retaining,True,False,not_member,True,private,FREE,False,False,no_gate
+V19-0490,manual_gate,Auto OFF yoki akkaunt ulanmagan: yangi a’zo qo‘lda obuna bo‘ladi,False,True,active,True,True,not_member,False,UserBannedInChannelError,FREE,False,False,manual_gate
+V19-0491,already_member,Telegram a’zoligi tasdiqlangan: hisobni ikkilamasdan ruxsat,True,False,active,True,True,member,True,ChannelInvalidError,FREE,False,False,already_member
+V19-0492,already_member,Telegram a’zoligi tasdiqlangan: hisobni ikkilamasdan ruxsat,False,False,retaining,True,True,member,False,private,FREE,False,False,already_member
+V19-0493,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",True,True,completed,False,False,not_member,False,invalid_target,FREE,False,False,no_gate
+V19-0494,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",False,True,completed,True,True,not_member,True,network,FREE,False,False,no_gate
+V19-0495,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",False,False,paused,False,True,unknown,True,ChannelPrivateError,FREE,False,False,no_gate
+V19-0496,manual_gate,Auto OFF yoki akkaunt ulanmagan: yangi a’zo qo‘lda obuna bo‘ladi,True,False,retaining,True,True,not_member,False,account_revoked,FREE,False,False,manual_gate
+V19-0497,manual_rejoin,Auto OFF yoki akkaunt ulanmagan: qayta obuna qo‘lda bajariladi,False,True,active,True,True,not_member,True,private,FREE,False,False,manual_rejoin
+V19-0498,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",False,False,completed,True,False,unknown,False,account_revoked,FREE,False,False,no_gate
+V19-0499,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,True,True,active,True,False,not_member,True,UserBannedInChannelError,FREE,False,True,bypass
+V19-0500,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",True,False,paused,False,True,member,True,,FREE,False,False,no_gate
+V19-0501,already_member,Telegram a’zoligi tasdiqlangan: hisobni ikkilamasdan ruxsat,True,False,retaining,True,True,member,False,network,FREE,False,False,already_member
+V19-0502,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",True,False,retaining,False,False,unknown,True,banned,FREE,False,False,no_gate
+V19-0503,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,True,True,completed,False,True,not_member,True,UserBannedInChannelError,PREMIUM,True,True,bypass
+V19-0504,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,True,True,retaining,False,False,unknown,False,invalid_target,PREMIUM,True,True,bypass
+V19-0505,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",False,True,active,True,False,unknown,True,private,FREE,False,False,no_gate
+V19-0506,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,False,False,completed,True,False,member,False,ChatWriteForbiddenError,PREMIUM,True,True,bypass
+V19-0507,already_member,Telegram a’zoligi tasdiqlangan: hisobni ikkilamasdan ruxsat,True,True,retaining,True,True,member,False,network,FREE,False,False,already_member
+V19-0508,manual_rejoin,Auto OFF yoki akkaunt ulanmagan: qayta obuna qo‘lda bajariladi,True,False,active,True,True,not_member,True,ChannelInvalidError,FREE,False,False,manual_rejoin
+V19-0509,verify_membership,A’zolik noaniq: Bot API tekshiruvisiz ruxsat berilmaydi,False,False,retaining,True,True,unknown,True,,FREE,False,False,verify_membership
+V19-0510,already_member,Telegram a’zoligi tasdiqlangan: hisobni ikkilamasdan ruxsat,True,True,active,True,True,member,True,private,FREE,False,False,already_member
+V19-0511,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",True,True,completed,False,True,member,False,ChannelPrivateError,FREE,False,False,no_gate
+V19-0512,verify_membership,A’zolik noaniq: Bot API tekshiruvisiz ruxsat berilmaydi,True,True,active,True,True,unknown,True,private,FREE,False,False,verify_membership
+V19-0513,already_member,Telegram a’zoligi tasdiqlangan: hisobni ikkilamasdan ruxsat,False,True,retaining,True,True,member,False,account_revoked,FREE,False,False,already_member
+V19-0514,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",True,False,completed,True,True,not_member,True,network,FREE,False,False,no_gate
+V19-0515,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,True,True,retaining,True,True,unknown,True,UserBannedInChannelError,PREMIUM,True,False,bypass
+V19-0516,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",True,False,retaining,True,False,not_member,False,ChannelInvalidError,FREE,False,False,no_gate
+V19-0517,manual_rejoin,Auto OFF yoki akkaunt ulanmagan: qayta obuna qo‘lda bajariladi,True,False,active,True,True,not_member,True,,FREE,False,False,manual_rejoin
+V19-0518,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",False,True,completed,False,False,not_member,True,account_revoked,FREE,False,False,no_gate
+V19-0519,verify_membership,A’zolik noaniq: Bot API tekshiruvisiz ruxsat berilmaydi,True,False,active,True,True,unknown,True,ChannelPrivateError,FREE,False,False,verify_membership
+V19-0520,verify_membership,A’zolik noaniq: Bot API tekshiruvisiz ruxsat berilmaydi,False,True,retaining,True,True,unknown,False,UserBannedInChannelError,FREE,False,False,verify_membership
+V19-0521,already_member,Telegram a’zoligi tasdiqlangan: hisobni ikkilamasdan ruxsat,False,True,active,True,True,member,False,banned,FREE,False,False,already_member
+V19-0522,verify_membership,A’zolik noaniq: Bot API tekshiruvisiz ruxsat berilmaydi,True,False,active,True,True,unknown,True,banned,FREE,False,False,verify_membership
+V19-0523,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",True,False,retaining,True,False,member,True,FloodWaitError,FREE,False,False,no_gate
+V19-0524,already_member,Telegram a’zoligi tasdiqlangan: hisobni ikkilamasdan ruxsat,False,False,active,True,True,member,False,private,FREE,False,False,already_member
+V19-0525,verify_membership,A’zolik noaniq: Bot API tekshiruvisiz ruxsat berilmaydi,True,True,retaining,True,True,unknown,False,network,FREE,False,False,verify_membership
+V19-0526,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",False,True,active,False,True,unknown,True,ChannelPrivateError,FREE,False,False,no_gate
+V19-0527,already_member,Telegram a’zoligi tasdiqlangan: hisobni ikkilamasdan ruxsat,True,True,active,True,True,member,True,ChatWriteForbiddenError,FREE,False,False,already_member
+V19-0528,already_member,Telegram a’zoligi tasdiqlangan: hisobni ikkilamasdan ruxsat,False,True,active,True,True,member,False,FloodWaitError,FREE,False,False,already_member
+V19-0529,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",False,True,retaining,True,False,member,True,invalid_target,FREE,False,False,no_gate
+V19-0530,manual_rejoin,Auto OFF yoki akkaunt ulanmagan: qayta obuna qo‘lda bajariladi,False,False,active,True,True,not_member,True,ChannelInvalidError,FREE,False,False,manual_rejoin
+V19-0531,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",True,False,completed,True,True,unknown,False,private,FREE,False,False,no_gate
+V19-0532,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",False,False,completed,False,False,not_member,True,,FREE,False,False,no_gate
+V19-0533,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",False,False,active,False,True,member,False,FloodWaitError,FREE,False,False,no_gate
+V19-0534,already_member,Telegram a’zoligi tasdiqlangan: hisobni ikkilamasdan ruxsat,False,False,active,True,True,member,True,banned,FREE,False,False,already_member
+V19-0535,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,True,False,paused,True,True,not_member,True,account_revoked,FREE,False,True,bypass
+V19-0536,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,True,True,completed,False,False,not_member,False,ChannelPrivateError,PREMIUM,True,True,bypass
+V19-0537,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,False,True,active,True,False,not_member,True,,PREMIUM,True,False,bypass
+V19-0538,already_member,Telegram a’zoligi tasdiqlangan: hisobni ikkilamasdan ruxsat,False,True,retaining,True,True,member,True,ChannelPrivateError,FREE,False,False,already_member
+V19-0539,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",False,False,active,False,True,member,False,ChatWriteForbiddenError,FREE,False,False,no_gate
+V19-0540,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,True,True,retaining,False,True,unknown,False,invalid_target,PREMIUM,True,False,bypass
+V19-0541,already_member,Telegram a’zoligi tasdiqlangan: hisobni ikkilamasdan ruxsat,False,False,active,True,True,member,False,account_revoked,FREE,False,False,already_member
+V19-0542,already_member,Telegram a’zoligi tasdiqlangan: hisobni ikkilamasdan ruxsat,True,False,retaining,True,True,member,True,ChannelPrivateError,FREE,False,False,already_member
+V19-0543,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,False,False,paused,False,False,not_member,False,ChatWriteForbiddenError,PREMIUM,True,False,bypass
+V19-0544,already_member,Telegram a’zoligi tasdiqlangan: hisobni ikkilamasdan ruxsat,False,False,active,True,True,member,True,UserBannedInChannelError,FREE,False,False,already_member
+V19-0545,manual_rejoin_blocked,Qayta qo‘shilish Telegram tomonidan taqiqlangan: qo‘lda yechim,True,True,active,True,True,not_member,True,ChannelPrivateError,FREE,False,False,manual_rejoin_blocked
+V19-0546,already_member,Telegram a’zoligi tasdiqlangan: hisobni ikkilamasdan ruxsat,False,False,active,True,True,member,False,FloodWaitError,FREE,False,False,already_member
+V19-0547,manual_gate,Auto OFF yoki akkaunt ulanmagan: yangi a’zo qo‘lda obuna bo‘ladi,False,False,active,True,True,not_member,False,FloodWaitError,FREE,False,False,manual_gate
+V19-0548,verify_membership,A’zolik noaniq: Bot API tekshiruvisiz ruxsat berilmaydi,False,True,active,True,True,unknown,True,network,FREE,False,False,verify_membership
+V19-0549,verify_membership,A’zolik noaniq: Bot API tekshiruvisiz ruxsat berilmaydi,False,False,retaining,True,True,unknown,True,UserBannedInChannelError,FREE,False,False,verify_membership
+V19-0550,manual_gate_blocked,"Guruhga qo‘shilish cheklangan: Auto o‘chmaydi, qo‘lda yechim talab qilinadi",True,True,active,True,True,not_member,False,invalid_target,FREE,False,False,manual_gate_blocked
+V19-0551,auto_rejoin,"Auto ON, chiqib ketgan a’zo va ochiq saqlanish davri: qayta qo‘shish",True,True,retaining,True,True,not_member,True,,FREE,False,False,auto_rejoin
+V19-0552,verify_membership,A’zolik noaniq: Bot API tekshiruvisiz ruxsat berilmaydi,False,True,retaining,True,True,unknown,True,ChannelPrivateError,FREE,False,False,verify_membership
+V19-0553,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",True,True,completed,False,True,member,True,UserBannedInChannelError,FREE,False,False,no_gate
+V19-0554,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,True,True,retaining,False,True,not_member,False,network,FREE,False,True,bypass
+V19-0555,verify_membership,A’zolik noaniq: Bot API tekshiruvisiz ruxsat berilmaydi,True,False,active,True,True,unknown,True,UserBannedInChannelError,FREE,False,False,verify_membership
+V19-0556,manual_rejoin,Auto OFF yoki akkaunt ulanmagan: qayta obuna qo‘lda bajariladi,False,True,retaining,True,True,not_member,True,ChannelInvalidError,FREE,False,False,manual_rejoin
+V19-0557,already_member,Telegram a’zoligi tasdiqlangan: hisobni ikkilamasdan ruxsat,False,False,retaining,True,True,member,True,UserBannedInChannelError,FREE,False,False,already_member
+V19-0558,verify_membership,A’zolik noaniq: Bot API tekshiruvisiz ruxsat berilmaydi,True,False,active,True,True,unknown,True,account_revoked,FREE,False,False,verify_membership
+V19-0559,verify_membership,A’zolik noaniq: Bot API tekshiruvisiz ruxsat berilmaydi,True,False,retaining,True,True,unknown,False,private,FREE,False,False,verify_membership
+V19-0560,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",True,True,active,True,False,member,True,FloodWaitError,FREE,False,False,no_gate
+V19-0561,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,True,True,retaining,True,False,member,False,network,FREE,False,True,bypass
+V19-0562,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",True,True,paused,True,True,not_member,False,FloodWaitError,FREE,False,False,no_gate
+V19-0563,verify_membership,A’zolik noaniq: Bot API tekshiruvisiz ruxsat berilmaydi,False,False,retaining,True,True,unknown,True,ChatWriteForbiddenError,FREE,False,False,verify_membership
+V19-0564,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",True,True,completed,False,False,not_member,False,ChatWriteForbiddenError,FREE,False,False,no_gate
+V19-0565,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,True,False,retaining,False,False,unknown,False,network,FREE,False,True,bypass
+V19-0566,already_member,Telegram a’zoligi tasdiqlangan: hisobni ikkilamasdan ruxsat,False,False,retaining,True,True,member,False,FloodWaitError,FREE,False,False,already_member
+V19-0567,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,False,True,paused,True,True,not_member,False,account_revoked,PREMIUM,True,True,bypass
+V19-0568,manual_rejoin,Auto OFF yoki akkaunt ulanmagan: qayta obuna qo‘lda bajariladi,False,False,retaining,True,True,not_member,True,invalid_target,FREE,False,False,manual_rejoin
+V19-0569,verify_membership,A’zolik noaniq: Bot API tekshiruvisiz ruxsat berilmaydi,False,True,active,True,True,unknown,True,banned,FREE,False,False,verify_membership
+V19-0570,verify_membership,A’zolik noaniq: Bot API tekshiruvisiz ruxsat berilmaydi,True,False,retaining,True,True,unknown,False,FloodWaitError,FREE,False,False,verify_membership
+V19-0571,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,False,False,active,True,False,member,True,FloodWaitError,FREE,False,True,bypass
+V19-0572,verify_membership,A’zolik noaniq: Bot API tekshiruvisiz ruxsat berilmaydi,True,False,active,True,True,unknown,True,FloodWaitError,FREE,False,False,verify_membership
+V19-0573,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,False,False,paused,False,False,member,True,private,PREMIUM,True,False,bypass
+V19-0574,verify_membership,A’zolik noaniq: Bot API tekshiruvisiz ruxsat berilmaydi,True,False,active,True,True,unknown,False,ChatWriteForbiddenError,FREE,False,False,verify_membership
+V19-0575,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,True,True,active,False,False,not_member,True,UserBannedInChannelError,PREMIUM,True,False,bypass
+V19-0576,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,False,False,retaining,True,True,member,True,banned,FREE,False,True,bypass
+V19-0577,verify_membership,A’zolik noaniq: Bot API tekshiruvisiz ruxsat berilmaydi,True,True,retaining,True,True,unknown,True,ChannelInvalidError,FREE,False,False,verify_membership
+V19-0578,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,False,True,paused,False,False,member,True,account_revoked,PREMIUM,True,False,bypass
+V19-0579,auto_join,"Auto ON, akkaunt ulangan, faol kampaniyada bo‘sh joy bor: yangi a’zo qo‘shiladi",True,True,active,True,True,not_member,False,,FREE,False,False,auto_join
+V19-0580,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,True,False,completed,False,False,unknown,True,network,PREMIUM,True,True,bypass
+V19-0581,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,True,True,completed,True,True,member,True,FloodWaitError,PREMIUM,True,False,bypass
+V19-0582,verify_membership,A’zolik noaniq: Bot API tekshiruvisiz ruxsat berilmaydi,True,False,retaining,True,True,unknown,True,ChatWriteForbiddenError,FREE,False,False,verify_membership
+V19-0583,already_member,Telegram a’zoligi tasdiqlangan: hisobni ikkilamasdan ruxsat,False,True,active,True,True,member,False,,FREE,False,False,already_member
+V19-0584,already_member,Telegram a’zoligi tasdiqlangan: hisobni ikkilamasdan ruxsat,True,True,retaining,True,True,member,False,ChannelPrivateError,FREE,False,False,already_member
+V19-0585,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,True,True,active,True,False,member,False,invalid_target,PREMIUM,True,True,bypass
+V19-0586,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,False,True,paused,True,False,not_member,True,invalid_target,PREMIUM,True,False,bypass
+V19-0587,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,False,False,paused,False,True,not_member,True,ChannelPrivateError,FREE,False,True,bypass
+V19-0588,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",True,True,completed,True,True,member,False,network,FREE,False,False,no_gate
+V19-0589,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,True,True,paused,False,False,member,False,network,PREMIUM,True,False,bypass
+V19-0590,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",True,False,active,True,False,member,False,private,FREE,False,False,no_gate
+V19-0591,verify_membership,A’zolik noaniq: Bot API tekshiruvisiz ruxsat berilmaydi,True,True,active,True,True,unknown,False,ChatWriteForbiddenError,FREE,False,False,verify_membership
+V19-0592,manual_gate,Auto OFF yoki akkaunt ulanmagan: yangi a’zo qo‘lda obuna bo‘ladi,False,True,retaining,True,True,not_member,False,ChannelPrivateError,FREE,False,False,manual_gate
+V19-0593,verify_membership,A’zolik noaniq: Bot API tekshiruvisiz ruxsat berilmaydi,True,False,retaining,True,True,unknown,False,banned,FREE,False,False,verify_membership
+V19-0594,already_member,Telegram a’zoligi tasdiqlangan: hisobni ikkilamasdan ruxsat,False,False,active,True,True,member,False,ChannelPrivateError,FREE,False,False,already_member
+V19-0595,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",False,False,paused,False,True,not_member,True,ChannelPrivateError,FREE,False,False,no_gate
+V19-0596,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",True,True,paused,False,True,unknown,False,account_revoked,FREE,False,False,no_gate
+V19-0597,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",False,False,retaining,True,False,not_member,False,network,FREE,False,False,no_gate
+V19-0598,already_member,Telegram a’zoligi tasdiqlangan: hisobni ikkilamasdan ruxsat,True,True,retaining,True,True,member,False,UserBannedInChannelError,FREE,False,False,already_member
+V19-0599,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",False,False,retaining,False,False,unknown,False,,FREE,False,False,no_gate
+V19-0600,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",True,True,completed,False,True,not_member,True,network,FREE,False,False,no_gate
+V19-0601,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",True,False,active,False,False,unknown,True,network,FREE,False,False,no_gate
+V19-0602,manual_gate,Auto OFF yoki akkaunt ulanmagan: yangi a’zo qo‘lda obuna bo‘ladi,True,False,active,True,True,not_member,False,ChannelInvalidError,FREE,False,False,manual_gate
+V19-0603,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",False,False,retaining,False,False,not_member,True,FloodWaitError,FREE,False,False,no_gate
+V19-0604,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,True,False,paused,False,False,not_member,False,ChannelInvalidError,FREE,False,True,bypass
+V19-0605,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,True,True,retaining,True,True,member,True,account_revoked,PREMIUM,True,False,bypass
+V19-0606,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",True,False,completed,True,True,member,True,FloodWaitError,FREE,False,False,no_gate
+V19-0607,verify_membership,A’zolik noaniq: Bot API tekshiruvisiz ruxsat berilmaydi,True,True,retaining,True,True,unknown,True,account_revoked,FREE,False,False,verify_membership
+V19-0608,already_member,Telegram a’zoligi tasdiqlangan: hisobni ikkilamasdan ruxsat,False,True,retaining,True,True,member,True,ChatWriteForbiddenError,FREE,False,False,already_member
+V19-0609,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",True,True,paused,False,True,unknown,False,private,FREE,False,False,no_gate
+V19-0610,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,False,True,paused,True,False,not_member,True,invalid_target,FREE,False,True,bypass
+V19-0611,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",True,False,completed,True,True,unknown,False,ChannelPrivateError,FREE,False,False,no_gate
+V19-0612,verify_membership,A’zolik noaniq: Bot API tekshiruvisiz ruxsat berilmaydi,False,False,retaining,True,True,unknown,True,account_revoked,FREE,False,False,verify_membership
+V19-0613,manual_rejoin_blocked,Qayta qo‘shilish Telegram tomonidan taqiqlangan: qo‘lda yechim,True,True,retaining,True,True,not_member,True,account_revoked,FREE,False,False,manual_rejoin_blocked
+V19-0614,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,True,False,completed,False,True,member,True,UserBannedInChannelError,FREE,False,True,bypass
+V19-0615,already_member,Telegram a’zoligi tasdiqlangan: hisobni ikkilamasdan ruxsat,False,False,active,True,True,member,True,account_revoked,FREE,False,False,already_member
+V19-0616,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",False,False,retaining,True,False,not_member,False,private,FREE,False,False,no_gate
+V19-0617,retry_auto,Vaqtinchalik Telegram xatosi: Auto ON qoladi va qayta urinish rejalashtiriladi,True,True,active,True,True,not_member,True,network,FREE,False,False,retry_auto
+V19-0618,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",False,True,paused,True,True,member,True,ChannelInvalidError,FREE,False,False,no_gate
+V19-0619,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,False,False,retaining,False,True,unknown,True,FloodWaitError,PREMIUM,True,False,bypass
+V19-0620,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,False,False,paused,False,False,member,True,banned,FREE,False,True,bypass
+V19-0621,manual_rejoin_blocked,Qayta qo‘shilish Telegram tomonidan taqiqlangan: qo‘lda yechim,True,True,active,True,True,not_member,True,UserBannedInChannelError,FREE,False,False,manual_rejoin_blocked
+V19-0622,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,True,True,completed,False,True,member,True,ChannelInvalidError,FREE,False,True,bypass
+V19-0623,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",True,True,retaining,False,True,member,False,invalid_target,FREE,False,False,no_gate
+V19-0624,already_member,Telegram a’zoligi tasdiqlangan: hisobni ikkilamasdan ruxsat,True,False,active,True,True,member,True,ChatWriteForbiddenError,FREE,False,False,already_member
+V19-0625,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",True,True,active,False,False,not_member,False,private,FREE,False,False,no_gate
+V19-0626,verify_membership,A’zolik noaniq: Bot API tekshiruvisiz ruxsat berilmaydi,False,True,retaining,True,True,unknown,True,private,FREE,False,False,verify_membership
+V19-0627,verify_membership,A’zolik noaniq: Bot API tekshiruvisiz ruxsat berilmaydi,False,True,retaining,True,True,unknown,False,banned,FREE,False,False,verify_membership
+V19-0628,manual_rejoin,Auto OFF yoki akkaunt ulanmagan: qayta obuna qo‘lda bajariladi,True,False,retaining,True,True,not_member,True,banned,FREE,False,False,manual_rejoin
+V19-0629,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,False,True,paused,False,False,unknown,False,ChatWriteForbiddenError,PREMIUM,True,False,bypass
+V19-0630,manual_rejoin_blocked,Qayta qo‘shilish Telegram tomonidan taqiqlangan: qo‘lda yechim,True,True,retaining,True,True,not_member,True,banned,FREE,False,False,manual_rejoin_blocked
+V19-0631,retry_auto,Vaqtinchalik Telegram xatosi: Auto ON qoladi va qayta urinish rejalashtiriladi,True,True,retaining,True,True,not_member,False,network,FREE,False,False,retry_auto
+V19-0632,already_member,Telegram a’zoligi tasdiqlangan: hisobni ikkilamasdan ruxsat,False,False,retaining,True,True,member,True,ChatWriteForbiddenError,FREE,False,False,already_member
+V19-0633,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,False,True,completed,False,True,unknown,False,private,PREMIUM,True,True,bypass
+V19-0634,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",True,True,completed,True,False,unknown,True,invalid_target,FREE,False,False,no_gate
+V19-0635,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,True,True,paused,True,True,not_member,False,private,PREMIUM,True,True,bypass
+V19-0636,manual_gate,Auto OFF yoki akkaunt ulanmagan: yangi a’zo qo‘lda obuna bo‘ladi,True,False,retaining,True,True,not_member,False,ChatWriteForbiddenError,FREE,False,False,manual_gate
+V19-0637,verify_membership,A’zolik noaniq: Bot API tekshiruvisiz ruxsat berilmaydi,False,True,retaining,True,True,unknown,False,private,FREE,False,False,verify_membership
+V19-0638,already_member,Telegram a’zoligi tasdiqlangan: hisobni ikkilamasdan ruxsat,True,True,retaining,True,True,member,True,private,FREE,False,False,already_member
+V19-0639,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",True,True,retaining,False,True,not_member,False,network,FREE,False,False,no_gate
+V19-0640,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",True,True,paused,False,False,not_member,True,ChannelPrivateError,FREE,False,False,no_gate
+V19-0641,already_member,Telegram a’zoligi tasdiqlangan: hisobni ikkilamasdan ruxsat,True,True,retaining,True,True,member,False,invalid_target,FREE,False,False,already_member
+V19-0642,manual_rejoin,Auto OFF yoki akkaunt ulanmagan: qayta obuna qo‘lda bajariladi,True,False,active,True,True,not_member,True,ChannelPrivateError,FREE,False,False,manual_rejoin
+V19-0643,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,False,True,retaining,False,True,unknown,False,network,PREMIUM,True,False,bypass
+V19-0644,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",True,False,paused,False,False,not_member,True,account_revoked,FREE,False,False,no_gate
+V19-0645,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",True,False,retaining,True,False,not_member,False,UserBannedInChannelError,FREE,False,False,no_gate
+V19-0646,manual_gate_blocked,"Guruhga qo‘shilish cheklangan: Auto o‘chmaydi, qo‘lda yechim talab qilinadi",True,True,retaining,True,True,not_member,False,ChatWriteForbiddenError,FREE,False,False,manual_gate_blocked
+V19-0647,already_member,Telegram a’zoligi tasdiqlangan: hisobni ikkilamasdan ruxsat,True,True,active,True,True,member,True,ChannelInvalidError,FREE,False,False,already_member
+V19-0648,verify_membership,A’zolik noaniq: Bot API tekshiruvisiz ruxsat berilmaydi,False,False,retaining,True,True,unknown,True,invalid_target,FREE,False,False,verify_membership
+V19-0649,manual_gate_blocked,"Guruhga qo‘shilish cheklangan: Auto o‘chmaydi, qo‘lda yechim talab qilinadi",True,True,retaining,True,True,not_member,False,account_revoked,FREE,False,False,manual_gate_blocked
+V19-0650,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",False,False,paused,True,False,member,True,account_revoked,FREE,False,False,no_gate
+V19-0651,verify_membership,A’zolik noaniq: Bot API tekshiruvisiz ruxsat berilmaydi,False,False,retaining,True,True,unknown,True,ChannelPrivateError,FREE,False,False,verify_membership
+V19-0652,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,False,False,paused,False,False,not_member,False,ChatWriteForbiddenError,FREE,False,True,bypass
+V19-0653,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,False,False,retaining,True,False,member,False,banned,PREMIUM,True,False,bypass
+V19-0654,verify_membership,A’zolik noaniq: Bot API tekshiruvisiz ruxsat berilmaydi,False,False,retaining,True,True,unknown,False,banned,FREE,False,False,verify_membership
+V19-0655,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",True,False,retaining,False,False,member,True,,FREE,False,False,no_gate
+V19-0656,manual_rejoin,Auto OFF yoki akkaunt ulanmagan: qayta obuna qo‘lda bajariladi,False,True,active,True,True,not_member,True,account_revoked,FREE,False,False,manual_rejoin
+V19-0657,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",True,False,retaining,False,True,not_member,True,ChatWriteForbiddenError,FREE,False,False,no_gate
+V19-0658,manual_gate,Auto OFF yoki akkaunt ulanmagan: yangi a’zo qo‘lda obuna bo‘ladi,False,False,retaining,True,True,not_member,False,network,FREE,False,False,manual_gate
+V19-0659,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,False,True,active,True,True,unknown,False,FloodWaitError,PREMIUM,True,False,bypass
+V19-0660,already_member,Telegram a’zoligi tasdiqlangan: hisobni ikkilamasdan ruxsat,True,False,retaining,True,True,member,True,FloodWaitError,FREE,False,False,already_member
+V19-0661,already_member,Telegram a’zoligi tasdiqlangan: hisobni ikkilamasdan ruxsat,False,True,active,True,True,member,True,ChannelPrivateError,FREE,False,False,already_member
+V19-0662,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",False,True,paused,True,False,unknown,True,,FREE,False,False,no_gate
+V19-0663,verify_membership,A’zolik noaniq: Bot API tekshiruvisiz ruxsat berilmaydi,True,True,retaining,True,True,unknown,True,ChatWriteForbiddenError,FREE,False,False,verify_membership
+V19-0664,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",True,False,completed,False,False,not_member,True,ChannelInvalidError,FREE,False,False,no_gate
+V19-0665,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",False,False,completed,True,False,not_member,False,ChannelInvalidError,FREE,False,False,no_gate
+V19-0666,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",True,False,retaining,False,False,unknown,True,,FREE,False,False,no_gate
+V19-0667,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,False,True,active,False,False,not_member,True,,PREMIUM,True,True,bypass
+V19-0668,already_member,Telegram a’zoligi tasdiqlangan: hisobni ikkilamasdan ruxsat,True,False,active,True,True,member,False,private,FREE,False,False,already_member
+V19-0669,already_member,Telegram a’zoligi tasdiqlangan: hisobni ikkilamasdan ruxsat,False,False,active,True,True,member,True,ChannelInvalidError,FREE,False,False,already_member
+V19-0670,verify_membership,A’zolik noaniq: Bot API tekshiruvisiz ruxsat berilmaydi,True,False,retaining,True,True,unknown,True,private,FREE,False,False,verify_membership
+V19-0671,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,False,True,paused,True,False,member,True,network,PREMIUM,True,False,bypass
+V19-0672,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,False,False,paused,False,False,unknown,True,FloodWaitError,PREMIUM,True,True,bypass
+V19-0673,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",True,False,retaining,True,False,member,True,private,FREE,False,False,no_gate
+V19-0674,verify_membership,A’zolik noaniq: Bot API tekshiruvisiz ruxsat berilmaydi,True,False,retaining,True,True,unknown,False,account_revoked,FREE,False,False,verify_membership
+V19-0675,manual_gate,Auto OFF yoki akkaunt ulanmagan: yangi a’zo qo‘lda obuna bo‘ladi,False,False,active,True,True,not_member,False,UserBannedInChannelError,FREE,False,False,manual_gate
+V19-0676,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,False,False,active,True,False,member,False,account_revoked,PREMIUM,True,False,bypass
+V19-0677,verify_membership,A’zolik noaniq: Bot API tekshiruvisiz ruxsat berilmaydi,False,True,retaining,True,True,unknown,False,ChatWriteForbiddenError,FREE,False,False,verify_membership
+V19-0678,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",True,True,active,False,False,member,True,ChannelInvalidError,FREE,False,False,no_gate
+V19-0679,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",False,True,paused,False,True,not_member,True,ChannelPrivateError,FREE,False,False,no_gate
+V19-0680,already_member,Telegram a’zoligi tasdiqlangan: hisobni ikkilamasdan ruxsat,False,False,active,True,True,member,True,invalid_target,FREE,False,False,already_member
+V19-0681,manual_rejoin,Auto OFF yoki akkaunt ulanmagan: qayta obuna qo‘lda bajariladi,False,True,active,True,True,not_member,True,FloodWaitError,FREE,False,False,manual_rejoin
+V19-0682,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",False,False,paused,False,False,not_member,True,,FREE,False,False,no_gate
+V19-0683,already_member,Telegram a’zoligi tasdiqlangan: hisobni ikkilamasdan ruxsat,False,False,active,True,True,member,True,,FREE,False,False,already_member
+V19-0684,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",True,True,completed,True,True,unknown,True,banned,FREE,False,False,no_gate
+V19-0685,manual_gate,Auto OFF yoki akkaunt ulanmagan: yangi a’zo qo‘lda obuna bo‘ladi,False,False,active,True,True,not_member,False,network,FREE,False,False,manual_gate
+V19-0686,already_member,Telegram a’zoligi tasdiqlangan: hisobni ikkilamasdan ruxsat,True,False,retaining,True,True,member,True,ChannelInvalidError,FREE,False,False,already_member
+V19-0687,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,True,False,paused,True,False,member,False,ChannelInvalidError,PREMIUM,True,True,bypass
+V19-0688,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",True,True,retaining,True,False,not_member,False,ChannelInvalidError,FREE,False,False,no_gate
+V19-0689,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",True,True,active,True,False,not_member,True,ChannelPrivateError,FREE,False,False,no_gate
+V19-0690,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",True,False,active,False,True,unknown,False,invalid_target,FREE,False,False,no_gate
+V19-0691,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",False,True,paused,True,False,not_member,True,banned,FREE,False,False,no_gate
+V19-0692,verify_membership,A’zolik noaniq: Bot API tekshiruvisiz ruxsat berilmaydi,False,False,active,True,True,unknown,True,ChatWriteForbiddenError,FREE,False,False,verify_membership
+V19-0693,verify_membership,A’zolik noaniq: Bot API tekshiruvisiz ruxsat berilmaydi,False,True,active,True,True,unknown,False,ChannelPrivateError,FREE,False,False,verify_membership
+V19-0694,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",True,True,paused,True,False,unknown,False,account_revoked,FREE,False,False,no_gate
+V19-0695,verify_membership,A’zolik noaniq: Bot API tekshiruvisiz ruxsat berilmaydi,True,False,retaining,True,True,unknown,True,ChannelPrivateError,FREE,False,False,verify_membership
+V19-0696,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,True,True,retaining,False,False,member,True,account_revoked,FREE,False,True,bypass
+V19-0697,already_member,Telegram a’zoligi tasdiqlangan: hisobni ikkilamasdan ruxsat,True,True,retaining,True,True,member,True,UserBannedInChannelError,FREE,False,False,already_member
+V19-0698,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,True,True,active,True,False,member,True,account_revoked,PREMIUM,True,False,bypass
+V19-0699,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",False,True,completed,False,False,not_member,True,banned,FREE,False,False,no_gate
+V19-0700,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",True,False,active,False,True,not_member,False,,FREE,False,False,no_gate
+V19-0701,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,False,False,active,False,True,unknown,True,invalid_target,PREMIUM,True,False,bypass
+V19-0702,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",False,True,paused,True,True,unknown,False,,FREE,False,False,no_gate
+V19-0703,manual_rejoin,Auto OFF yoki akkaunt ulanmagan: qayta obuna qo‘lda bajariladi,True,False,active,True,True,not_member,True,ChatWriteForbiddenError,FREE,False,False,manual_rejoin
+V19-0704,verify_membership,A’zolik noaniq: Bot API tekshiruvisiz ruxsat berilmaydi,True,False,active,True,True,unknown,False,banned,FREE,False,False,verify_membership
+V19-0705,verify_membership,A’zolik noaniq: Bot API tekshiruvisiz ruxsat berilmaydi,False,False,active,True,True,unknown,False,ChannelInvalidError,FREE,False,False,verify_membership
+V19-0706,already_member,Telegram a’zoligi tasdiqlangan: hisobni ikkilamasdan ruxsat,False,False,retaining,True,True,member,True,FloodWaitError,FREE,False,False,already_member
+V19-0707,verify_membership,A’zolik noaniq: Bot API tekshiruvisiz ruxsat berilmaydi,True,True,retaining,True,True,unknown,False,ChannelInvalidError,FREE,False,False,verify_membership
+V19-0708,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,True,True,active,False,False,not_member,True,ChatWriteForbiddenError,PREMIUM,True,True,bypass
+V19-0709,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,True,True,retaining,False,False,not_member,False,ChatWriteForbiddenError,PREMIUM,True,False,bypass
+V19-0710,verify_membership,A’zolik noaniq: Bot API tekshiruvisiz ruxsat berilmaydi,False,False,active,True,True,unknown,False,invalid_target,FREE,False,False,verify_membership
+V19-0711,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",False,False,completed,True,False,member,True,ChannelPrivateError,FREE,False,False,no_gate
+V19-0712,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",True,True,paused,True,True,member,True,account_revoked,FREE,False,False,no_gate
+V19-0713,verify_membership,A’zolik noaniq: Bot API tekshiruvisiz ruxsat berilmaydi,True,True,active,True,True,unknown,False,private,FREE,False,False,verify_membership
+V19-0714,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,False,True,retaining,True,True,member,False,invalid_target,PREMIUM,True,True,bypass
+V19-0715,verify_membership,A’zolik noaniq: Bot API tekshiruvisiz ruxsat berilmaydi,True,False,active,True,True,unknown,True,invalid_target,FREE,False,False,verify_membership
+V19-0716,manual_rejoin,Auto OFF yoki akkaunt ulanmagan: qayta obuna qo‘lda bajariladi,False,True,retaining,True,True,not_member,True,,FREE,False,False,manual_rejoin
+V19-0717,verify_membership,A’zolik noaniq: Bot API tekshiruvisiz ruxsat berilmaydi,False,False,active,True,True,unknown,False,ChannelPrivateError,FREE,False,False,verify_membership
+V19-0718,already_member,Telegram a’zoligi tasdiqlangan: hisobni ikkilamasdan ruxsat,True,True,retaining,True,True,member,True,ChatWriteForbiddenError,FREE,False,False,already_member
+V19-0719,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",True,False,completed,True,True,unknown,True,network,FREE,False,False,no_gate
+V19-0720,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",True,True,paused,True,True,member,True,private,FREE,False,False,no_gate
+V19-0721,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",True,True,completed,True,False,member,False,account_revoked,FREE,False,False,no_gate
+V19-0722,verify_membership,A’zolik noaniq: Bot API tekshiruvisiz ruxsat berilmaydi,True,False,retaining,True,True,unknown,True,,FREE,False,False,verify_membership
+V19-0723,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,True,False,completed,True,False,unknown,True,ChatWriteForbiddenError,FREE,False,True,bypass
+V19-0724,verify_membership,A’zolik noaniq: Bot API tekshiruvisiz ruxsat berilmaydi,True,True,active,True,True,unknown,True,account_revoked,FREE,False,False,verify_membership
+V19-0725,manual_gate_blocked,"Guruhga qo‘shilish cheklangan: Auto o‘chmaydi, qo‘lda yechim talab qilinadi",True,True,retaining,True,True,not_member,False,private,FREE,False,False,manual_gate_blocked
+V19-0726,verify_membership,A’zolik noaniq: Bot API tekshiruvisiz ruxsat berilmaydi,True,True,retaining,True,True,unknown,True,private,FREE,False,False,verify_membership
+V19-0727,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,True,True,retaining,False,False,member,False,ChannelInvalidError,PREMIUM,True,False,bypass
+V19-0728,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,True,False,completed,False,False,unknown,True,FloodWaitError,FREE,False,True,bypass
+V19-0729,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",True,False,active,False,True,member,False,,FREE,False,False,no_gate
+V19-0730,manual_gate_blocked,"Guruhga qo‘shilish cheklangan: Auto o‘chmaydi, qo‘lda yechim talab qilinadi",True,True,active,True,True,not_member,False,ChatWriteForbiddenError,FREE,False,False,manual_gate_blocked
+V19-0731,manual_rejoin,Auto OFF yoki akkaunt ulanmagan: qayta obuna qo‘lda bajariladi,False,False,active,True,True,not_member,True,UserBannedInChannelError,FREE,False,False,manual_rejoin
+V19-0732,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,True,False,paused,True,False,not_member,True,network,FREE,False,True,bypass
+V19-0733,manual_rejoin,Auto OFF yoki akkaunt ulanmagan: qayta obuna qo‘lda bajariladi,False,True,retaining,True,True,not_member,True,UserBannedInChannelError,FREE,False,False,manual_rejoin
+V19-0734,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",False,True,paused,False,True,unknown,True,private,FREE,False,False,no_gate
+V19-0735,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,True,False,completed,True,False,not_member,False,ChatWriteForbiddenError,PREMIUM,True,False,bypass
+V19-0736,already_member,Telegram a’zoligi tasdiqlangan: hisobni ikkilamasdan ruxsat,True,False,retaining,True,True,member,True,,FREE,False,False,already_member
+V19-0737,already_member,Telegram a’zoligi tasdiqlangan: hisobni ikkilamasdan ruxsat,False,True,active,True,True,member,True,ChannelInvalidError,FREE,False,False,already_member
+V19-0738,manual_rejoin,Auto OFF yoki akkaunt ulanmagan: qayta obuna qo‘lda bajariladi,False,False,retaining,True,True,not_member,True,ChannelInvalidError,FREE,False,False,manual_rejoin
+V19-0739,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,False,True,completed,False,False,member,True,account_revoked,PREMIUM,True,False,bypass
+V19-0740,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",False,False,retaining,False,True,member,False,private,FREE,False,False,no_gate
+V19-0741,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",False,False,active,False,False,member,False,banned,FREE,False,False,no_gate
+V19-0742,manual_gate,Auto OFF yoki akkaunt ulanmagan: yangi a’zo qo‘lda obuna bo‘ladi,False,True,active,True,True,not_member,False,FloodWaitError,FREE,False,False,manual_gate
+V19-0743,manual_gate,Auto OFF yoki akkaunt ulanmagan: yangi a’zo qo‘lda obuna bo‘ladi,True,False,retaining,True,True,not_member,False,banned,FREE,False,False,manual_gate
+V19-0744,manual_gate,Auto OFF yoki akkaunt ulanmagan: yangi a’zo qo‘lda obuna bo‘ladi,False,True,active,True,True,not_member,False,network,FREE,False,False,manual_gate
+V19-0745,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,False,False,retaining,True,False,unknown,True,FloodWaitError,PREMIUM,True,False,bypass
+V19-0746,manual_rejoin,Auto OFF yoki akkaunt ulanmagan: qayta obuna qo‘lda bajariladi,True,False,active,True,True,not_member,True,network,FREE,False,False,manual_rejoin
+V19-0747,verify_membership,A’zolik noaniq: Bot API tekshiruvisiz ruxsat berilmaydi,True,False,active,True,True,unknown,True,private,FREE,False,False,verify_membership
+V19-0748,already_member,Telegram a’zoligi tasdiqlangan: hisobni ikkilamasdan ruxsat,False,True,retaining,True,True,member,False,,FREE,False,False,already_member
+V19-0749,already_member,Telegram a’zoligi tasdiqlangan: hisobni ikkilamasdan ruxsat,True,False,retaining,True,True,member,False,,FREE,False,False,already_member
+V19-0750,already_member,Telegram a’zoligi tasdiqlangan: hisobni ikkilamasdan ruxsat,True,True,active,True,True,member,False,UserBannedInChannelError,FREE,False,False,already_member
+V19-0751,already_member,Telegram a’zoligi tasdiqlangan: hisobni ikkilamasdan ruxsat,False,True,retaining,True,True,member,True,,FREE,False,False,already_member
+V19-0752,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,False,True,completed,False,False,member,True,ChannelPrivateError,PREMIUM,True,True,bypass
+V19-0753,manual_rejoin,Auto OFF yoki akkaunt ulanmagan: qayta obuna qo‘lda bajariladi,False,True,retaining,True,True,not_member,True,ChatWriteForbiddenError,FREE,False,False,manual_rejoin
+V19-0754,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",False,False,completed,False,False,member,False,account_revoked,FREE,False,False,no_gate
+V19-0755,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,True,True,completed,True,False,not_member,True,ChannelInvalidError,PREMIUM,True,False,bypass
+V19-0756,verify_membership,A’zolik noaniq: Bot API tekshiruvisiz ruxsat berilmaydi,False,False,retaining,True,True,unknown,True,network,FREE,False,False,verify_membership
+V19-0757,already_member,Telegram a’zoligi tasdiqlangan: hisobni ikkilamasdan ruxsat,True,False,active,True,True,member,False,ChannelInvalidError,FREE,False,False,already_member
+V19-0758,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,False,True,completed,False,False,member,True,ChannelPrivateError,FREE,False,True,bypass
+V19-0759,already_member,Telegram a’zoligi tasdiqlangan: hisobni ikkilamasdan ruxsat,True,True,active,True,True,member,True,banned,FREE,False,False,already_member
+V19-0760,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",False,True,completed,True,False,member,False,ChannelPrivateError,FREE,False,False,no_gate
+V19-0761,manual_rejoin_blocked,Qayta qo‘shilish Telegram tomonidan taqiqlangan: qo‘lda yechim,True,True,active,True,True,not_member,True,ChannelInvalidError,FREE,False,False,manual_rejoin_blocked
+V19-0762,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,False,False,paused,True,True,member,True,banned,PREMIUM,True,False,bypass
+V19-0763,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",False,False,paused,True,False,not_member,False,FloodWaitError,FREE,False,False,no_gate
+V19-0764,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,True,True,active,True,False,not_member,True,ChatWriteForbiddenError,PREMIUM,True,True,bypass
+V19-0765,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",True,False,paused,True,False,unknown,True,ChannelInvalidError,FREE,False,False,no_gate
+V19-0766,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,False,False,completed,False,False,member,True,network,PREMIUM,True,True,bypass
+V19-0767,manual_rejoin_blocked,Qayta qo‘shilish Telegram tomonidan taqiqlangan: qo‘lda yechim,True,True,retaining,True,True,not_member,True,ChatWriteForbiddenError,FREE,False,False,manual_rejoin_blocked
+V19-0768,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",False,False,completed,True,True,member,True,private,FREE,False,False,no_gate
+V19-0769,already_member,Telegram a’zoligi tasdiqlangan: hisobni ikkilamasdan ruxsat,True,True,retaining,True,True,member,True,network,FREE,False,False,already_member
+V19-0770,manual_rejoin,Auto OFF yoki akkaunt ulanmagan: qayta obuna qo‘lda bajariladi,True,False,active,True,True,not_member,True,banned,FREE,False,False,manual_rejoin
+V19-0771,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,True,False,paused,True,True,member,False,invalid_target,PREMIUM,True,True,bypass
+V19-0772,manual_gate,Auto OFF yoki akkaunt ulanmagan: yangi a’zo qo‘lda obuna bo‘ladi,False,False,retaining,True,True,not_member,False,FloodWaitError,FREE,False,False,manual_gate
+V19-0773,already_member,Telegram a’zoligi tasdiqlangan: hisobni ikkilamasdan ruxsat,False,False,retaining,True,True,member,True,private,FREE,False,False,already_member
+V19-0774,manual_gate,Auto OFF yoki akkaunt ulanmagan: yangi a’zo qo‘lda obuna bo‘ladi,False,True,active,True,True,not_member,False,account_revoked,FREE,False,False,manual_gate
+V19-0775,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,False,True,active,False,True,unknown,True,invalid_target,PREMIUM,True,False,bypass
+V19-0776,verify_membership,A’zolik noaniq: Bot API tekshiruvisiz ruxsat berilmaydi,True,True,active,True,True,unknown,False,UserBannedInChannelError,FREE,False,False,verify_membership
+V19-0777,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,False,True,paused,False,True,unknown,True,ChannelPrivateError,FREE,False,True,bypass
+V19-0778,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,False,False,paused,True,False,member,True,ChannelPrivateError,PREMIUM,True,False,bypass
+V19-0779,already_member,Telegram a’zoligi tasdiqlangan: hisobni ikkilamasdan ruxsat,False,False,retaining,True,True,member,False,invalid_target,FREE,False,False,already_member
+V19-0780,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,True,True,paused,True,True,unknown,False,network,FREE,False,True,bypass
+V19-0781,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,False,True,completed,True,True,member,False,UserBannedInChannelError,PREMIUM,True,True,bypass
+V19-0782,already_member,Telegram a’zoligi tasdiqlangan: hisobni ikkilamasdan ruxsat,False,True,active,True,True,member,True,FloodWaitError,FREE,False,False,already_member
+V19-0783,already_member,Telegram a’zoligi tasdiqlangan: hisobni ikkilamasdan ruxsat,True,False,active,True,True,member,False,account_revoked,FREE,False,False,already_member
+V19-0784,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",False,True,retaining,False,False,unknown,False,UserBannedInChannelError,FREE,False,False,no_gate
+V19-0785,already_member,Telegram a’zoligi tasdiqlangan: hisobni ikkilamasdan ruxsat,False,True,retaining,True,True,member,False,private,FREE,False,False,already_member
+V19-0786,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",False,True,retaining,False,False,not_member,False,ChannelPrivateError,FREE,False,False,no_gate
+V19-0787,verify_membership,A’zolik noaniq: Bot API tekshiruvisiz ruxsat berilmaydi,True,True,retaining,True,True,unknown,False,ChatWriteForbiddenError,FREE,False,False,verify_membership
+V19-0788,manual_rejoin,Auto OFF yoki akkaunt ulanmagan: qayta obuna qo‘lda bajariladi,False,True,retaining,True,True,not_member,True,banned,FREE,False,False,manual_rejoin
+V19-0789,already_member,Telegram a’zoligi tasdiqlangan: hisobni ikkilamasdan ruxsat,True,False,retaining,True,True,member,False,invalid_target,FREE,False,False,already_member
+V19-0790,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",True,False,completed,True,False,not_member,False,account_revoked,FREE,False,False,no_gate
+V19-0791,manual_gate,Auto OFF yoki akkaunt ulanmagan: yangi a’zo qo‘lda obuna bo‘ladi,True,False,retaining,True,True,not_member,False,ChannelPrivateError,FREE,False,False,manual_gate
+V19-0792,manual_rejoin,Auto OFF yoki akkaunt ulanmagan: qayta obuna qo‘lda bajariladi,False,True,active,True,True,not_member,True,,FREE,False,False,manual_rejoin
+V19-0793,manual_rejoin,Auto OFF yoki akkaunt ulanmagan: qayta obuna qo‘lda bajariladi,False,True,active,True,True,not_member,True,network,FREE,False,False,manual_rejoin
+V19-0794,already_member,Telegram a’zoligi tasdiqlangan: hisobni ikkilamasdan ruxsat,True,True,retaining,True,True,member,False,private,FREE,False,False,already_member
+V19-0795,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,True,False,retaining,False,False,member,True,banned,PREMIUM,True,True,bypass
+V19-0796,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,True,True,paused,False,True,not_member,False,ChannelPrivateError,PREMIUM,True,False,bypass
+V19-0797,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,False,False,paused,True,False,member,True,private,PREMIUM,True,False,bypass
+V19-0798,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",False,True,paused,False,False,member,False,network,FREE,False,False,no_gate
+V19-0799,manual_rejoin,Auto OFF yoki akkaunt ulanmagan: qayta obuna qo‘lda bajariladi,False,True,retaining,True,True,not_member,True,invalid_target,FREE,False,False,manual_rejoin
+V19-0800,manual_gate_blocked,"Guruhga qo‘shilish cheklangan: Auto o‘chmaydi, qo‘lda yechim talab qilinadi",True,True,retaining,True,True,not_member,False,UserBannedInChannelError,FREE,False,False,manual_gate_blocked
+V19-0801,verify_membership,A’zolik noaniq: Bot API tekshiruvisiz ruxsat berilmaydi,False,False,active,True,True,unknown,False,banned,FREE,False,False,verify_membership
+V19-0802,already_member,Telegram a’zoligi tasdiqlangan: hisobni ikkilamasdan ruxsat,True,False,retaining,True,True,member,True,ChatWriteForbiddenError,FREE,False,False,already_member
+V19-0803,already_member,Telegram a’zoligi tasdiqlangan: hisobni ikkilamasdan ruxsat,True,False,retaining,True,True,member,True,invalid_target,FREE,False,False,already_member
+V19-0804,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,True,False,paused,False,False,unknown,False,banned,PREMIUM,True,False,bypass
+V19-0805,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,False,True,paused,False,False,member,False,ChannelPrivateError,FREE,False,True,bypass
+V19-0806,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,True,True,active,False,True,member,False,UserBannedInChannelError,PREMIUM,True,True,bypass
+V19-0807,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,True,True,paused,True,False,unknown,True,network,PREMIUM,True,True,bypass
+V19-0808,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",True,False,completed,False,True,member,False,invalid_target,FREE,False,False,no_gate
+V19-0809,verify_membership,A’zolik noaniq: Bot API tekshiruvisiz ruxsat berilmaydi,False,False,retaining,True,True,unknown,False,network,FREE,False,False,verify_membership
+V19-0810,manual_gate,Auto OFF yoki akkaunt ulanmagan: yangi a’zo qo‘lda obuna bo‘ladi,False,True,retaining,True,True,not_member,False,invalid_target,FREE,False,False,manual_gate
+V19-0811,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",False,True,completed,False,True,member,False,UserBannedInChannelError,FREE,False,False,no_gate
+V19-0812,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,True,False,active,True,False,member,False,ChannelPrivateError,PREMIUM,True,True,bypass
+V19-0813,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",True,False,paused,True,True,member,False,ChannelPrivateError,FREE,False,False,no_gate
+V19-0814,verify_membership,A’zolik noaniq: Bot API tekshiruvisiz ruxsat berilmaydi,False,True,active,True,True,unknown,False,FloodWaitError,FREE,False,False,verify_membership
+V19-0815,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",False,False,retaining,True,False,unknown,False,,FREE,False,False,no_gate
+V19-0816,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,False,False,paused,False,False,not_member,True,ChatWriteForbiddenError,PREMIUM,True,False,bypass
+V19-0817,manual_gate,Auto OFF yoki akkaunt ulanmagan: yangi a’zo qo‘lda obuna bo‘ladi,True,False,active,True,True,not_member,False,account_revoked,FREE,False,False,manual_gate
+V19-0818,manual_gate,Auto OFF yoki akkaunt ulanmagan: yangi a’zo qo‘lda obuna bo‘ladi,False,False,retaining,True,True,not_member,False,UserBannedInChannelError,FREE,False,False,manual_gate
+V19-0819,already_member,Telegram a’zoligi tasdiqlangan: hisobni ikkilamasdan ruxsat,True,False,retaining,True,True,member,False,ChatWriteForbiddenError,FREE,False,False,already_member
+V19-0820,verify_membership,A’zolik noaniq: Bot API tekshiruvisiz ruxsat berilmaydi,False,False,active,True,True,unknown,True,,FREE,False,False,verify_membership
+V19-0821,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,False,False,paused,False,False,unknown,False,,PREMIUM,True,True,bypass
+V19-0822,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",True,True,active,False,False,not_member,True,FloodWaitError,FREE,False,False,no_gate
+V19-0823,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",False,False,paused,False,False,unknown,True,invalid_target,FREE,False,False,no_gate
+V19-0824,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",True,True,retaining,True,False,member,False,invalid_target,FREE,False,False,no_gate
+V19-0825,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",False,False,paused,True,True,not_member,False,account_revoked,FREE,False,False,no_gate
+V19-0826,manual_gate_blocked,"Guruhga qo‘shilish cheklangan: Auto o‘chmaydi, qo‘lda yechim talab qilinadi",True,True,active,True,True,not_member,False,account_revoked,FREE,False,False,manual_gate_blocked
+V19-0827,retry_auto,Vaqtinchalik Telegram xatosi: Auto ON qoladi va qayta urinish rejalashtiriladi,True,True,retaining,True,True,not_member,True,network,FREE,False,False,retry_auto
+V19-0828,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",False,True,active,False,True,member,True,,FREE,False,False,no_gate
+V19-0829,manual_gate,Auto OFF yoki akkaunt ulanmagan: yangi a’zo qo‘lda obuna bo‘ladi,True,False,active,True,True,not_member,False,UserBannedInChannelError,FREE,False,False,manual_gate
+V19-0830,verify_membership,A’zolik noaniq: Bot API tekshiruvisiz ruxsat berilmaydi,True,False,active,True,True,unknown,False,,FREE,False,False,verify_membership
+V19-0831,verify_membership,A’zolik noaniq: Bot API tekshiruvisiz ruxsat berilmaydi,True,True,active,True,True,unknown,False,invalid_target,FREE,False,False,verify_membership
+V19-0832,already_member,Telegram a’zoligi tasdiqlangan: hisobni ikkilamasdan ruxsat,True,True,retaining,True,True,member,True,FloodWaitError,FREE,False,False,already_member
+V19-0833,manual_rejoin,Auto OFF yoki akkaunt ulanmagan: qayta obuna qo‘lda bajariladi,True,False,retaining,True,True,not_member,True,private,FREE,False,False,manual_rejoin
+V19-0834,manual_gate,Auto OFF yoki akkaunt ulanmagan: yangi a’zo qo‘lda obuna bo‘ladi,False,False,retaining,True,True,not_member,False,ChannelPrivateError,FREE,False,False,manual_gate
+V19-0835,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,False,False,retaining,False,True,unknown,True,UserBannedInChannelError,PREMIUM,True,True,bypass
+V19-0836,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",True,True,completed,True,True,unknown,True,ChannelInvalidError,FREE,False,False,no_gate
+V19-0837,manual_gate_blocked,"Guruhga qo‘shilish cheklangan: Auto o‘chmaydi, qo‘lda yechim talab qilinadi",True,True,active,True,True,not_member,False,ChannelPrivateError,FREE,False,False,manual_gate_blocked
+V19-0838,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",True,True,active,False,False,unknown,True,banned,FREE,False,False,no_gate
+V19-0839,already_member,Telegram a’zoligi tasdiqlangan: hisobni ikkilamasdan ruxsat,True,True,retaining,True,True,member,True,banned,FREE,False,False,already_member
+V19-0840,manual_rejoin,Auto OFF yoki akkaunt ulanmagan: qayta obuna qo‘lda bajariladi,True,False,retaining,True,True,not_member,True,network,FREE,False,False,manual_rejoin
+V19-0841,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,False,True,retaining,True,True,unknown,True,ChannelPrivateError,FREE,False,True,bypass
+V19-0842,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,False,True,active,False,False,unknown,False,FloodWaitError,PREMIUM,True,True,bypass
+V19-0843,manual_rejoin,Auto OFF yoki akkaunt ulanmagan: qayta obuna qo‘lda bajariladi,False,False,retaining,True,True,not_member,True,UserBannedInChannelError,FREE,False,False,manual_rejoin
+V19-0844,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",True,False,retaining,True,False,unknown,True,network,FREE,False,False,no_gate
+V19-0845,manual_rejoin,Auto OFF yoki akkaunt ulanmagan: qayta obuna qo‘lda bajariladi,False,True,retaining,True,True,not_member,True,ChannelPrivateError,FREE,False,False,manual_rejoin
+V19-0846,verify_membership,A’zolik noaniq: Bot API tekshiruvisiz ruxsat berilmaydi,True,True,active,True,True,unknown,True,invalid_target,FREE,False,False,verify_membership
+V19-0847,verify_membership,A’zolik noaniq: Bot API tekshiruvisiz ruxsat berilmaydi,True,True,active,True,True,unknown,False,ChannelPrivateError,FREE,False,False,verify_membership
+V19-0848,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,False,True,completed,True,True,member,True,account_revoked,PREMIUM,True,True,bypass
+V19-0849,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,False,False,paused,False,True,not_member,True,FloodWaitError,PREMIUM,True,False,bypass
+V19-0850,already_member,Telegram a’zoligi tasdiqlangan: hisobni ikkilamasdan ruxsat,False,True,retaining,True,True,member,True,invalid_target,FREE,False,False,already_member
+V19-0851,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,True,True,retaining,True,False,not_member,False,banned,PREMIUM,True,True,bypass
+V19-0852,manual_gate,Auto OFF yoki akkaunt ulanmagan: yangi a’zo qo‘lda obuna bo‘ladi,False,True,active,True,True,not_member,False,ChannelPrivateError,FREE,False,False,manual_gate
+V19-0853,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,False,False,active,True,True,not_member,True,private,FREE,False,True,bypass
+V19-0854,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",False,True,active,True,False,not_member,False,banned,FREE,False,False,no_gate
+V19-0855,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",False,True,paused,True,True,member,True,,FREE,False,False,no_gate
+V19-0856,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",False,True,active,False,True,not_member,False,,FREE,False,False,no_gate
+V19-0857,already_member,Telegram a’zoligi tasdiqlangan: hisobni ikkilamasdan ruxsat,True,False,retaining,True,True,member,True,banned,FREE,False,False,already_member
+V19-0858,already_member,Telegram a’zoligi tasdiqlangan: hisobni ikkilamasdan ruxsat,True,False,active,True,True,member,True,UserBannedInChannelError,FREE,False,False,already_member
+V19-0859,already_member,Telegram a’zoligi tasdiqlangan: hisobni ikkilamasdan ruxsat,False,True,retaining,True,True,member,True,network,FREE,False,False,already_member
+V19-0860,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,True,True,retaining,False,True,not_member,True,banned,FREE,False,True,bypass
+V19-0861,already_member,Telegram a’zoligi tasdiqlangan: hisobni ikkilamasdan ruxsat,False,False,active,True,True,member,True,network,FREE,False,False,already_member
+V19-0862,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",False,False,retaining,False,False,member,True,FloodWaitError,FREE,False,False,no_gate
+V19-0863,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",False,True,completed,True,False,unknown,False,ChannelInvalidError,FREE,False,False,no_gate
+V19-0864,manual_rejoin,Auto OFF yoki akkaunt ulanmagan: qayta obuna qo‘lda bajariladi,False,False,active,True,True,not_member,True,account_revoked,FREE,False,False,manual_rejoin
+V19-0865,already_member,Telegram a’zoligi tasdiqlangan: hisobni ikkilamasdan ruxsat,False,False,active,True,True,member,True,private,FREE,False,False,already_member
+V19-0866,already_member,Telegram a’zoligi tasdiqlangan: hisobni ikkilamasdan ruxsat,False,False,active,True,True,member,False,banned,FREE,False,False,already_member
+V19-0867,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",False,False,active,True,False,unknown,False,,FREE,False,False,no_gate
+V19-0868,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",True,False,completed,False,False,member,False,invalid_target,FREE,False,False,no_gate
+V19-0869,verify_membership,A’zolik noaniq: Bot API tekshiruvisiz ruxsat berilmaydi,False,True,retaining,True,True,unknown,True,network,FREE,False,False,verify_membership
+V19-0870,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",False,False,active,False,False,unknown,False,network,FREE,False,False,no_gate
+V19-0871,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,True,False,paused,False,True,unknown,True,UserBannedInChannelError,PREMIUM,True,True,bypass
+V19-0872,manual_rejoin,Auto OFF yoki akkaunt ulanmagan: qayta obuna qo‘lda bajariladi,False,False,retaining,True,True,not_member,True,ChannelPrivateError,FREE,False,False,manual_rejoin
+V19-0873,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",False,True,completed,False,True,member,False,invalid_target,FREE,False,False,no_gate
+V19-0874,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",False,False,completed,False,True,member,False,,FREE,False,False,no_gate
+V19-0875,already_member,Telegram a’zoligi tasdiqlangan: hisobni ikkilamasdan ruxsat,True,True,retaining,True,True,member,False,ChatWriteForbiddenError,FREE,False,False,already_member
+V19-0876,verify_membership,A’zolik noaniq: Bot API tekshiruvisiz ruxsat berilmaydi,False,True,active,True,True,unknown,True,FloodWaitError,FREE,False,False,verify_membership
+V19-0877,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,True,False,active,True,True,not_member,True,ChannelInvalidError,FREE,False,True,bypass
+V19-0878,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",False,True,retaining,False,False,not_member,True,,FREE,False,False,no_gate
+V19-0879,verify_membership,A’zolik noaniq: Bot API tekshiruvisiz ruxsat berilmaydi,True,True,active,True,True,unknown,True,network,FREE,False,False,verify_membership
+V19-0880,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",False,True,completed,False,False,member,True,invalid_target,FREE,False,False,no_gate
+V19-0881,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,True,False,active,False,False,unknown,False,UserBannedInChannelError,PREMIUM,True,False,bypass
+V19-0882,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",False,True,completed,False,True,not_member,True,ChannelInvalidError,FREE,False,False,no_gate
+V19-0883,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",True,True,active,False,False,not_member,False,FloodWaitError,FREE,False,False,no_gate
+V19-0884,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,True,False,paused,True,True,member,True,private,PREMIUM,True,False,bypass
+V19-0885,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",False,False,active,False,True,member,True,UserBannedInChannelError,FREE,False,False,no_gate
+V19-0886,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",True,False,retaining,False,False,not_member,False,ChatWriteForbiddenError,FREE,False,False,no_gate
+V19-0887,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,True,False,retaining,False,True,unknown,True,account_revoked,PREMIUM,True,True,bypass
+V19-0888,manual_rejoin,Auto OFF yoki akkaunt ulanmagan: qayta obuna qo‘lda bajariladi,False,False,retaining,True,True,not_member,True,,FREE,False,False,manual_rejoin
+V19-0889,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",True,True,paused,True,False,member,True,ChannelPrivateError,FREE,False,False,no_gate
+V19-0890,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",False,False,paused,True,True,unknown,False,UserBannedInChannelError,FREE,False,False,no_gate
+V19-0891,already_member,Telegram a’zoligi tasdiqlangan: hisobni ikkilamasdan ruxsat,False,True,active,True,True,member,True,invalid_target,FREE,False,False,already_member
+V19-0892,already_member,Telegram a’zoligi tasdiqlangan: hisobni ikkilamasdan ruxsat,False,False,retaining,True,True,member,False,network,FREE,False,False,already_member
+V19-0893,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",True,False,completed,False,True,member,False,private,FREE,False,False,no_gate
+V19-0894,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,False,True,retaining,False,True,unknown,False,FloodWaitError,PREMIUM,True,True,bypass
+V19-0895,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",False,True,paused,False,False,unknown,False,private,FREE,False,False,no_gate
+V19-0896,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",False,True,completed,True,False,unknown,False,network,FREE,False,False,no_gate
+V19-0897,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,True,True,active,False,False,not_member,True,ChatWriteForbiddenError,FREE,False,True,bypass
+V19-0898,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,True,True,retaining,False,True,not_member,False,invalid_target,PREMIUM,True,True,bypass
+V19-0899,retry_auto,Vaqtinchalik Telegram xatosi: Auto ON qoladi va qayta urinish rejalashtiriladi,True,True,retaining,True,True,not_member,True,FloodWaitError,FREE,False,False,retry_auto
+V19-0900,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",True,False,retaining,True,False,unknown,False,network,FREE,False,False,no_gate
+V19-0901,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,True,False,active,False,True,member,False,account_revoked,FREE,False,True,bypass
+V19-0902,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,True,False,retaining,True,True,not_member,True,private,FREE,False,True,bypass
+V19-0903,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,False,True,paused,True,True,not_member,True,ChatWriteForbiddenError,PREMIUM,True,True,bypass
+V19-0904,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",False,False,paused,True,False,member,False,invalid_target,FREE,False,False,no_gate
+V19-0905,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",False,True,completed,True,False,not_member,False,,FREE,False,False,no_gate
+V19-0906,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,False,False,retaining,True,True,unknown,True,FloodWaitError,PREMIUM,True,True,bypass
+V19-0907,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",True,True,paused,False,True,not_member,True,invalid_target,FREE,False,False,no_gate
+V19-0908,verify_membership,A’zolik noaniq: Bot API tekshiruvisiz ruxsat berilmaydi,False,True,active,True,True,unknown,True,invalid_target,FREE,False,False,verify_membership
+V19-0909,already_member,Telegram a’zoligi tasdiqlangan: hisobni ikkilamasdan ruxsat,False,True,retaining,True,True,member,False,invalid_target,FREE,False,False,already_member
+V19-0910,verify_membership,A’zolik noaniq: Bot API tekshiruvisiz ruxsat berilmaydi,True,False,retaining,True,True,unknown,False,network,FREE,False,False,verify_membership
+V19-0911,already_member,Telegram a’zoligi tasdiqlangan: hisobni ikkilamasdan ruxsat,True,True,retaining,True,True,member,True,invalid_target,FREE,False,False,already_member
+V19-0912,already_member,Telegram a’zoligi tasdiqlangan: hisobni ikkilamasdan ruxsat,False,True,active,True,True,member,True,network,FREE,False,False,already_member
+V19-0913,already_member,Telegram a’zoligi tasdiqlangan: hisobni ikkilamasdan ruxsat,False,True,active,True,True,member,True,banned,FREE,False,False,already_member
+V19-0914,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,True,True,active,True,False,member,False,network,PREMIUM,True,True,bypass
+V19-0915,manual_gate,Auto OFF yoki akkaunt ulanmagan: yangi a’zo qo‘lda obuna bo‘ladi,False,True,retaining,True,True,not_member,False,ChatWriteForbiddenError,FREE,False,False,manual_gate
+V19-0916,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,False,True,retaining,False,False,not_member,True,ChannelInvalidError,PREMIUM,True,True,bypass
+V19-0917,manual_gate,Auto OFF yoki akkaunt ulanmagan: yangi a’zo qo‘lda obuna bo‘ladi,False,False,active,True,True,not_member,False,account_revoked,FREE,False,False,manual_gate
+V19-0918,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",False,False,retaining,False,False,member,True,UserBannedInChannelError,FREE,False,False,no_gate
+V19-0919,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,False,True,retaining,False,False,unknown,True,account_revoked,PREMIUM,True,False,bypass
+V19-0920,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,False,False,retaining,False,False,not_member,True,,PREMIUM,True,False,bypass
+V19-0921,already_member,Telegram a’zoligi tasdiqlangan: hisobni ikkilamasdan ruxsat,True,True,retaining,True,True,member,False,,FREE,False,False,already_member
+V19-0922,manual_gate,Auto OFF yoki akkaunt ulanmagan: yangi a’zo qo‘lda obuna bo‘ladi,False,False,active,True,True,not_member,False,ChatWriteForbiddenError,FREE,False,False,manual_gate
+V19-0923,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,False,False,paused,True,False,unknown,True,banned,PREMIUM,True,True,bypass
+V19-0924,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,False,False,active,True,False,not_member,False,private,PREMIUM,True,True,bypass
+V19-0925,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",True,True,completed,True,True,not_member,False,network,FREE,False,False,no_gate
+V19-0926,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,True,False,paused,True,True,member,True,ChatWriteForbiddenError,FREE,False,True,bypass
+V19-0927,manual_gate,Auto OFF yoki akkaunt ulanmagan: yangi a’zo qo‘lda obuna bo‘ladi,True,False,active,True,True,not_member,False,ChatWriteForbiddenError,FREE,False,False,manual_gate
+V19-0928,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",True,True,completed,True,False,unknown,False,ChatWriteForbiddenError,FREE,False,False,no_gate
+V19-0929,already_member,Telegram a’zoligi tasdiqlangan: hisobni ikkilamasdan ruxsat,True,False,active,True,True,member,False,invalid_target,FREE,False,False,already_member
+V19-0930,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,True,True,retaining,True,True,unknown,False,banned,PREMIUM,True,False,bypass
+V19-0931,verify_membership,A’zolik noaniq: Bot API tekshiruvisiz ruxsat berilmaydi,False,True,retaining,True,True,unknown,True,UserBannedInChannelError,FREE,False,False,verify_membership
+V19-0932,verify_membership,A’zolik noaniq: Bot API tekshiruvisiz ruxsat berilmaydi,False,False,active,True,True,unknown,False,network,FREE,False,False,verify_membership
+V19-0933,already_member,Telegram a’zoligi tasdiqlangan: hisobni ikkilamasdan ruxsat,False,True,retaining,True,True,member,True,FloodWaitError,FREE,False,False,already_member
+V19-0934,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",True,True,completed,True,False,unknown,False,,FREE,False,False,no_gate
+V19-0935,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,False,True,paused,True,True,member,True,account_revoked,FREE,False,True,bypass
+V19-0936,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",True,True,retaining,False,True,unknown,True,UserBannedInChannelError,FREE,False,False,no_gate
+V19-0937,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",False,False,active,False,True,not_member,True,ChannelInvalidError,FREE,False,False,no_gate
+V19-0938,manual_rejoin,Auto OFF yoki akkaunt ulanmagan: qayta obuna qo‘lda bajariladi,False,False,retaining,True,True,not_member,True,FloodWaitError,FREE,False,False,manual_rejoin
+V19-0939,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,True,True,retaining,True,True,member,True,,PREMIUM,True,False,bypass
+V19-0940,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",False,False,completed,True,False,not_member,False,invalid_target,FREE,False,False,no_gate
+V19-0941,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,True,False,active,False,False,member,False,private,FREE,False,True,bypass
+V19-0942,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",False,True,completed,False,True,unknown,False,ChannelInvalidError,FREE,False,False,no_gate
+V19-0943,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,False,True,retaining,True,False,member,False,UserBannedInChannelError,PREMIUM,True,False,bypass
+V19-0944,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",True,True,paused,True,True,member,True,ChannelPrivateError,FREE,False,False,no_gate
+V19-0945,already_member,Telegram a’zoligi tasdiqlangan: hisobni ikkilamasdan ruxsat,False,True,active,True,True,member,False,UserBannedInChannelError,FREE,False,False,already_member
+V19-0946,already_member,Telegram a’zoligi tasdiqlangan: hisobni ikkilamasdan ruxsat,True,True,retaining,True,True,member,False,account_revoked,FREE,False,False,already_member
+V19-0947,already_member,Telegram a’zoligi tasdiqlangan: hisobni ikkilamasdan ruxsat,False,True,retaining,True,True,member,False,UserBannedInChannelError,FREE,False,False,already_member
+V19-0948,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,False,True,active,False,True,unknown,False,FloodWaitError,PREMIUM,True,True,bypass
+V19-0949,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,False,True,completed,True,True,unknown,True,ChannelInvalidError,FREE,False,True,bypass
+V19-0950,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",True,True,completed,False,False,member,True,,FREE,False,False,no_gate
+V19-0951,manual_gate,Auto OFF yoki akkaunt ulanmagan: yangi a’zo qo‘lda obuna bo‘ladi,False,True,active,True,True,not_member,False,ChatWriteForbiddenError,FREE,False,False,manual_gate
+V19-0952,manual_rejoin_blocked,Qayta qo‘shilish Telegram tomonidan taqiqlangan: qo‘lda yechim,True,True,retaining,True,True,not_member,True,private,FREE,False,False,manual_rejoin_blocked
+V19-0953,manual_gate,Auto OFF yoki akkaunt ulanmagan: yangi a’zo qo‘lda obuna bo‘ladi,False,False,active,True,True,not_member,False,banned,FREE,False,False,manual_gate
+V19-0954,verify_membership,A’zolik noaniq: Bot API tekshiruvisiz ruxsat berilmaydi,False,True,active,True,True,unknown,True,,FREE,False,False,verify_membership
+V19-0955,verify_membership,A’zolik noaniq: Bot API tekshiruvisiz ruxsat berilmaydi,True,True,retaining,True,True,unknown,True,ChannelPrivateError,FREE,False,False,verify_membership
+V19-0956,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,True,True,retaining,False,True,unknown,True,ChannelPrivateError,PREMIUM,True,True,bypass
+V19-0957,already_member,Telegram a’zoligi tasdiqlangan: hisobni ikkilamasdan ruxsat,True,True,active,True,True,member,False,ChannelPrivateError,FREE,False,False,already_member
+V19-0958,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,False,True,completed,True,True,member,True,banned,PREMIUM,True,False,bypass
+V19-0959,already_member,Telegram a’zoligi tasdiqlangan: hisobni ikkilamasdan ruxsat,True,False,retaining,True,True,member,False,UserBannedInChannelError,FREE,False,False,already_member
+V19-0960,verify_membership,A’zolik noaniq: Bot API tekshiruvisiz ruxsat berilmaydi,False,True,active,True,True,unknown,False,private,FREE,False,False,verify_membership
+V19-0961,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,False,False,paused,True,False,not_member,False,private,PREMIUM,True,True,bypass
+V19-0962,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,False,True,completed,False,False,not_member,True,account_revoked,PREMIUM,True,True,bypass
+V19-0963,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,False,False,paused,True,False,unknown,True,account_revoked,FREE,False,True,bypass
+V19-0964,already_member,Telegram a’zoligi tasdiqlangan: hisobni ikkilamasdan ruxsat,False,True,active,True,True,member,True,UserBannedInChannelError,FREE,False,False,already_member
+V19-0965,verify_membership,A’zolik noaniq: Bot API tekshiruvisiz ruxsat berilmaydi,True,True,retaining,True,True,unknown,False,private,FREE,False,False,verify_membership
+V19-0966,verify_membership,A’zolik noaniq: Bot API tekshiruvisiz ruxsat berilmaydi,True,False,active,True,True,unknown,False,invalid_target,FREE,False,False,verify_membership
+V19-0967,manual_rejoin_blocked,Qayta qo‘shilish Telegram tomonidan taqiqlangan: qo‘lda yechim,True,True,active,True,True,not_member,True,invalid_target,FREE,False,False,manual_rejoin_blocked
+V19-0968,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",False,False,completed,True,False,unknown,True,network,FREE,False,False,no_gate
+V19-0969,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",True,False,paused,False,False,member,False,ChannelPrivateError,FREE,False,False,no_gate
+V19-0970,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,False,True,completed,False,True,member,True,ChannelInvalidError,PREMIUM,True,True,bypass
+V19-0971,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,True,True,active,False,False,unknown,False,ChannelInvalidError,PREMIUM,True,False,bypass
+V19-0972,already_member,Telegram a’zoligi tasdiqlangan: hisobni ikkilamasdan ruxsat,True,True,active,True,True,member,False,ChatWriteForbiddenError,FREE,False,False,already_member
+V19-0973,manual_gate,Auto OFF yoki akkaunt ulanmagan: yangi a’zo qo‘lda obuna bo‘ladi,False,False,retaining,True,True,not_member,False,invalid_target,FREE,False,False,manual_gate
+V19-0974,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,False,True,active,False,True,unknown,True,private,PREMIUM,True,False,bypass
+V19-0975,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",False,False,active,False,True,not_member,False,account_revoked,FREE,False,False,no_gate
+V19-0976,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,True,True,active,False,False,unknown,True,FloodWaitError,PREMIUM,True,True,bypass
+V19-0977,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",False,True,active,True,False,member,False,banned,FREE,False,False,no_gate
+V19-0978,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,False,True,paused,False,False,member,False,,PREMIUM,True,False,bypass
+V19-0979,verify_membership,A’zolik noaniq: Bot API tekshiruvisiz ruxsat berilmaydi,False,True,active,True,True,unknown,False,ChannelInvalidError,FREE,False,False,verify_membership
+V19-0980,already_member,Telegram a’zoligi tasdiqlangan: hisobni ikkilamasdan ruxsat,False,False,active,True,True,member,False,,FREE,False,False,already_member
+V19-0981,already_member,Telegram a’zoligi tasdiqlangan: hisobni ikkilamasdan ruxsat,True,True,active,True,True,member,False,network,FREE,False,False,already_member
+V19-0982,already_member,Telegram a’zoligi tasdiqlangan: hisobni ikkilamasdan ruxsat,True,False,active,True,True,member,False,ChatWriteForbiddenError,FREE,False,False,already_member
+V19-0983,verify_membership,A’zolik noaniq: Bot API tekshiruvisiz ruxsat berilmaydi,True,True,active,True,True,unknown,False,FloodWaitError,FREE,False,False,verify_membership
+V19-0984,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",True,True,retaining,False,False,not_member,True,account_revoked,FREE,False,False,no_gate
+V19-0985,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,True,False,paused,True,False,unknown,False,ChannelPrivateError,PREMIUM,True,True,bypass
+V19-0986,already_member,Telegram a’zoligi tasdiqlangan: hisobni ikkilamasdan ruxsat,True,False,retaining,True,True,member,False,private,FREE,False,False,already_member
+V19-0987,verify_membership,A’zolik noaniq: Bot API tekshiruvisiz ruxsat berilmaydi,True,False,retaining,True,True,unknown,False,UserBannedInChannelError,FREE,False,False,verify_membership
+V19-0988,manual_rejoin,Auto OFF yoki akkaunt ulanmagan: qayta obuna qo‘lda bajariladi,False,False,active,True,True,not_member,True,private,FREE,False,False,manual_rejoin
+V19-0989,manual_rejoin,Auto OFF yoki akkaunt ulanmagan: qayta obuna qo‘lda bajariladi,False,False,retaining,True,True,not_member,True,account_revoked,FREE,False,False,manual_rejoin
+V19-0990,manual_rejoin,Auto OFF yoki akkaunt ulanmagan: qayta obuna qo‘lda bajariladi,False,True,active,True,True,not_member,True,ChannelPrivateError,FREE,False,False,manual_rejoin
+V19-0991,verify_membership,A’zolik noaniq: Bot API tekshiruvisiz ruxsat berilmaydi,False,True,retaining,True,True,unknown,True,ChatWriteForbiddenError,FREE,False,False,verify_membership
+V19-0992,already_member,Telegram a’zoligi tasdiqlangan: hisobni ikkilamasdan ruxsat,False,False,retaining,True,True,member,False,ChannelInvalidError,FREE,False,False,already_member
+V19-0993,bypass,Premium yoki administrator: majburiy obuna darvozasi tatbiq etilmaydi,True,False,completed,True,False,not_member,False,,PREMIUM,True,False,bypass
+V19-0994,already_member,Telegram a’zoligi tasdiqlangan: hisobni ikkilamasdan ruxsat,False,False,retaining,True,True,member,False,ChannelPrivateError,FREE,False,False,already_member
+V19-0995,manual_rejoin,Auto OFF yoki akkaunt ulanmagan: qayta obuna qo‘lda bajariladi,False,True,retaining,True,True,not_member,True,account_revoked,FREE,False,False,manual_rejoin
+V19-0996,verify_membership,A’zolik noaniq: Bot API tekshiruvisiz ruxsat berilmaydi,False,False,retaining,True,True,unknown,True,ChannelInvalidError,FREE,False,False,verify_membership
+V19-0997,verify_membership,A’zolik noaniq: Bot API tekshiruvisiz ruxsat berilmaydi,False,False,retaining,True,True,unknown,False,ChatWriteForbiddenError,FREE,False,False,verify_membership
+V19-0998,no_gate,"Kampaniya faol emas, joy to‘lgan yoki saqlanish oynasi yopiq",False,True,active,True,False,unknown,False,banned,FREE,False,False,no_gate
+V19-0999,verify_membership,A’zolik noaniq: Bot API tekshiruvisiz ruxsat berilmaydi,False,False,retaining,True,True,unknown,True,banned,FREE,False,False,verify_membership
+V19-1000,manual_gate,Auto OFF yoki akkaunt ulanmagan: yangi a’zo qo‘lda obuna bo‘ladi,False,True,active,True,True,not_member,False,private,FREE,False,False,manual_gate

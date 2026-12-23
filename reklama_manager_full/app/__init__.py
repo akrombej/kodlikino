@@ -1,0 +1,1 @@
+"""Reklama Manager application package."""

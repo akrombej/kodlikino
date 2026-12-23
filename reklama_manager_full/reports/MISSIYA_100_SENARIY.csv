@@ -1,0 +1,101 @@
+﻿id,kategoriya,holat_yoki_senariy,shart,kutilgan_natija_va_yechim,muhimlik
+1,1. Mukofot va Matematika,100 kreditlik kampaniya yaratildi,price_paid=100,"50 kredit admin, 50 kredit missiya puli, har bir userga 2.5 kredit (5%)",Yuqori
+2,1. Mukofot va Matematika,Auto-missiya yoqilgan holda bajarish,manual=2.5 kredit,"User 1.25 kredit (50%), qolgan 1.25 kredit platforma/admin komissiyasi",Yuqori
+3,1. Mukofot va Matematika,"Kichik summali kampaniya (masalan, 10 kredit)",price_paid=10,"User puli=5, 5%=0.25 kredit; yaxlitlash ROUND(x,2)",O‘rta
+4,1. Mukofot va Matematika,Juda kichik kampaniya (1 kredit),price_paid=1,5%=0.025 -> 0.03 yoki minimal chegara tekshiruvi,O‘rta
+5,1. Mukofot va Matematika,SQLite balance INTEGER vs kasr son,balance=2.5,"float/REAL qo‘llab-quvvatlash, eski butun balanslar buzilmaydi",Yuqori
+6,1. Mukofot va Matematika,20 ta slot to‘liq band bo‘lganda,claims=20,"Jami 50 kredit (100%) tarqatildi, 21-userga 0 kredit",Yuqori
+7,1. Mukofot va Matematika,Kampaniya bepul/kreditsiz (price_paid=0) bo‘lsa,price_paid=0,Missiya yaratilmaydi (0 mukofotli missiya ro‘yxatga chiqmaydi),Yuqori
+8,1. Mukofot va Matematika,Kampaniya balansdan emas Stars/admin orqali ochilsa,price_paid>0,Faqat haqiqiy to‘langan kredit bazasidan 50% pul ajratiladi,O‘rta
+9,1. Mukofot va Matematika,Mukofot tranzaksiya tarixida ko‘rinishi,transactions,kind='mission_reward' va 'mission_auto_fee' aniq yoziladi,O‘rta
+10,1. Mukofot va Matematika,Kredit nomi admin sozlamasidan o‘zgarsa,currency_name,UI va xabarlarda dinamik valyuta nomi chiqadi,Past
+11,2. 20 ta Slot va Poyga (Concurrency),"19/20 band, bir vaqtda 2 ta Premium bosdi",BEGIN IMMEDIATE,"Faqat 1-si oladi (20/20), 2-siga 'Joylar tugadi' xatosi",Yuqori
+12,2. 20 ta Slot va Poyga (Concurrency),Auto-missiya va qo‘lda bajarish bir soniyada to‘qnashsa,Lock/DB,Atomar tranzaksiya bitta slotni ikki marta bermaydi,Yuqori
+13,2. 20 ta Slot va Poyga (Concurrency),Bir xil user bitta missiyani 2 marta bosishi,"UNIQUE(mission_id,uid)","Ikkinchi urinish bloklanadi, ikki marta pul berilmaydi",Yuqori
+14,2. 20 ta Slot va Poyga (Concurrency),20/20 to‘lgach UI da missiya holati,slots_left=0,Missiya barcha Premium userlar ro‘yxatidan darhol yo‘qoladi,Yuqori
+15,2. 20 ta Slot va Poyga (Concurrency),Kampaniya to‘lganidan keyin yangi Premium olgan user,slots_left=0,To‘lgan missiyalar unga ko‘rinmaydi,O‘rta
+16,2. 20 ta Slot va Poyga (Concurrency),Auto-missiya 20 tadan ko‘p Premium userda yoqilgan bo‘lsa,25 ta auto user,Navbat bilan faqat dastlabki 20 tasi oladi (tartib: faollik/vaqt),Yuqori
+17,2. 20 ta Slot va Poyga (Concurrency),Bir nechta missiya bir vaqtda ochilsa,3 ta missiya,Har biri alohida 20 slot bilan mustaqil hisoblanadi,O‘rta
+18,2. 20 ta Slot va Poyga (Concurrency),Slot band qilinib Telegram join xato bersa,Rollback,"Slot bo‘shatiladi, pul berilmaydi, boshqa userga ochiladi",Yuqori
+19,2. 20 ta Slot va Poyga (Concurrency),Server qayta ishga tushganda yarim qolgan claim,status='pending',Timeoutdan keyin stale pending tozalanib slot qaytadi,O‘rta
+20,2. 20 ta Slot va Poyga (Concurrency),Admin kampaniyani pauza/arxiv qilsa,status!='active',Missiya darhol yopiladi va ro‘yxatdan olib tashlanadi,Yuqori
+21,3. Premium Huquqi va Muddati,Free user «Pul ishlash» bo‘limini ochmoqchi,plan=free,Bo‘lim va API faqat Premium/Admin uchun (403/yashirin),Yuqori
+22,3. Premium Huquqi va Muddati,Missiya bajarish jarayonida Premium muddati tugab qoldi,premium_until<now,"So‘rov rad etiladi, pul berilmaydi",Yuqori
+23,3. Premium Huquqi va Muddati,Admin foydalanuvchidan Premiumni olib tashladi,premium_until=0,Missiyalar va Auto-missiya darhol to‘xtaydi,Yuqori
+24,3. Premium Huquqi va Muddati,Premium tugagach Auto-missiya flagi,auto_mission=1,DB da saqlansa ham worker faqat aktiv Premiumlarni ishlatadi,Yuqori
+25,3. Premium Huquqi va Muddati,User Premiumni qayta sotib oldi,renew,Yangi ochiq missiyalar darhol ko‘rinadi,O‘rta
+26,3. Premium Huquqi va Muddati,Premium user Telegram akkauntini ulamagan,no account,Auto-missiya ishlamaydi; qo‘lda tekshirishda ham akkaunt/obuna tekshiriladi,Yuqori
+27,3. Premium Huquqi va Muddati,Adminning o‘zi missiya bajarmoqchi,admin,Admin balansiga sun'iy qo‘shilmasligi yoki qoida bo‘yicha ruxsat,Past
+28,3. Premium Huquqi va Muddati,Buyurtma egasi (Premium) o‘z guruhining missiyasini bajarmoqchi,owner==uid,O‘z buyurtmasidan pul ishlash bloklanadi,Yuqori
+29,3. Premium Huquqi va Muddati,Premium muddati tugashiga 1 daqiqa qolganda,grace check,Har bir API/worker chaqiruvda jonli `premium_until > now` tekshiriladi,O‘rta
+30,3. Premium Huquqi va Muddati,Tarif sahifasida «Pul ishlash» ustunligi ko‘rinishi,UI,Premium taqqoslash jadvaliga «Missiyalardan pul ishlash» qo‘shiladi,Past
+31,4. Missiyalar Ko‘rinishi va Bildirishnoma,Yangi missiya yaratilganda bildirishnoma yuborilmasligi,no push/bot msg,Bot chati va notification markaziga 'yangi missiya' xabari BORMAYDI,Yuqori
+32,4. Missiyalar Ko‘rinishi va Bildirishnoma,Faol Premium user Web App ni ochganda badge,"badge=1,2..",«Pul ishlash» / «Missiyalar» tab/kartasida ochiq missiyalar soni chiqadi,Yuqori
+33,4. Missiyalar Ko‘rinishi va Bildirishnoma,Bajarilgan missiya ro‘yxatdan darhol yo‘qolishi,completed,User bajargan zahoti uning ro‘yxatidan olib tashlanadi,Yuqori
+34,4. Missiyalar Ko‘rinishi va Bildirishnoma,Bajarilgan missiyalar tarixini ko‘rish,optional/stats,"Asosiy ro‘yxat toza turadi, jami ishlagan puli yuqorida ko‘rinadi",O‘rta
+35,4. Missiyalar Ko‘rinishi va Bildirishnoma,Free userga missiyalar soni (badge) ko‘rinmasligi,plan=free,Free user hech qanday missiya soni yoki bo‘limini ko‘rmaydi,Yuqori
+36,4. Missiyalar Ko‘rinishi va Bildirishnoma,User allaqachon shu guruh a’zosi bo‘lsa,already member,Missiyani tekshirganda yoki ro‘yxatda adolatli tekshiruv,O‘rta
+37,4. Missiyalar Ko‘rinishi va Bildirishnoma,Missiya ro‘yxati bo‘sh bo‘lganda UI,empty state,Zamonaviy 'Hozircha yangi missiya yo‘q' kartasi chiqadi,Past
+38,4. Missiyalar Ko‘rinishi va Bildirishnoma,Web App ochiq turganda yangi missiya paydo bo‘lsa,polling/refresh,30s poll yoki sahifaga kirganda badge avtomatik yangilanadi,O‘rta
+39,4. Missiyalar Ko‘rinishi va Bildirishnoma,Missiya kartasida ko‘rinadigan ma’lumotlar,UI card,"Guruh nomi, mukofot (+2.5 kredit), qolgan joy (14/20) — toza dizayn",O‘rta
+40,4. Missiyalar Ko‘rinishi va Bildirishnoma,Auto-obuna (Free) worker missiya guruhlarini olmasligi,isolation,Free user Auto-obuna bilan Premium missiya pulini olmaydi,Yuqori
+41,5. Auto-Missiya (50% Komissiya) Mantiqi,Missiyalar bo‘limidan Auto-missiyani yoqish/o‘chirish,toggle,Zamonaviy switch orqali bir bosishda saqlanadi,Yuqori
+42,5. Auto-Missiya (50% Komissiya) Mantiqi,Auto-missiya yoqiq bo‘lsa yangi missiyaga reaksiya,scheduler,Yangi missiya paydo bo‘lishi bilan navbatdagi tickda (<=15s) qo‘shadi,Yuqori
+43,5. Auto-Missiya (50% Komissiya) Mantiqi,50% komissiya aniq hisoblanishi,reward * 0.5,"2.5 -> userga 1.25 kredit, platformaga 1.25 kredit",Yuqori
+44,5. Auto-Missiya (50% Komissiya) Mantiqi,Auto-missiya bilan bajarilganda bildirishnoma,in-app/bot,Userga 'Missiya avtomatik bajarildi: +1.25 kredit (50% komissiya)' chiqadi,O‘rta
+45,5. Auto-Missiya (50% Komissiya) Mantiqi,Auto-missiya o‘chirilgan bo‘lsa,auto_mission=0,User faqat qo‘lda bajaradi va to‘liq 100% (2.5 kredit) oladi,Yuqori
+46,5. Auto-Missiya (50% Komissiya) Mantiqi,Auto-missiya uchun Telegram akkaunt ulanmagan bo‘lsa,no session,"Auto-missiya ishlamaydi, UI da 'Akkaunt ulang' ogohlantirishi chiqadi",Yuqori
+47,5. Auto-Missiya (50% Komissiya) Mantiqi,Auto-missiya boshqa userlarga nisbatan adolatli navbat,round-robin,Bitta user hammasini yutib ketmasligi uchun cooldown/navbat,Yuqori
+48,5. Auto-Missiya (50% Komissiya) Mantiqi,Auto-missiya qo‘shilganda auto-arxiv va auto-mute,prefs,Xohlasa missiya guruhlari ham arxiv/mute qilinadi,O‘rta
+49,5. Auto-Missiya (50% Komissiya) Mantiqi,Auto-missiya FloodWait ga tushsa,FloodWaitError,"User uchun cooldown qo‘yiladi, boshqa userlar davom etadi",Yuqori
+50,5. Auto-Missiya (50% Komissiya) Mantiqi,Auto-missiya ChannelsTooMuchError olsa,500/1000 limit,Auto-missiya vaqtincha o‘chiriladi va user ogohlantiriladi,Yuqori
+51,6. Chiqib Ketish va Suiiste’mollik (Anti-Abuse),User missiyadan pul olib 1 daqiqadan keyin guruhdan chiqsa,early leave,Jarima/clawback yoki missiyalardan vaqtincha bloklash qoidasi,Yuqori
+52,6. Chiqib Ketish va Suiiste’mollik (Anti-Abuse),Chiqib ketgach yana qayta kirib pul olmoqchi bo‘lsa,re-claim,Bitta missiyadan ikki marta pul olish qat’iyan taqiqlanadi,Yuqori
+53,6. Chiqib Ketish va Suiiste’mollik (Anti-Abuse),Guruhdan chiqsa boshqa userga slot ochiladimi?,20 max claims,"Yo‘q, bitta missiya jami 20 ta to‘lovdan oshmaydi (byudjet himoyasi)",Yuqori
+54,6. Chiqib Ketish va Suiiste’mollik (Anti-Abuse),User soxta/yangi bo‘sh akkauntlar bilan ko‘p Premium ochsa,Telegram ID,"Har bir Telegram ID ga bitta hisob, minimal faollik nazorati",O‘rta
+55,6. Chiqib Ketish va Suiiste’mollik (Anti-Abuse),Guruh admini userni chiqarib yuborsa (kick/ban),kicked,"User qayta urinmaydi, auto_join_blocked belgilanadi",O‘rta
+56,6. Chiqib Ketish va Suiiste’mollik (Anti-Abuse),User guruhda spam yozib ban olsa,banned,Missiya huquqi cheklanishi mumkin,Past
+57,6. Chiqib Ketish va Suiiste’mollik (Anti-Abuse),Bot guruhdan adminlikdan olinsa,bot demoted,"Missiya xato holatiga o‘tadi, tekshiruv to‘xtaydi",Yuqori
+58,6. Chiqib Ketish va Suiiste’mollik (Anti-Abuse),Guruh o‘chirilsa yoki private ga o‘tkazilsa,UsernameInvalid,"Missiya yopiladi, foydalanilmagan pul saqlanadi",Yuqori
+59,6. Chiqib Ketish va Suiiste’mollik (Anti-Abuse),User qo‘lda 'Bajarish' bosib guruhga kirmasdan 'Tekshirish' bossa,get_chat_member,A’zolik tasdiqlanmasa pul berilmaydi,Yuqori
+60,6. Chiqib Ketish va Suiiste’mollik (Anti-Abuse),"User guruhga kirib, tekshirish tugmasini 1 kundan keyin bossa",expired/full,"Agar 20 ta joy to‘lgan bo‘lsa, kechikkan user pul olmaydi",O‘rta
+61,7. Admin Boshqaruvi (User Ustiga Bosib),Admin panelda user qatorini bosganda modal ochilishi,click user row,To‘liq user ma’lumotlari va tezkor boshqaruv oynasi chiqadi,Yuqori
+62,7. Admin Boshqaruvi (User Ustiga Bosib),Admin: «Premiumni olib tashlash» tugmasi,revoke_premium,"premium_until=0, plan='free' qiladi va tranzaksiya/log yozadi",Yuqori
+63,7. Admin Boshqaruvi (User Ustiga Bosib),Allaqachon Free bo‘lgan userda «Premiumni olib tashlash»,already free,Tugma nofaol yoki 'Foydalanuvchi allaqachon Free' xabari,Past
+64,7. Admin Boshqaruvi (User Ustiga Bosib),Admin: «Hisobdan pulni minus qilish» (summa + izoh),deduct balance,"Aniq summa kiritiladi, manfiyga tushmaydi (MAX(0, balance - x))",Yuqori
+65,7. Admin Boshqaruvi (User Ustiga Bosib),Balansdan katta summa minus qilinsa,balance < x,Xato qaytaradi yoki 0 gacha tushirishni tasdiqlatadi,Yuqori
+66,7. Admin Boshqaruvi (User Ustiga Bosib),Manfiy yoki 0 summa kiritilsa,amount <= 0,Validatsiya rad etadi (400 Bad Request),O‘rta
+67,7. Admin Boshqaruvi (User Ustiga Bosib),Admin o‘zining balansini yoki admin huquqini o‘zgartirsa,audit log,Barcha admin harakatlari transactions jadvalida saqlanadi,O‘rta
+68,7. Admin Boshqaruvi (User Ustiga Bosib),Admin Premiumni olib tashlaganda userga bildirishnoma,notification,Web App bildirishnomasida sababi ko‘rinadi,O‘rta
+69,7. Admin Boshqaruvi (User Ustiga Bosib),Admin pulni minus qilganda user tranzaksiyalarida ko‘rinishi,transactions,"Manfiy yozuv (-50 kredit, izoh bilan) tarixga tushadi",Yuqori
+70,7. Admin Boshqaruvi (User Ustiga Bosib),Admin bo‘lmagan user admin endpointlarini chaqirsa,admin_user,403 Forbidden bilan rad etiladi,Yuqori
+71,8. Dizayn va UI/UX (Zamonaviy Mobil Panel),«Pul ishlash» bo‘limi faqat Premium userlarga ko‘rinishi,conditional UI,Home / Profil da faqat Premium bo‘lsa ko‘rinadi,Yuqori
+72,8. Dizayn va UI/UX (Zamonaviy Mobil Panel),Yangi missiyalar soni qizil/ko‘k jonli badge bilan chiqishi,live counter,Masalan: 'Pul ishlash · 3' ko‘rinishida,O‘rta
+73,8. Dizayn va UI/UX (Zamonaviy Mobil Panel),Missiya kartasida 'Guruhga o‘tish' va 'Tekshirish' tugmalari,2-step flow,"1-bosqichda Telegram havola ochiladi, 2-bosqichda tekshirilib pul tushadi",Yuqori
+74,8. Dizayn va UI/UX (Zamonaviy Mobil Panel),Auto-missiya banneri va 50% komissiya izohi,transparent UI,User 'Auto: +1.25 | Qo‘lda: +2.5 kredit' farqini aniq ko‘radi,Yuqori
+75,8. Dizayn va UI/UX (Zamonaviy Mobil Panel),Bajarilgan missiya silliq animatsiya bilan yo‘qolishi,CSS transition,Kartacha fade-out bo‘lib ro‘yxatdan o‘chadi,Past
+76,8. Dizayn va UI/UX (Zamonaviy Mobil Panel),Dark va Light tema uyg‘unligi,CSS variables,Ikkala temada ham kontrast va o‘qilishi tiniq bo‘ladi,O‘rta
+77,8. Dizayn va UI/UX (Zamonaviy Mobil Panel),Kichik ekranlarda (320-390px) gorizontal siljish bo‘lmasligi,responsive,Grid va tugmalar mobil ekranga moslashadi,Yuqori
+78,8. Dizayn va UI/UX (Zamonaviy Mobil Panel),Yuklanish paytida skeleton/spinner holati,loading state,Ikki marta bosishning oldini olish uchun tugma disable bo‘ladi,O‘rta
+79,8. Dizayn va UI/UX (Zamonaviy Mobil Panel),"Admin user modalida tezkor tugmalar (-10, -50, maxsus)",quick actions,Admin bir bosishda minus yoki Premiumni boshqara oladi,O‘rta
+80,8. Dizayn va UI/UX (Zamonaviy Mobil Panel),Jami ishlab topilgan kreditlar statistikasi,earned_total,«Pul ishlash» tepasida jami daromad va bajarilgan missiyalar soni,O‘rta
+81,9. Telethon / Telegram Texnik Holatlari,User sessiyasi bekor qilingan (AuthKeyUnregistered),session invalid,"Auto-missiya to‘xtaydi, userga qayta ulash so‘raladi",Yuqori
+82,9. Telethon / Telegram Texnik Holatlari,Telegram DC vaqtinchalik uzilishi (Timeout),asyncio.wait_for,"Worker qotib qolmaydi, keyingi tickda davom etadi",Yuqori
+83,9. Telethon / Telegram Texnik Holatlari,Guruhga qo‘shilish uchun admin tasdig‘i kerak bo‘lsa (join request),InviteRequestSentError,"Pul berilmaydi, slot band qilinmaydi",Yuqori
+84,9. Telethon / Telegram Texnik Holatlari,Guruh sekin rejim yoki cheklovli bo‘lsa,JoinChannelRequest,"Faqat obuna bo‘lish tekshiriladi, xabar yuborish shart emas",Past
+85,9. Telethon / Telegram Texnik Holatlari,Telethon `get_entity` kesh muammosi,Entity resolution,"Avval username, bo‘lmasa chat_id orqali aniqlash",O‘rta
+86,9. Telethon / Telegram Texnik Holatlari,Bir vaqtning o‘zida DM userbot va Auto-missiya bitta clientdan foydalanishi,client_pool.get,Umumiy `client_pool` locki tufayli SQLite/Telethon konflikti chiqmaydi,Yuqori
+87,9. Telethon / Telegram Texnik Holatlari,Bot guruh a’zosini `get_chat_member` bilan tekshira olmasa,BadRequest,"Aniq xato qaytariladi, taxminiy tasdiqlanmaydi",Yuqori
+88,9. Telethon / Telegram Texnik Holatlari,Userbot guruhga qo‘shilgani chat_member eventi bilan kelishi,chat_member,Ikki marta hisoblanmasligi uchun dedupe kaliti ishlatiladi,Yuqori
+89,9. Telethon / Telegram Texnik Holatlari,Termux da tarmoq uzilib qaytsa,resilient_worker,Supervisor avtomatik qayta ulanib davom etadi,O‘rta
+90,9. Telethon / Telegram Texnik Holatlari,Cloudflare tunnel URL o‘zgarsa,APP_URL,Web App ichidagi nisbiy API yo‘llari buzilmaydi,Past
+91,"10. Xavfsizlik, Migratsiya va Ma’lumotlar Yaxlitligi",Eski v16.0 DB dan v16.1 ga ma’lumot yo‘qotmasdan o‘tish,ALTER TABLE,"Mavjud userlar, balanslar va kampaniyalar saqlanadi",Yuqori
+92,"10. Xavfsizlik, Migratsiya va Ma’lumotlar Yaxlitligi",SQLite `BEGIN IMMEDIATE` bilan balans poygasini yopish,atomic update,Balans va claim bitta tranzaksiyada yoziladi,Yuqori
+93,"10. Xavfsizlik, Migratsiya va Ma’lumotlar Yaxlitligi",Manfiy balansga ruxsat bermaslik,"CHECK/MAX(0,...)",Hech qanday operatsiya balansni 0 dan pastga tushirmaydi,Yuqori
+94,"10. Xavfsizlik, Migratsiya va Ma’lumotlar Yaxlitligi",Missiya claim qilinganda manfiy yoki NaN mukofot tushmasligi,validation,Backendda `reward > 0` qat’iy tekshiriladi,Yuqori
+95,"10. Xavfsizlik, Migratsiya va Ma’lumotlar Yaxlitligi",API orqali birovning user_id si bilan missiya bajarishga urinish,initData,Faqat `current_user` HMAC tasdiqlangan ID ishlatiladi,Yuqori
+96,"10. Xavfsizlik, Migratsiya va Ma’lumotlar Yaxlitligi",Admin panelda tasodifan boshqa adminning Premiumini olish,confirm dialog,Tasdiqlash oynasi so‘raladi,O‘rta
+97,"10. Xavfsizlik, Migratsiya va Ma’lumotlar Yaxlitligi",Missiya yopilganda qolgan taqsimlanmagan pul,unclaimed pool,"Hech kimga behuda tarqatilmaydi, platformada qoladi",O‘rta
+98,"10. Xavfsizlik, Migratsiya va Ma’lumotlar Yaxlitligi",Bir kampaniya uchun ikkita missiya yaratilib qolmasligi,UNIQUE(campaign_id),Har kampaniyaga faqat bitta missiya yozuvi ochiladi,Yuqori
+99,"10. Xavfsizlik, Migratsiya va Ma’lumotlar Yaxlitligi",Tranzaksiya `dedupe_key` bilan takroriy to‘lovni bloklash,idempotency,Tarmoq qayta urinishida ham bir xil mukofot 2 marta tushmaydi,Yuqori
+100,"10. Xavfsizlik, Migratsiya va Ma’lumotlar Yaxlitligi","Unit-testlar bilan 20-slot, 5%, 50% auto-fee va admin amallarini qoplash",tests/,Har bir matematik va xavfsizlik qoidasi avtomatik testlanadi,Yuqori
